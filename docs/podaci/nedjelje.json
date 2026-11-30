@@ -1,8 +1,7 @@
 {
- "azurirano": "2026-11-29T13:43:18.807Z",
- "nadolazeca": "2026-11-29",
+ "azurirano": "2026-11-30T11:51:47.240Z",
+ "nadolazeca": "2026-12-06",
  "nedjelje": [
-  "2026-09-20",
   "2026-09-27",
   "2026-10-04",
   "2026-10-11",
@@ -20,65 +19,64 @@
  ],
  "lanci": {
   "Trgovina Krk": {
-   "ok": false,
+   "ok": true,
    "poslovnica": 88,
-   "greska": "nema stupaca s datumima",
-   "provjereno": "2026-11-29T10:38:09.252Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "NTL": {
-   "ok": false,
+   "ok": true,
    "poslovnica": 34,
-   "greska": "nema \"var locations\"",
-   "provjereno": "2026-11-25T11:27:38.827Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Studenac": {
-   "ok": false,
+   "ok": true,
    "poslovnica": 8,
-   "greska": "nijedna poslovnica u Međimurju (promijenila se stranica?)",
-   "provjereno": "2026-11-29T10:38:09.252Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   },
   "Eurospin": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-11-29T13:43:18.807Z"
+   "provjereno": "2026-11-30T11:51:47.240Z"
   }
  },
- "greske": [
-  "Trgovina Krk: nema stupaca s datumima",
-  "NTL: nema \"var locations\"",
-  "Studenac: nijedna poslovnica u Međimurju (promijenila se stranica?)"
+ "greske": [],
+ "upozorenja": [
+  "Studenac: preskočena \"Trg Dr. Franje Tuđmana 3, Otok\" (ime mjesta postoji i izvan Međimurja)",
+  "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
+  "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
+  "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
+  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
  ],
- "upozorenja": [],
  "trgovine": [
   {
    "id": "ntl-2241",
@@ -94,7 +92,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "06:30-13:30",
@@ -119,7 +118,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -139,7 +139,6 @@
    "lat": 46.400398,
    "lng": 16.520055,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -166,7 +165,6 @@
    "lat": 46.458164,
    "lng": 16.503883,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -193,7 +191,6 @@
    "lat": 46.343152,
    "lng": 16.646047,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -225,7 +222,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -250,7 +248,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": "07:00-20:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -353,7 +352,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -432,7 +432,8 @@
     "2026-11-08": "07:00-21:00",
     "2026-11-15": "07:00-21:00",
     "2026-11-22": "07:00-21:00",
-    "2026-11-29": "07:00-21:00"
+    "2026-11-29": "07:00-21:00",
+    "2026-12-06": "07:00-21:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -457,7 +458,8 @@
     "2026-11-08": "07:00-21:00",
     "2026-11-15": "07:00-21:00",
     "2026-11-22": "07:00-21:00",
-    "2026-11-29": "07:00-21:00"
+    "2026-11-29": "07:00-21:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -482,7 +484,8 @@
     "2026-11-08": "07:00-14:00",
     "2026-11-15": "07:00-14:00",
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": "07:00-14:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -507,7 +510,8 @@
     "2026-11-08": "08:00-16:00",
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": "08:00-16:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -532,7 +536,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "06:30-20:30",
@@ -552,7 +557,6 @@
    "lat": 46.333586,
    "lng": 16.403131,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -579,7 +583,6 @@
    "lat": 46.388952,
    "lng": 16.440565,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -606,7 +609,6 @@
    "lat": 46.394392,
    "lng": 16.435689,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -633,7 +635,6 @@
    "lat": 46.38923,
    "lng": 16.436859,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -660,7 +661,6 @@
    "lat": 46.394964,
    "lng": 16.445598,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -687,7 +687,6 @@
    "lat": 46.377533,
    "lng": 16.452214,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -714,7 +713,6 @@
    "lat": 46.388372,
    "lng": 16.445621,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": null,
     "2026-10-11": null,
@@ -741,7 +739,6 @@
    "lat": 46.379707,
    "lng": 16.43692,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -768,7 +765,6 @@
    "lat": 46.388665,
    "lng": 16.437535,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -795,7 +791,6 @@
    "lat": 46.388414,
    "lng": 16.437933,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -822,7 +817,6 @@
    "lat": 46.386736,
    "lng": 16.428949,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -849,7 +843,6 @@
    "lat": 46.389414,
    "lng": 16.428506,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -876,7 +869,6 @@
    "lat": 46.362568,
    "lng": 16.617765,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -908,7 +900,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -928,7 +921,6 @@
    "lat": 46.393454,
    "lng": 16.342285,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": null,
     "2026-10-11": null,
@@ -960,7 +952,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -985,7 +978,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "06:30-20:30",
@@ -1005,7 +999,6 @@
    "lat": 46.446544,
    "lng": 16.581848,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1037,7 +1030,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "06:30-20:00",
@@ -1062,7 +1056,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -1082,7 +1077,6 @@
    "lat": 46.434342,
    "lng": 16.600741,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -1140,7 +1134,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -1165,7 +1160,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -1185,7 +1181,6 @@
    "lat": 46.315733,
    "lng": 16.811459,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -1212,7 +1207,6 @@
    "lat": 46.409813,
    "lng": 16.623637,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -1244,7 +1238,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -1269,7 +1264,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -1289,7 +1285,6 @@
    "lat": 46.367991,
    "lng": 16.648717,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1321,7 +1316,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "06:30-20:00",
@@ -1341,7 +1337,6 @@
    "lat": 46.322739,
    "lng": 16.780758,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1368,7 +1363,6 @@
    "lat": 46.330073,
    "lng": 16.787477,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -1395,7 +1389,6 @@
    "lat": 46.345899,
    "lng": 16.674624,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1422,7 +1415,6 @@
    "lat": 46.346699,
    "lng": 16.676656,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1449,7 +1441,6 @@
    "lat": 46.388729,
    "lng": 16.371964,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1476,7 +1467,6 @@
    "lat": 46.457258,
    "lng": 16.381139,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1508,7 +1498,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -1528,7 +1519,6 @@
    "lat": 46.427653,
    "lng": 16.557955,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -1586,7 +1576,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -1606,7 +1597,6 @@
    "lat": 46.386158,
    "lng": 16.678044,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1633,7 +1623,6 @@
    "lat": 46.38416,
    "lng": 16.673072,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -1660,7 +1649,6 @@
    "lat": 46.378095,
    "lng": 16.347251,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1687,7 +1675,6 @@
    "lat": 46.4614,
    "lng": 16.470886,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1714,7 +1701,6 @@
    "lat": 46.519759,
    "lng": 16.399004,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": "07:00-11:00",
@@ -1746,7 +1732,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -1766,7 +1753,6 @@
    "lat": 46.395234,
    "lng": 16.642411,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": "07:00-11:00",
@@ -1793,7 +1779,6 @@
    "lat": 46.365667,
    "lng": 16.471731,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1820,7 +1805,6 @@
    "lat": 46.371183,
    "lng": 16.473894,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -1852,7 +1836,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -1903,7 +1888,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -1928,7 +1914,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -1948,7 +1935,6 @@
    "lat": 46.353677,
    "lng": 16.812409,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -1975,7 +1961,6 @@
    "lat": 46.352738,
    "lng": 16.818304,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -2002,7 +1987,6 @@
    "lat": 46.442255,
    "lng": 16.452704,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2029,7 +2013,6 @@
    "lat": 46.489677,
    "lng": 16.494202,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2056,7 +2039,6 @@
    "lat": 46.329635,
    "lng": 16.399383,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2083,7 +2065,6 @@
    "lat": 46.425067,
    "lng": 16.389823,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2110,7 +2091,6 @@
    "lat": 46.446375,
    "lng": 16.410149,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2142,7 +2122,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -2162,7 +2143,6 @@
    "lat": 46.42981,
    "lng": 16.3211,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -2189,7 +2169,6 @@
    "lat": 46.421501,
    "lng": 16.432831,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2221,7 +2200,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -2241,7 +2221,6 @@
    "lat": 46.375885,
    "lng": 16.529556,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2268,7 +2247,6 @@
    "lat": 46.388745,
    "lng": 16.548402,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2295,7 +2273,6 @@
    "lat": 46.376258,
    "lng": 16.528578,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -2322,7 +2299,6 @@
    "lat": 46.433909,
    "lng": 16.40005,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2349,7 +2325,6 @@
    "lat": 46.40609,
    "lng": 16.446472,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2381,7 +2356,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -2432,7 +2408,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -2457,7 +2434,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -2482,7 +2460,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -2502,7 +2481,6 @@
    "lat": 46.513225,
    "lng": 16.440113,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2529,7 +2507,6 @@
    "lat": 46.375975,
    "lng": 16.385387,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "07:00-19:00",
     "2026-10-11": "07:00-19:00",
@@ -2556,7 +2533,6 @@
    "lat": 46.375956,
    "lng": 16.378539,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2583,7 +2559,6 @@
    "lat": 46.376116,
    "lng": 16.385914,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2615,7 +2590,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -2635,7 +2611,6 @@
    "lat": 46.455748,
    "lng": 16.575228,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2662,7 +2637,6 @@
    "lat": 46.428053,
    "lng": 16.462219,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2694,7 +2668,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-19:00",
@@ -2719,7 +2694,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -2739,7 +2715,6 @@
    "lat": 46.329129,
    "lng": 16.506318,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": "07:00-11:00",
@@ -2766,7 +2741,6 @@
    "lat": 46.3949,
    "lng": 16.597876,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2798,7 +2772,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:30",
@@ -2818,7 +2793,6 @@
    "lat": 46.387749,
    "lng": 16.547718,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": "07:00-11:00",
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2850,7 +2824,8 @@
     "2026-11-08": null,
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -2875,7 +2850,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -2895,7 +2871,6 @@
    "lat": 46.440163,
    "lng": 16.377861,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2922,7 +2897,6 @@
    "lat": 46.331694,
    "lng": 16.542649,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -2954,7 +2928,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -2974,7 +2949,6 @@
    "lat": 46.465769,
    "lng": 16.545832,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3032,7 +3006,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -3057,7 +3032,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -3109,7 +3085,8 @@
     "2026-11-08": "07:00-21:00",
     "2026-11-15": "07:00-21:00",
     "2026-11-22": "07:00-21:00",
-    "2026-11-29": "07:00-21:00"
+    "2026-11-29": "07:00-21:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -3134,7 +3111,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": "08:00-15:00"
+    "2026-11-29": "08:00-15:00",
+    "2026-12-06": "08:00-15:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -3154,7 +3132,6 @@
    "lat": 46.370195,
    "lng": 16.616414,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3181,7 +3158,6 @@
    "lat": 46.325938,
    "lng": 16.621191,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3208,7 +3184,6 @@
    "lat": 46.33272,
    "lng": 16.61266,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": "07:00-11:00",
@@ -3235,7 +3210,6 @@
    "lat": 46.337579,
    "lng": 16.616166,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3293,7 +3267,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": null,
@@ -3313,7 +3288,6 @@
    "lat": 46.393982,
    "lng": 16.478037,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -3345,7 +3319,8 @@
     "2026-11-08": "07:00-11:00",
     "2026-11-15": "07:00-11:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-11:00"
+    "2026-11-29": "07:00-11:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-15:00",
@@ -3365,7 +3340,6 @@
    "lat": 46.344113,
    "lng": 16.362563,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": "07:00-11:00",
@@ -3397,7 +3371,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -3417,7 +3392,6 @@
    "lat": 46.375296,
    "lng": 16.425568,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3444,7 +3418,6 @@
    "lat": 46.492675,
    "lng": 16.398213,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3476,7 +3449,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-19:30",
@@ -3496,7 +3470,6 @@
    "lat": 46.405001,
    "lng": 16.372886,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3523,7 +3496,6 @@
    "lat": 46.367058,
    "lng": 16.412856,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3550,7 +3522,6 @@
    "lat": 46.374172,
    "lng": 16.408219,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3582,7 +3553,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-19:00",
@@ -3602,7 +3574,6 @@
    "lat": 46.332131,
    "lng": 16.744358,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": "07:00-11:00",
@@ -3634,7 +3605,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "06:30-20:00",
@@ -3654,7 +3626,6 @@
    "lat": 46.339444,
    "lng": 16.539871,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3681,7 +3652,6 @@
    "lat": 46.525065,
    "lng": 16.361856,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3713,7 +3683,8 @@
     "2026-11-08": null,
     "2026-11-15": "08:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "08:00-13:00"
+    "2026-11-29": "08:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -3733,7 +3704,6 @@
    "lat": 46.330703,
    "lng": 16.414701,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3760,7 +3730,6 @@
    "lat": 46.406304,
    "lng": 16.41957,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3787,7 +3756,6 @@
    "lat": 46.373595,
    "lng": 16.494486,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3819,7 +3787,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -3839,7 +3808,6 @@
    "lat": 46.500526,
    "lng": 16.286416,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3871,7 +3839,8 @@
     "2026-11-08": null,
     "2026-11-15": null,
     "2026-11-22": null,
-    "2026-11-29": null
+    "2026-11-29": null,
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-14:00",
@@ -3891,7 +3860,6 @@
    "lat": 46.338567,
    "lng": 16.444623,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3918,7 +3886,6 @@
    "lat": 46.382793,
    "lng": 16.308852,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -3950,7 +3917,8 @@
     "2026-11-08": "07:00-12:00",
     "2026-11-15": "07:00-12:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-12:00"
+    "2026-11-29": "07:00-12:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -3970,7 +3938,6 @@
    "lat": 46.483003,
    "lng": 16.450552,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": "07:00-11:00",
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -3997,7 +3964,6 @@
    "lat": 46.47703,
    "lng": 16.456351,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -4029,7 +3995,8 @@
     "2026-11-08": "07:00-13:00",
     "2026-11-15": "07:00-13:00",
     "2026-11-22": null,
-    "2026-11-29": "07:00-13:00"
+    "2026-11-29": "07:00-13:00",
+    "2026-12-06": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -4049,7 +4016,6 @@
    "lat": 46.328967,
    "lng": 16.479081,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": "07:00-11:00",
     "2026-10-11": null,
@@ -4076,7 +4042,6 @@
    "lat": 46.479551,
    "lng": 16.411562,
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -4103,7 +4068,6 @@
    "lat": 46.448751,
    "lng": 16.431294,
    "nedjelje": {
-    "2026-09-20": "07:00-11:00",
     "2026-09-27": null,
     "2026-10-04": null,
     "2026-10-11": null,
@@ -4135,7 +4099,6 @@
    "opis": "Retail park. Radne nedjelje od 9 do 14 h; supermarket i kafić mogu imati drugačije vrijeme.",
    "izvor": "https://stop-shop.com/hr/hrvatska/cakovec",
    "nedjelje": {
-    "2026-09-20": null,
     "2026-09-27": null,
     "2026-10-04": "09:00-14:00",
     "2026-10-11": "09:00-14:00",
@@ -4300,6 +4263,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/godisnja-izlozba-clanova-fotokluba-cakovec-"
   },
   {
+   "id": "ei-4954",
+   "naslov": "ČAKOVEC - U SRCU ADVENTA",
+   "od": "2026-11-25",
+   "do": "2027-01-02",
+   "vrijeme": null,
+   "mjesto": "Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.390014,
+   "lng": 16.434597,
+   "kategorija": "ostalo",
+   "cijena": "Besplatno",
+   "opis": "Kroz cijeli Advent: Misa Zornica - Crkva sv. Nikole Biskupa i Crkva sv. Antuna Padovanskog Mali Greccio - Ul. kralja Tomislava Božićne šapice - Ul. kralja Tomislava Izložbe u Adventu: Godišnja izložba članova “Fotokluba Čakovec” Multimedijalna dvorana Riznice Međimurja 20. 11.…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_akovec___u_srcu_adventa_1796031889.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/cakovec-u-srcu-adventa2026"
+  },
+  {
    "id": "ei-4941",
    "naslov": "Odsjek za likovnu kulturu i likovnu umjetnost Umjetničke akademije Sveučilišta u Splitu",
    "od": "2026-11-26",
@@ -4314,38 +4293,6 @@
    "opis": "Otvorenje izložbe: četvrtak, 26. studenoga 2026. u 19.00 sati Odsjek za likovnu kulturu i likovnu umjetnost Umjetničke akademije Sveučilišta u Splitu Na skupnoj izložbi svoje grafičke radove predstavljaju mlade umjetnice Sara Dorčić, Nina Grebenar, Viktorija Ivelja, Lucia Lukšić,…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/odsjek_za_likovnu_kulturu_i_likovnu_umjetnost_umjetni_ke_akademije_sveu_ili_ta_u_splitu_1794218346.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/odsjek-za-likovnu-kulturu-i-likovnu-umjetnost-umjetnicke-akademije-sveucilista-u-splitu"
-  },
-  {
-   "id": "ei-4944",
-   "naslov": "Crni Ibex - planinarski festival",
-   "od": "2026-11-26",
-   "do": "2026-11-29",
-   "vrijeme": null,
-   "mjesto": "Zgrada Scheier Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.389895,
-   "lng": 16.435728,
-   "kategorija": "predstavljanje",
-   "cijena": "Besplatno",
-   "opis": "Crni Ibex je planinarski festival koji okuplja ljude povezane planinom – kroz priče, filmove, knjige, predavanja, radionice i druženje. Od 26. do 29. studenog 2026. godine zgrada Scheier u Čakovcu postaje mjesto susreta planinara, ljubitelja prirode, filmskih autora, čitatelja i…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/crni_ibex___planinarski_festival_1794222555.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/crni-ibex-planinarski-festival"
-  },
-  {
-   "id": "ei-4942",
-   "naslov": "KRZNENI KRADLJIVCI BOŽIĆNIH DAROVA",
-   "od": "2026-11-29",
-   "do": "2026-11-29",
-   "vrijeme": "16:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "kazalište",
-   "cijena": "5,00 EUR",
-   "opis": "Božić je pred vratima, a troje neobičnih lopova već ima razrađen plan – ukrasti što više božićnih darova! Zec Zora, vjeverica Vera i rakun Roki uvjereni su da ih u njihovim kradljivskim pothvatima ništa ne može zaustaviti. No, na Sjevernom polu vilenjakinja Lena primjećuje da…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/krzneni_kradljivci_bo_i_nih_darova_1794218480.png",
-   "link": "https://eventinfo.com.hr/dogadaj/krzneni-kradljivci-bozicnih-darova"
   },
   {
    "id": "ei-4951",
@@ -4494,10 +4441,28 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNjU1",
+   "naslov": "Književni krug Prelog proslavio dva desetljeća ljubavi prema pisanoj riječi, zavičaju i kulturnom stvaralaštvu",
+   "opcina": "Prelog",
+   "objavljeno": "2026-11-30",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10655",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10655_80795_vipro149.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNjU0",
+   "naslov": "Paljenjem prve adventske svijeće u Prelogu započelo vrijeme došašća",
+   "opcina": "Prelog",
+   "objavljeno": "2026-11-30",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10654",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10654_80755_vipro034.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNjQ5",
    "naslov": "Zimska bajka u Prelogu 2026. – prosinac ispunjen blagdanskim događanjima, glazbom, druženjem i veseljem",
    "opcina": "Prelog",
-   "objavljeno": "2026-11-29",
+   "objavljeno": "2026-11-30",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10649",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10649_80718_zimska-bajka-2026-web.jpg"
@@ -4506,19 +4471,82 @@
    "id": "na-PTImYWlkPTEwNjM4",
    "naslov": "Prva Cvirkijada Nautičkog kluba Labud okupila brojne posjetitelje uz domaće čvarke, tamburaše i dobro druženje",
    "opcina": "Prelog",
-   "objavljeno": "2026-11-29",
+   "objavljeno": "2026-11-30",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10638",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10638_80671_vipro040.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNjMz",
-   "naslov": "Hit Teatar predstavom „Mamini sinovi“ nasmijao publiku u Domu kulture Grada Preloga",
-   "opcina": "Prelog",
+   "id": "na-dHNrYS1vcHJlbWEv",
+   "naslov": "Obnovljena sportska dvorana Graditeljske škole u Čakovcu -nove teleskopske tribine, LED ekrani i suvremena sportska oprema",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-11-30",
+   "opis": "Sportska dvorana Graditeljske škole Čakovec, najveća školska sportska dvorana u Međimurju, nakon završetka opsežnih radova na obnovi unutrašnjosti dobila je novo, modernije i funkcionalnije lice. Investicija vrijedna…",
+   "link": "https://www.cakovec.hr/obnovljena-sportska-dvorana-graditeljske-skole-u-cakovcu-nove-teleskopske-tribine-led-ekrani-i-suvremena-sportska-oprema/",
+   "slika": null
+  },
+  {
+   "id": "na-c2tvbS1ydWh1Lw==",
+   "naslov": "Čakovec u adventskom ruhu",
+   "opcina": "Čakovec",
    "objavljeno": "2026-11-29",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10633",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10633_80610_vipro019.jpg"
+   "opis": "Prva adventska subota, 28. studenoga 2026., u Čakovcu je protekla u znaku blagdanskog ozračja, druženja i brojnih događanja kojima je službeno započeo Advent u Čakovcu. Uoči prve nedjelje došašća, koja se obilježava…",
+   "link": "https://www.cakovec.hr/cakovec-u-adventskom-ruhu/",
+   "slika": null
+  },
+  {
+   "id": "na-bS12aWplbmN1Lw==",
+   "naslov": "SVETI JURAJ NA BREGU Upaljena prva svijeća na adventskom vijencu",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-11-29",
+   "opis": "Molitvu je predvodio Danijel Bistrović, župnik u Svetom Jurju na Bregu Pored starog “farofa” u Pleškovcu, danas zgrade općinske uprave Svetog Jurja na Bregu, nasuprot župne crkve upaljena je prva svijeća na adventskom…",
+   "link": "https://www.svetijurajnabregu.hr/2026/11/29/sveti-juraj-na-bregu-upaljena-prva-svijeca-na-adventskom-vijencu/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/sveti-juraj-na-bregu-upaljena-prva-svijeca-na-adventskom-vijencu-7-11d2f5e9e1dc1d3d0e017f05-1052x696-2-1024x677.webp"
+  },
+  {
+   "id": "na-YW5qYS1ib3ppY2Ev",
+   "naslov": "U Murskom Središću upaljena prva adventska svijeća – simbol nade i iščekivanja Božića",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-11-28",
+   "opis": "U gradskom parku u Murskom Središću u subotu, 28. studenog 2026. godine, upaljena je prva adventska svijeća čime je započelo ovogodišnje obilježavanje došašća. Uz molitvu i prigodno okupljanje, brojni su građani zajedno…",
+   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-prva-adventska-svijeca-simbol-nade-i-iscekivanja-bozica/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/1-adv-svijeca-2026-3.webp"
+  },
+  {
+   "id": "na-a2Etc3ZpamVjYS8=",
+   "naslov": "U Čakovcu u župi sv. Nikole biskupa upaljena prva adventska svijeća",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-11-28",
+   "opis": "Prva adventska subota u Čakovcu protekla je u znaku tradicije i blagdanskog ozračja. Bogat prijepodnevni program u sklopu Tradicijskog došašća okupio je građane svih generacija, dok je večernje paljenje prve adventske…",
+   "link": "https://www.cakovec.hr/u-cakovcu-upaljena-prva-adventska-svijeca/",
+   "slika": null
+  },
+  {
+   "id": "na-emFpZ3JhanRlLw==",
+   "naslov": "TURNIR U BELI U MALOM MIHALJEVCU – PRIDRUŽITE SE I ZAIGRAJTE!",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-11-28",
+   "opis": "Dragi prijatelji i ljubitelji bele, NK Mali Mihaljevec vas poziva na turnir u beli! Subota, 5.12.2026. Početak u 16 sati Glavna prostorija NK Mali Mihaljevec Kotizacija: 20 € po paru Hrana je uključena u kotizaciju…",
+   "link": "https://www.svetijurajnabregu.hr/2026/11/28/turnir-u-beli-u-malom-mihaljevcu-pridruzite-se-i-zaigrajte/",
+   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/tac/1/16/2665.png"
+  },
+  {
+   "id": "na-c2t1LXN2aWplY3Uv",
+   "naslov": "Malo mjesto, a veliko srce: Mali Mihaljevec zapalio prvu adventsku svijeću!",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-11-28",
+   "opis": "Mještani Malog Mihaljevca danas su još jednom pokazali što se sve može postići kada se slože vrijedne ruke. U organizaciji Mjesnog odbora Mali Mihaljevec, a uz svesrdnu podršku Općine Sveti Juraj na Bregu, na prostoru…",
+   "link": "https://www.svetijurajnabregu.hr/2026/11/28/malo-mjesto-a-veliko-srce-mali-mihaljevec-zapalio-prvu-adventsku-svijecu/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/Paljenje-svijece-Mali-Mihaljevec-1-1024x768.jpg"
+  },
+  {
+   "id": "na-aW5lLWh1dGluZWMv",
+   "naslov": "U OPĆINI SVETI JURAJ NA BREGU PREDSTAVLJENA „ČAROBNA LIVADA“ IRINE HUTINEC",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-11-27",
+   "opis": "U četvrtak, 26. studenoga, u Domu kulture Jurice Muraija u Pleškovcu održana je svečanost predstavljanja knjige za djecu „Čarobna livada“ autorice Irine Hutinec, zajedničkoga izdavačkog pothvata Ogranka Matice hrvatske u…",
+   "link": "https://www.svetijurajnabregu.hr/2026/11/27/u-opcini-sveti-juraj-na-bregu-predstavljena-carobna-livada-irine-hutinec/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/925134821_1201941382394846_8506717779002062257_n-773x1024.jpg"
   },
   {
    "id": "na-cmliaXNsYXZlYy8=",
@@ -4537,6 +4565,51 @@
    "opis": "",
    "link": "https://orehovica.hr/advent-u-opcini-orehovica-paljenje-1-adventske-svijece/",
    "slika": "https://orehovica.hr/wp-content/uploads/2026/11/Paljenje-1.-adventske-svijece_aa9bcee4-ffee-4f13-99f1-98e5491584f6-274x300.jpg"
+  },
+  {
+   "id": "na-LzI0L2FkdmVudC8=",
+   "naslov": "Advent",
+   "opcina": "Šenkovec",
+   "objavljeno": "2026-11-24",
+   "opis": "",
+   "link": "https://senkovec.hr/2026/11/24/advent/",
+   "slika": null
+  },
+  {
+   "id": "na-ZHVicm92bmlrLw==",
+   "naslov": "Advent u gradu rudara počinje koncertom Klavirskog trija Dubrovnik",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-11-23",
+   "opis": "Najljepše vrijeme u godini stiže u grad rudara! Advent u gradu rudara 2026. otvara se u petak, 27. studenoga, u 19 sati adventskim koncertom Klavirskog trija Dubrovnik u Centru za kulturu „Rudar“ u Murskom Središću. Već…",
+   "link": "https://mursko-sredisce.hr/advent-u-gradu-rudara-pocinje-koncertom-klavirskog-trija-dubrovnik/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/advent-web-2026.webp"
+  },
+  {
+   "id": "na-ZW1samktYmFqa2kv",
+   "naslov": "Božićna predstava i darovi za djecu – „Velika zbrka u zemlji bajki”",
+   "opcina": "Selnica",
+   "objavljeno": "2026-11-22",
+   "opis": "Općina Selnica poziva najmlađe na veselo božićno druženje uz predstavu „Velika zbrka u zemlji bajki”, koja će se održati u subotu, 19. prosinca 2026. godine, s početkom u 14:00 sati, u Dječjem vrtiću „Selnički zvončići”.…",
+   "link": "https://www.selnica.hr/bozicna-predstava-i-darovi-za-djecu-velika-zbrka-u-zemlji-bajki/",
+   "slika": "https://www.selnica.hr/cms/wp-content/uploads/2026/11/priredba26.webp"
+  },
+  {
+   "id": "na-a3JhbGpldmVjLTMv",
+   "naslov": "ADVENT U OPĆINI DONJI KRALJEVEC",
+   "opcina": "Donji Kraljevec",
+   "objavljeno": "2026-11-20",
+   "opis": "",
+   "link": "https://www.donjikraljevec.hr/2026/11/20/advent-u-opcini-donji-kraljevec-3/",
+   "slika": "https://www.donjikraljevec.hr/web2019/wp-content/uploads/2026/11/advent2026.jpg"
+  },
+  {
+   "id": "na-dmV6aXZhbmphLw==",
+   "naslov": "GenFluence sajam u Murskoj Soboti: Dan poduzetništva, kreativnosti i prekograničnog povezivanja",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-11-19",
+   "opis": "Četvrtak, 19. studenoga 2026. godine, u Murskoj Soboti održat će se cjelodnevni GenFluence sajam, događaj posvećen promociji poduzetništva, kreativnosti, inovativnih ideja i prekogranične suradnje. Sajam će okupiti…",
+   "link": "https://mursko-sredisce.hr/genfluence-sajam-u-murskoj-soboti-dan-poduzetnistva-kreativnosti-i-prekogranicnog-povezivanja/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/fenfluence.webp"
   }
  ],
  "restorani": [
