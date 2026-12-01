@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-11-30T11:51:47.240Z",
+ "azurirano": "2026-12-01T19:32:12.130Z",
  "nadolazeca": "2026-12-06",
  "nedjelje": [
   "2026-09-27",
@@ -21,52 +21,52 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   },
   "Eurospin": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-11-30T11:51:47.240Z"
+   "provjereno": "2026-12-01T19:32:12.130Z"
   }
  },
  "greske": [],
@@ -278,12 +278,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -304,12 +304,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
-    "sub": "07:00-21:00"
+    "sub": "07:00-21:00",
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -330,12 +330,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
-    "sub": "07:00-21:00"
+    "sub": "07:00-21:00",
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -1112,12 +1112,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -1554,12 +1554,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -1837,7 +1837,7 @@
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
     "2026-11-29": null,
-    "2026-12-06": null
+    "2026-12-06": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -1866,12 +1866,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -2386,12 +2386,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
-    "sub": "07:00-21:00"
+    "sub": "07:00-21:00",
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -2435,7 +2435,7 @@
     "2026-11-15": null,
     "2026-11-22": "07:00-12:00",
     "2026-11-29": null,
-    "2026-12-06": null
+    "2026-12-06": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:00",
@@ -2984,12 +2984,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -3010,12 +3010,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": null,
     "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": null
    }
   },
   {
@@ -3245,12 +3245,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -4295,6 +4295,38 @@
    "link": "https://eventinfo.com.hr/dogadaj/odsjek-za-likovnu-kulturu-i-likovnu-umjetnost-umjetnicke-akademije-sveucilista-u-splitu"
   },
   {
+   "id": "ei-4961",
+   "naslov": "ADVENT U SVETOM MARTINU NA MURI",
+   "od": "2026-11-28",
+   "do": "2026-12-27",
+   "vrijeme": null,
+   "mjesto": "Sveti Martin na Muri",
+   "grad": "Sveti Martin na Muri",
+   "lat": 46.525084,
+   "lng": 16.362768,
+   "kategorija": "ostalo",
+   "cijena": "Besplatno",
+   "opis": "Čarolija lampica, miris kuhanog vina i blagdanska radost na svakom koraku! Sveti Martin na Muri ponovno se pretvara u mjesto blagdanske čarolije! Pozivamo vas da nam se pridružite u prvom dijelu Adventa, od 28. studenoga do 12. prosinca 2026., i zajedno s nama uživate u…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_u_svetom_martinu_na_muri_1796128278.jpeg",
+   "link": "https://eventinfo.com.hr/dogadaj/advent-u-svetom-martinu-na-muri2026"
+  },
+  {
+   "id": "ei-4958",
+   "naslov": "ADVENT U ŠTRIGOVI",
+   "od": "2026-11-28",
+   "do": "2027-01-06",
+   "vrijeme": null,
+   "mjesto": "Štrigova",
+   "grad": "Štrigova",
+   "lat": 46.500372,
+   "lng": 16.287478,
+   "kategorija": "ostalo",
+   "cijena": "Besplatno",
+   "opis": "Pridružite nam se u Štrigovi tijekom najljepšeg razdoblja u godini, onog adventskog. Od 28. studenog 2026. godine do 06. siječnja 2027. godine očekuje vas pregršt događanja u sklopu Adventa u Štrigovi, od paljenja adventskih svijeća do prigodnih koncerata. Posjetite i Vidikovac…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_u__trigovi_1796125841.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/advent-u-strigovi2026"
+  },
+  {
    "id": "ei-4951",
    "naslov": "VLATKO ŠTAMPAR: VRLO DOVOLJAN",
    "od": "2026-12-02",
@@ -4325,6 +4357,54 @@
    "opis": "Što zapravo znači biti uspješna? I koja je cijena tog uspjeha? Nova predstava Kazališta Moruzgva vodi nas ravno na glamuroznu dodjelu nagrada imaginarnog portala Uspješna.hr – večer punu reflektora, velikih očekivanja i još većih tajni. Dok laureatkinje drže svoje govore zahvale,…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/kazali_te_moruzgva__uspje_na_hr_1790154481.png",
    "link": "https://eventinfo.com.hr/dogadaj/kazaliste-moruzgva-uspjesnahr"
+  },
+  {
+   "id": "ei-4959",
+   "naslov": "Predstavljanje knjige „Nematerijalna baština Međimurja“",
+   "od": "2026-12-04",
+   "do": "2026-12-04",
+   "vrijeme": "18:00",
+   "mjesto": "Multimedijalna dvorana Riznice Međimurja",
+   "grad": "Čakovec",
+   "lat": 46.389277,
+   "lng": 16.432363,
+   "kategorija": "predstavljanje",
+   "cijena": "Besplatno",
+   "opis": "U izdanju Muzeja Međimurja Čakovec izlazi knjiga „Nematerijalna baština Međimurja“ autorice Janje Kovač, muzejske savjetnice i voditeljice Etnografskog odjela. Knjiga donosi sva zaštićena nematerijalna kulturna dobra na području Međimurja, njih ukupno 21: zlatarenje, svetomarska…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/predstavljanje_knjige___nematerijalna_ba_tina_me_imurja__1796126266.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/predstavljanje-knjige-nematerijalna-bastina-medimurja"
+  },
+  {
+   "id": "ei-4960",
+   "naslov": "Advent u Starom gradu Čakovec",
+   "od": "2026-12-04",
+   "do": "2026-12-19",
+   "vrijeme": null,
+   "mjesto": "Muzej Međimurja Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.388878,
+   "lng": 16.431982,
+   "kategorija": "ostalo",
+   "cijena": "Besplatno",
+   "opis": "Doživite čaroliju Božića u srcu Staroga grada! Prosinac je vrijeme druženja, veselja, topline i malih čuda, a ove godine jedan od najljepših blagdanskih doživljaja za cijelu obitelj čeka vas u Muzeju Međimurja Čakovec. U čarobnom ambijentu čakovečkoga Staroga grada, među…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_u_starom_gradu__akovec_1796127139.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/advent-u-starom-gradu-cakovec2026"
+  },
+  {
+   "id": "ei-4957",
+   "naslov": "FOTKANJE ŽIVOTINJICA 2026",
+   "od": "2026-12-05",
+   "do": "2026-12-06",
+   "vrijeme": "11:00",
+   "mjesto": "Klub Prostor, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.384778,
+   "lng": 16.430318,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Heeeeej drage životinjice, stiže vaše omiljeno godišnje fotkanje! Pripremite svoje šapice, njuškice i ponosne repiće, krila, škrge i kandže i vidimo se u najveselijem foto-studio na planeti u Klubu Prostor, u subotu i nedjelju, 5. i 6.12.2025. PROGRAM 2026. SUBOTA, 05.12.2025. ·…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/fotkanje__ivotinjica_2026_1796125281.jpeg",
+   "link": "https://eventinfo.com.hr/dogadaj/fotkanje-zivotinjica-2026"
   },
   {
    "id": "ei-4952",
@@ -4359,6 +4439,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/vlatko-stefanovski-miroslav-tadic"
   },
   {
+   "id": "ei-4956",
+   "naslov": "6. HUMANITARNI BOŽIĆNI BUVLJAK",
+   "od": "2026-12-12",
+   "do": "2026-12-13",
+   "vrijeme": "09:00",
+   "mjesto": "Zgrada Scheier Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.389895,
+   "lng": 16.435728,
+   "kategorija": "sajam",
+   "cijena": "Besplatno",
+   "opis": "Ahaaaa! A što se opet sprema?! Azilski buvljak! Naše drage volonterke opet su marljive ovih dana i sljedeći vikend vas pozivamo na sad već šesti buvljak s mnoštvo odličnih stvarčica za vas i vaše šapice, a sve prikupljene donacije idu za naše šapice!",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/6__humanitarni_bo_i_ni_buvljak_1796125037.jpeg",
+   "link": "https://eventinfo.com.hr/dogadaj/6-humanitarni-bozicni-buvljak"
+  },
+  {
    "id": "ei-4949",
    "naslov": "15. Svetomartinski Krampuslauf 2026.",
    "od": "2026-12-12",
@@ -4373,6 +4469,22 @@
    "opis": "Pozivamo vas na 15. Svetomartinski Krampuslauf! Sveti Martin na Muri – subota 12. 12. 2026. 18:00 sati – početak laufa Ruta: od vatrogasnog doma prema centru Svetog Martina na Muri Preporučena donacija za krampuslauf: 4 € 20:00 sati – Zabava uz Privatt Band, DJ Luksi &amp; DJ…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/15__svetomartinski_krampuslauf_2026__1795172105.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/15-svetomartinski-krampuslauf-2026"
+  },
+  {
+   "id": "ei-4955",
+   "naslov": "KRZNENI KRADLJIVCI BOŽIĆNIH DAROVA – PREDSTAVA S DJEDOM MRAZOM!",
+   "od": "2026-12-13",
+   "do": "2026-12-13",
+   "vrijeme": "12:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "5,00 EUR",
+   "opis": "HO HO HO! PREDSTAVA S DJEDOM MRAZOM! Dragi roditelji, s veseljem vas obavještavamo da i ove godine, 13. prosinca 2026. u 12.00 sati, možete donijeti darove za djecu koje će na kraju predstave vašoj djeci donijeti Djed Mraz. Prije predstave je potrebno donijeti darove na blagajnu…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/krzneni_kradljivci_bo_i_nih_darova_1794218480.png",
+   "link": "https://eventinfo.com.hr/dogadaj/krzneni-kradljivci-bozicnih-darova-predstava-s-djedom-mrazom"
   },
   {
    "id": "ei-4953",
@@ -4444,7 +4556,7 @@
    "id": "na-PTImYWlkPTEwNjU1",
    "naslov": "Književni krug Prelog proslavio dva desetljeća ljubavi prema pisanoj riječi, zavičaju i kulturnom stvaralaštvu",
    "opcina": "Prelog",
-   "objavljeno": "2026-11-30",
+   "objavljeno": "2026-12-01",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10655",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10655_80795_vipro149.jpg"
@@ -4453,7 +4565,7 @@
    "id": "na-PTImYWlkPTEwNjU0",
    "naslov": "Paljenjem prve adventske svijeće u Prelogu započelo vrijeme došašća",
    "opcina": "Prelog",
-   "objavljeno": "2026-11-30",
+   "objavljeno": "2026-12-01",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10654",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10654_80755_vipro034.jpg"
@@ -4462,19 +4574,10 @@
    "id": "na-PTImYWlkPTEwNjQ5",
    "naslov": "Zimska bajka u Prelogu 2026. – prosinac ispunjen blagdanskim događanjima, glazbom, druženjem i veseljem",
    "opcina": "Prelog",
-   "objavljeno": "2026-11-30",
+   "objavljeno": "2026-12-01",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10649",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10649_80718_zimska-bajka-2026-web.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjM4",
-   "naslov": "Prva Cvirkijada Nautičkog kluba Labud okupila brojne posjetitelje uz domaće čvarke, tamburaše i dobro druženje",
-   "opcina": "Prelog",
-   "objavljeno": "2026-11-30",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10638",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10638_80671_vipro040.jpg"
   },
   {
    "id": "na-dHNrYS1vcHJlbWEv",
@@ -4483,15 +4586,6 @@
    "objavljeno": "2026-11-30",
    "opis": "Sportska dvorana Graditeljske škole Čakovec, najveća školska sportska dvorana u Međimurju, nakon završetka opsežnih radova na obnovi unutrašnjosti dobila je novo, modernije i funkcionalnije lice. Investicija vrijedna…",
    "link": "https://www.cakovec.hr/obnovljena-sportska-dvorana-graditeljske-skole-u-cakovcu-nove-teleskopske-tribine-led-ekrani-i-suvremena-sportska-oprema/",
-   "slika": null
-  },
-  {
-   "id": "na-c2tvbS1ydWh1Lw==",
-   "naslov": "Čakovec u adventskom ruhu",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-11-29",
-   "opis": "Prva adventska subota, 28. studenoga 2026., u Čakovcu je protekla u znaku blagdanskog ozračja, druženja i brojnih događanja kojima je službeno započeo Advent u Čakovcu. Uoči prve nedjelje došašća, koja se obilježava…",
-   "link": "https://www.cakovec.hr/cakovec-u-adventskom-ruhu/",
    "slika": null
   },
   {
@@ -4511,15 +4605,6 @@
    "opis": "U gradskom parku u Murskom Središću u subotu, 28. studenog 2026. godine, upaljena je prva adventska svijeća čime je započelo ovogodišnje obilježavanje došašća. Uz molitvu i prigodno okupljanje, brojni su građani zajedno…",
    "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-prva-adventska-svijeca-simbol-nade-i-iscekivanja-bozica/",
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/1-adv-svijeca-2026-3.webp"
-  },
-  {
-   "id": "na-a2Etc3ZpamVjYS8=",
-   "naslov": "U Čakovcu u župi sv. Nikole biskupa upaljena prva adventska svijeća",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-11-28",
-   "opis": "Prva adventska subota u Čakovcu protekla je u znaku tradicije i blagdanskog ozračja. Bogat prijepodnevni program u sklopu Tradicijskog došašća okupio je građane svih generacija, dok je večernje paljenje prve adventske…",
-   "link": "https://www.cakovec.hr/u-cakovcu-upaljena-prva-adventska-svijeca/",
-   "slika": null
   },
   {
    "id": "na-emFpZ3JhanRlLw==",
@@ -4601,15 +4686,6 @@
    "opis": "",
    "link": "https://www.donjikraljevec.hr/2026/11/20/advent-u-opcini-donji-kraljevec-3/",
    "slika": "https://www.donjikraljevec.hr/web2019/wp-content/uploads/2026/11/advent2026.jpg"
-  },
-  {
-   "id": "na-dmV6aXZhbmphLw==",
-   "naslov": "GenFluence sajam u Murskoj Soboti: Dan poduzetništva, kreativnosti i prekograničnog povezivanja",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-11-19",
-   "opis": "Četvrtak, 19. studenoga 2026. godine, u Murskoj Soboti održat će se cjelodnevni GenFluence sajam, događaj posvećen promociji poduzetništva, kreativnosti, inovativnih ideja i prekogranične suradnje. Sajam će okupiti…",
-   "link": "https://mursko-sredisce.hr/genfluence-sajam-u-murskoj-soboti-dan-poduzetnistva-kreativnosti-i-prekogranicnog-povezivanja/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/fenfluence.webp"
   }
  ],
  "restorani": [
