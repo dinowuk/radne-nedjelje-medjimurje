@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-01T19:32:12.130Z",
+ "azurirano": "2026-12-03T00:41:02.860Z",
  "nadolazeca": "2026-12-06",
  "nedjelje": [
   "2026-09-27",
@@ -21,55 +21,58 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-01T19:32:12.130Z"
+   "provjereno": "2026-12-03T00:41:02.860Z"
   },
   "Eurospin": {
-   "ok": true,
+   "ok": false,
    "poslovnica": 1,
+   "greska": "nijedna poslovnica u Međimurju (promijenila se stranica?)",
    "provjereno": "2026-12-01T19:32:12.130Z"
   }
  },
- "greske": [],
+ "greske": [
+  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
+ ],
  "upozorenja": [
   "Studenac: preskočena \"Trg Dr. Franje Tuđmana 3, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
@@ -278,12 +281,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -301,15 +304,15 @@
     "2026-11-15": null,
     "2026-11-22": null,
     "2026-11-29": null,
-    "2026-12-06": null
+    "2026-12-06": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-21:00",
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -330,12 +333,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "uto": "07:00-21:00",
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -1112,12 +1115,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1554,12 +1557,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1863,15 +1866,15 @@
     "2026-11-15": "08:00-14:00",
     "2026-11-22": null,
     "2026-11-29": null,
-    "2026-12-06": null
+    "2026-12-06": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -2383,15 +2386,15 @@
     "2026-11-15": null,
     "2026-11-22": null,
     "2026-11-29": null,
-    "2026-12-06": null
+    "2026-12-06": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-21:00",
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -2984,12 +2987,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -3010,12 +3013,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "uto": null,
-    "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
-    "pon": null
+    "pon": null,
+    "uto": null,
+    "sri": null
    }
   },
   {
@@ -3242,15 +3245,15 @@
     "2026-11-15": "08:00-14:00",
     "2026-11-22": null,
     "2026-11-29": null,
-    "2026-12-06": null
+    "2026-12-06": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -4327,22 +4330,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/advent-u-strigovi2026"
   },
   {
-   "id": "ei-4951",
-   "naslov": "VLATKO ŠTAMPAR: VRLO DOVOLJAN",
-   "od": "2026-12-02",
-   "do": "2026-12-02",
-   "vrijeme": "20:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "kazalište",
-   "cijena": "15,00 EUR",
-   "opis": "“VRLO DOVOLJAN (6) U glavi sam spojio fore u priču. Priču o odrastanju i korijenima. Priču o sreći, empatiji, vještinama, brigama i malim veseljima. I manjku istih. Priču o pitanjima. Još malo i 40ta je tu pa se lagano radi revizija života. Kuda idem? I idemo? Mi svi. Što sam…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/vlatko__tampar__vrlo_dovoljan_1795173498.png",
-   "link": "https://eventinfo.com.hr/dogadaj/vlatko-stampar-vrlo-dovoljan"
-  },
-  {
    "id": "ei-4896",
    "naslov": "KAZALIŠTE MORUZGVA: USPJEŠNA.HR",
    "od": "2026-12-03",
@@ -4556,7 +4543,7 @@
    "id": "na-PTImYWlkPTEwNjU1",
    "naslov": "Književni krug Prelog proslavio dva desetljeća ljubavi prema pisanoj riječi, zavičaju i kulturnom stvaralaštvu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-01",
+   "objavljeno": "2026-12-03",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10655",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10655_80795_vipro149.jpg"
@@ -4565,7 +4552,7 @@
    "id": "na-PTImYWlkPTEwNjU0",
    "naslov": "Paljenjem prve adventske svijeće u Prelogu započelo vrijeme došašća",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-01",
+   "objavljeno": "2026-12-03",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10654",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10654_80755_vipro034.jpg"
@@ -4574,19 +4561,10 @@
    "id": "na-PTImYWlkPTEwNjQ5",
    "naslov": "Zimska bajka u Prelogu 2026. – prosinac ispunjen blagdanskim događanjima, glazbom, druženjem i veseljem",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-01",
+   "objavljeno": "2026-12-03",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10649",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10649_80718_zimska-bajka-2026-web.jpg"
-  },
-  {
-   "id": "na-dHNrYS1vcHJlbWEv",
-   "naslov": "Obnovljena sportska dvorana Graditeljske škole u Čakovcu -nove teleskopske tribine, LED ekrani i suvremena sportska oprema",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-11-30",
-   "opis": "Sportska dvorana Graditeljske škole Čakovec, najveća školska sportska dvorana u Međimurju, nakon završetka opsežnih radova na obnovi unutrašnjosti dobila je novo, modernije i funkcionalnije lice. Investicija vrijedna…",
-   "link": "https://www.cakovec.hr/obnovljena-sportska-dvorana-graditeljske-skole-u-cakovcu-nove-teleskopske-tribine-led-ekrani-i-suvremena-sportska-oprema/",
-   "slika": null
   },
   {
    "id": "na-bS12aWplbmN1Lw==",
@@ -4596,15 +4574,6 @@
    "opis": "Molitvu je predvodio Danijel Bistrović, župnik u Svetom Jurju na Bregu Pored starog “farofa” u Pleškovcu, danas zgrade općinske uprave Svetog Jurja na Bregu, nasuprot župne crkve upaljena je prva svijeća na adventskom…",
    "link": "https://www.svetijurajnabregu.hr/2026/11/29/sveti-juraj-na-bregu-upaljena-prva-svijeca-na-adventskom-vijencu/",
    "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/sveti-juraj-na-bregu-upaljena-prva-svijeca-na-adventskom-vijencu-7-11d2f5e9e1dc1d3d0e017f05-1052x696-2-1024x677.webp"
-  },
-  {
-   "id": "na-YW5qYS1ib3ppY2Ev",
-   "naslov": "U Murskom Središću upaljena prva adventska svijeća – simbol nade i iščekivanja Božića",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-11-28",
-   "opis": "U gradskom parku u Murskom Središću u subotu, 28. studenog 2026. godine, upaljena je prva adventska svijeća čime je započelo ovogodišnje obilježavanje došašća. Uz molitvu i prigodno okupljanje, brojni su građani zajedno…",
-   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-prva-adventska-svijeca-simbol-nade-i-iscekivanja-bozica/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/1-adv-svijeca-2026-3.webp"
   },
   {
    "id": "na-emFpZ3JhanRlLw==",
@@ -4659,15 +4628,6 @@
    "opis": "",
    "link": "https://senkovec.hr/2026/11/24/advent/",
    "slika": null
-  },
-  {
-   "id": "na-ZHVicm92bmlrLw==",
-   "naslov": "Advent u gradu rudara počinje koncertom Klavirskog trija Dubrovnik",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-11-23",
-   "opis": "Najljepše vrijeme u godini stiže u grad rudara! Advent u gradu rudara 2026. otvara se u petak, 27. studenoga, u 19 sati adventskim koncertom Klavirskog trija Dubrovnik u Centru za kulturu „Rudar“ u Murskom Središću. Već…",
-   "link": "https://mursko-sredisce.hr/advent-u-gradu-rudara-pocinje-koncertom-klavirskog-trija-dubrovnik/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/11/advent-web-2026.webp"
   },
   {
    "id": "na-ZW1samktYmFqa2kv",
