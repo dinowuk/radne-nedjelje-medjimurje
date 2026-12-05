@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-04T22:02:24.033Z",
+ "azurirano": "2026-12-05T10:53:30.919Z",
  "nadolazeca": "2026-12-06",
  "nedjelje": [
   "2026-09-27",
@@ -21,47 +21,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-04T22:02:24.033Z"
+   "provjereno": "2026-12-05T10:53:30.919Z"
   },
   "Eurospin": {
    "ok": false,
@@ -78,7 +78,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Štrigova: HTTP 403 za https://opcinastrigova.hr/feed/"
+  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
   {
@@ -282,12 +282,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-20:00"
+    "cet": "07:00-20:00",
+    "pet": "07:00-20:00"
    }
   },
   {
@@ -309,12 +309,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-21:00"
+    "cet": "07:00-21:00",
+    "pet": "07:00-21:00"
    }
   },
   {
@@ -336,12 +336,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-21:00"
+    "cet": "07:00-21:00",
+    "pet": "07:00-21:00"
    }
   },
   {
@@ -1119,12 +1119,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-20:00"
+    "cet": "07:00-20:00",
+    "pet": "07:00-20:00"
    }
   },
   {
@@ -1562,12 +1562,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-20:00"
+    "cet": "07:00-20:00",
+    "pet": "07:00-20:00"
    }
   },
   {
@@ -1875,12 +1875,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-20:00"
+    "cet": "07:00-20:00",
+    "pet": "07:00-20:00"
    }
   },
   {
@@ -2396,12 +2396,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-21:00"
+    "cet": "07:00-21:00",
+    "pet": "07:00-21:00"
    }
   },
   {
@@ -2995,12 +2995,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-20:00"
+    "cet": "07:00-20:00",
+    "pet": "07:00-20:00"
    }
   },
   {
@@ -3021,12 +3021,12 @@
     "2026-12-06": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": null,
     "uto": null,
     "sri": null,
-    "cet": null
+    "cet": null,
+    "pet": null
    }
   },
   {
@@ -3257,12 +3257,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-20:00"
+    "cet": "07:00-20:00",
+    "pet": "07:00-20:00"
    }
   },
   {
@@ -4339,22 +4339,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/advent-u-strigovi2026"
   },
   {
-   "id": "ei-4959",
-   "naslov": "Predstavljanje knjige „Nematerijalna baština Međimurja“",
-   "od": "2026-12-04",
-   "do": "2026-12-04",
-   "vrijeme": "18:00",
-   "mjesto": "Multimedijalna dvorana Riznice Međimurja",
-   "grad": "Čakovec",
-   "lat": 46.389277,
-   "lng": 16.432363,
-   "kategorija": "predstavljanje",
-   "cijena": "Besplatno",
-   "opis": "U izdanju Muzeja Međimurja Čakovec izlazi knjiga „Nematerijalna baština Međimurja“ autorice Janje Kovač, muzejske savjetnice i voditeljice Etnografskog odjela. Knjiga donosi sva zaštićena nematerijalna kulturna dobra na području Međimurja, njih ukupno 21: zlatarenje, svetomarska…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/predstavljanje_knjige___nematerijalna_ba_tina_me_imurja__1796126266.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/predstavljanje-knjige-nematerijalna-bastina-medimurja"
-  },
-  {
    "id": "ei-4960",
    "naslov": "Advent u Starom gradu Čakovec",
    "od": "2026-12-04",
@@ -4533,6 +4517,33 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNjY0",
+   "naslov": "Svečano otvorene suvremene STEM učionice u osnovnim školama u Prelogu i Draškovcu",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-05",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10664",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10664_80963_vipro023.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNjYz",
+   "naslov": "U Prelogu otvorena izložba „Hrvatski sveci i blaženici u našem narodu“",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-05",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10663",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10663_80929_vipro058.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNjU1",
+   "naslov": "Književni krug Prelog proslavio dva desetljeća ljubavi prema pisanoj riječi, zavičaju i kulturnom stvaralaštvu",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-05",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10655",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10655_80795_vipro149.jpg"
+  },
+  {
    "id": "na-bS1zcmVkaXNjdS8=",
    "naslov": "Na blagdan svete Barbare svečano otvoren obnovljeni Vatrogasni dom u Murskom Središću",
    "opcina": "Mursko Središće",
@@ -4542,31 +4553,13 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/eu-dvd-obnova.webp"
   },
   {
-   "id": "na-PTImYWlkPTEwNjY0",
-   "naslov": "Svečano otvorene suvremene STEM učionice u osnovnim školama u Prelogu i Draškovcu",
-   "opcina": "Prelog",
+   "id": "na-YXNhZGJyZWctNzcv",
+   "naslov": "TRADICIONALNI TURNIR U PIKADU – NK ZASADBREG 77",
+   "opcina": "Sveti Juraj na Bregu",
    "objavljeno": "2026-12-04",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10664",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10664_80963_vipro023.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjYz",
-   "naslov": "U Prelogu otvorena izložba „Hrvatski sveci i blaženici u našem narodu“",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-04",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10663",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10663_80929_vipro058.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjU1",
-   "naslov": "Književni krug Prelog proslavio dva desetljeća ljubavi prema pisanoj riječi, zavičaju i kulturnom stvaralaštvu",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-04",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10655",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10655_80795_vipro149.jpg"
+   "opis": "I ove godine NK Zasadbreg 77 organizira sada već tradicionalni turnir u pikadu! Pozivamo sve ljubitelje pikada, dobre zabave i natjecateljskog duha da nam se pridruže i zajedno s nama provedu još jednu odličnu sportsku…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/04/tradicionalni-turnir-u-pikadu-nk-zasadbreg-77/",
+   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/t7e/1/16/1f4c5.png"
   },
   {
    "id": "na-LWdhcmRpbm92Y3Uv",
@@ -4578,40 +4571,13 @@
    "slika": null
   },
   {
-   "id": "na-bS12aWplbmN1Lw==",
-   "naslov": "SVETI JURAJ NA BREGU Upaljena prva svijeća na adventskom vijencu",
+   "id": "na-b3JuYW1lbmF0YS8=",
+   "naslov": "Otkrij sebe – radionica ornamenata",
    "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-11-29",
-   "opis": "Molitvu je predvodio Danijel Bistrović, župnik u Svetom Jurju na Bregu Pored starog “farofa” u Pleškovcu, danas zgrade općinske uprave Svetog Jurja na Bregu, nasuprot župne crkve upaljena je prva svijeća na adventskom…",
-   "link": "https://www.svetijurajnabregu.hr/2026/11/29/sveti-juraj-na-bregu-upaljena-prva-svijeca-na-adventskom-vijencu/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/sveti-juraj-na-bregu-upaljena-prva-svijeca-na-adventskom-vijencu-7-11d2f5e9e1dc1d3d0e017f05-1052x696-2-1024x677.webp"
-  },
-  {
-   "id": "na-emFpZ3JhanRlLw==",
-   "naslov": "TURNIR U BELI U MALOM MIHALJEVCU – PRIDRUŽITE SE I ZAIGRAJTE!",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-11-28",
-   "opis": "Dragi prijatelji i ljubitelji bele, NK Mali Mihaljevec vas poziva na turnir u beli! Subota, 5.12.2026. Početak u 16 sati Glavna prostorija NK Mali Mihaljevec Kotizacija: 20 € po paru Hrana je uključena u kotizaciju…",
-   "link": "https://www.svetijurajnabregu.hr/2026/11/28/turnir-u-beli-u-malom-mihaljevcu-pridruzite-se-i-zaigrajte/",
-   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/tac/1/16/2665.png"
-  },
-  {
-   "id": "na-c2t1LXN2aWplY3Uv",
-   "naslov": "Malo mjesto, a veliko srce: Mali Mihaljevec zapalio prvu adventsku svijeću!",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-11-28",
-   "opis": "Mještani Malog Mihaljevca danas su još jednom pokazali što se sve može postići kada se slože vrijedne ruke. U organizaciji Mjesnog odbora Mali Mihaljevec, a uz svesrdnu podršku Općine Sveti Juraj na Bregu, na prostoru…",
-   "link": "https://www.svetijurajnabregu.hr/2026/11/28/malo-mjesto-a-veliko-srce-mali-mihaljevec-zapalio-prvu-adventsku-svijecu/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/Paljenje-svijece-Mali-Mihaljevec-1-1024x768.jpg"
-  },
-  {
-   "id": "na-aW5lLWh1dGluZWMv",
-   "naslov": "U OPĆINI SVETI JURAJ NA BREGU PREDSTAVLJENA „ČAROBNA LIVADA“ IRINE HUTINEC",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-11-27",
-   "opis": "U četvrtak, 26. studenoga, u Domu kulture Jurice Muraija u Pleškovcu održana je svečanost predstavljanja knjige za djecu „Čarobna livada“ autorice Irine Hutinec, zajedničkoga izdavačkog pothvata Ogranka Matice hrvatske u…",
-   "link": "https://www.svetijurajnabregu.hr/2026/11/27/u-opcini-sveti-juraj-na-bregu-predstavljena-carobna-livada-irine-hutinec/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/11/925134821_1201941382394846_8506717779002062257_n-773x1024.jpg"
+   "objavljeno": "2026-12-02",
+   "opis": "Za kraj godine, diiivna anti-stres radionica koju nam donosi mladi vizualni umjetnik @leo_pavlovic iz Osijeka. Na radionici 𝗢𝘁𝗸𝗿𝗶𝗷 𝘀𝗲𝗯𝗲 𝗨 𝗣𝗘𝗧𝗔𝗞, 𝟭𝟭. 𝗣𝗥𝗢𝗦𝗜𝗡𝗖𝗔 𝗨 𝟭𝟳:𝟬𝟬 u našem ateljeu…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/02/otkrij-sebe-radionica-ornamenata/",
+   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/tfd/1/16/1f9e1.png"
   },
   {
    "id": "na-cmliaXNsYXZlYy8=",
