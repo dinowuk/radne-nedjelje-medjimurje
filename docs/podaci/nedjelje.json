@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-05T10:53:30.919Z",
+ "azurirano": "2026-12-05T21:56:02.414Z",
  "nadolazeca": "2026-12-06",
  "nedjelje": [
   "2026-09-27",
@@ -21,47 +21,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-05T10:53:30.919Z"
+   "provjereno": "2026-12-05T21:56:02.414Z"
   },
   "Eurospin": {
    "ok": false,
@@ -4517,6 +4517,24 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNjcw",
+   "naslov": "Zajedništvom, druženjem i sjećanjem na preminule sugrađane započelo obilježavanje Dana Grada Preloga",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-05",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10670",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10670_81050_vipro002.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNjY5",
+   "naslov": "U Prelogu predstavljena knjiga Natalije Hunjadi „Kako se rađala Ona?“",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-05",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10669",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10669_81081_vipro019.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNjY0",
    "naslov": "Svečano otvorene suvremene STEM učionice u osnovnim školama u Prelogu i Draškovcu",
    "opcina": "Prelog",
@@ -4526,22 +4544,13 @@
    "slika": "http://www.prelog.hr/articlefiles/thumb_10664_80963_vipro023.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNjYz",
-   "naslov": "U Prelogu otvorena izložba „Hrvatski sveci i blaženici u našem narodu“",
-   "opcina": "Prelog",
+   "id": "na-ZXRpdGVsamltYS8=",
+   "naslov": "Druga subota manifestacije „Čakovec u srcu Adventa“ ponovno je ispunila središte Čakovca blagdanskim ugođajem, osmijesima i brojnim posjetiteljima.",
+   "opcina": "Čakovec",
    "objavljeno": "2026-12-05",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10663",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10663_80929_vipro058.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjU1",
-   "naslov": "Književni krug Prelog proslavio dva desetljeća ljubavi prema pisanoj riječi, zavičaju i kulturnom stvaralaštvu",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-05",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10655",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10655_80795_vipro149.jpg"
+   "opis": "Od najmlađih izvođača i humanitarnih akcija do Moto mrazova i sportskih aktivnosti, gradsko je središte tijekom prijepodneva postalo mjesto susreta, druženja i darivanja. Program na pozornici Franjevačkog trga otvorili…",
+   "link": "https://www.cakovec.hr/druga-subota-manifestacije-cakovec-u-srcu-adventa-ponovno-je-ispunila-srediste-cakovca-blagdanskim-ugodajem-osmijesima-i-brojnim-posjetiteljima/",
+   "slika": null
   },
   {
    "id": "na-bS1zcmVkaXNjdS8=",
@@ -4651,7 +4660,7 @@
   },
   {
    "id": "osm-n1748069161",
-   "naziv": "Batak Čakovec",
+   "naziv": "Batak",
    "vrsta": "restoran",
    "kuhinja": "roštilj",
    "mjesto": "Čakovec",
@@ -4945,24 +4954,8 @@
     "sri": "16:00-23:45",
     "cet": "16:00-23:45",
     "pet": "16:00-02:00",
-    "sub": "16:00-02:00",
-    "ned": "16:00-23:45"
+    "sub": "16:00-02:00"
    },
-   "foto": null,
-   "opis": null
-  },
-  {
-   "id": "osm-n14355203971",
-   "naziv": "Klopan",
-   "vrsta": "brza hrana",
-   "kuhinja": "",
-   "mjesto": "Čakovec",
-   "adresa": "",
-   "lat": 46.382072,
-   "lng": 16.430415,
-   "tel": null,
-   "web": null,
-   "tjedan": null,
    "foto": null,
    "opis": null
   },
@@ -5001,12 +4994,6 @@
    "tel": "+385 40 341 101",
    "web": "https://mala-hiza.hr/",
    "tjedan": {
-    "pon": "10:00-22:00",
-    "uto": "10:00-22:00",
-    "sri": "10:00-22:00",
-    "cet": "10:00-22:00",
-    "pet": "10:00-22:00",
-    "sub": "10:00-22:00",
     "ned": "12:00-18:00"
    },
    "foto": "https://mala-hiza.hr/assets/og-image.jpg",
@@ -5877,15 +5864,7 @@
    "lng": 16.386719,
    "tel": null,
    "web": "https://restoran-lipa.com/",
-   "tjedan": {
-    "pon": "07:30-23:00",
-    "uto": "07:30-23:00",
-    "sri": "07:30-23:00",
-    "cet": "07:30-23:00",
-    "pet": "07:30-23:00",
-    "sub": "07:30-23:00",
-    "ned": "07:30-23:00"
-   },
+   "tjedan": null,
    "foto": null,
    "opis": null
   },
@@ -5903,29 +5882,6 @@
    "tjedan": null,
    "foto": null,
    "opis": null
-  },
-  {
-   "id": "osm-w327152058",
-   "naziv": "Kavana Cobra",
-   "vrsta": "restoran",
-   "kuhinja": "pizza, burgeri, domaća kuhinja, kava, sendviči, piletina",
-   "mjesto": "Podturen",
-   "adresa": "Čakovečka ulica 18",
-   "lat": 46.463776,
-   "lng": 16.543868,
-   "tel": null,
-   "web": "https://www.kavanacobra.hr",
-   "tjedan": {
-    "pon": "10:00-22:00",
-    "uto": "10:00-22:00",
-    "sri": "10:00-22:00",
-    "cet": "10:00-22:00",
-    "pet": "10:00-22:00",
-    "sub": "10:00-22:00",
-    "ned": "10:00-22:00"
-   },
-   "foto": "https://kavanacobra.hr/wp-content/uploads/2026/11/kavana-cobra-restoran-i-catering.jpg",
-   "opis": "Kavana Cobra: Catering | Organizirane proslave | Krizma | Vjenčanje | Godišnjica | Rođendan | Pizzeria | Plate | Međimurje | Čakovec | Proslava |"
   },
   {
    "id": "osm-w625719529",
@@ -6047,7 +6003,7 @@
    "kuhinja": "",
    "mjesto": "Pušćine",
    "adresa": "Čakovečka ulica 106",
-   "lat": 46.341972,
+   "lat": 46.341969,
    "lng": 16.361568,
    "tel": "+38540895163",
    "web": null,
@@ -6172,7 +6128,7 @@
    "mjesto": "Štrigova",
    "adresa": "Štrigova 76",
    "lat": 46.501045,
-   "lng": 16.284522,
+   "lng": 16.284529,
    "tel": "+38540851093",
    "web": null,
    "tjedan": {
