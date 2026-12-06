@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-06T10:32:56.222Z",
+ "azurirano": "2026-12-06T13:53:16.483Z",
  "nadolazeca": "2026-12-06",
  "nedjelje": [
   "2026-09-27",
@@ -21,47 +21,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-06T10:32:56.222Z"
+   "provjereno": "2026-12-06T13:53:16.483Z"
   },
   "Eurospin": {
    "ok": false,
@@ -4520,6 +4520,15 @@
   }
  ],
  "najave": [
+  {
+   "id": "na-YS1zdmlqZWNhLTIv",
+   "naslov": "U Murskom Središću upaljena druga adventska svijeća",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-06",
+   "opis": "U Murskom Središću u subotu, 5. prosinca 2026. godine, paljenjem druge svijeće na adventskom vijencu nastavljeno je obilježavanje adventskog vremena. Druga adventska svijeća poznata je i kao Betlehemska svijeća te…",
+   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-druga-adventska-svijeca-2/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/2-adventska-svijeca-2026-2.webp"
+  },
   {
    "id": "na-PTImYWlkPTEwNjcw",
    "naslov": "Zajedništvom, druženjem i sjećanjem na preminule sugrađane započelo obilježavanje Dana Grada Preloga",
