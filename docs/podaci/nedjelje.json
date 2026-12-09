@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-08T13:24:51.424Z",
+ "azurirano": "2026-12-09T15:03:59.736Z",
  "nadolazeca": "2026-12-13",
  "nedjelje": [
   "2026-10-04",
@@ -20,47 +20,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-08T13:24:51.424Z"
+   "provjereno": "2026-12-09T15:03:59.736Z"
   },
   "Eurospin": {
    "ok": false,
@@ -281,12 +281,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -308,12 +308,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -335,12 +335,12 @@
     "2026-12-13": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -1115,12 +1115,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1554,12 +1554,12 @@
     "2026-12-13": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1862,12 +1862,12 @@
     "2026-12-13": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -2371,15 +2371,15 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": "08:00-18:00",
-    "2026-12-13": null
+    "2026-12-13": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -2971,12 +2971,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -2998,12 +2998,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
-    "pon": null
+    "pon": null,
+    "uto": null
    }
   },
   {
@@ -3234,12 +3234,12 @@
     "2026-12-13": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -4483,13 +4483,58 @@
  ],
  "najave": [
   {
-   "id": "na-YWtvbS1yYWR1Lw==",
-   "naslov": "Izložba u Domu za starije i nemoćne osobe Čakovec – kreativnost, trud i blagdanski duh u svakom radu",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-08",
-   "opis": "U Domu za starije i nemoćne osobe Čakovec i ove je godine, nastavljajući više od četiri desetljeća dugu tradiciju, otvorena Božićna izložba ručnih radova koje s puno ljubavi, kreativnosti i predanosti izrađuju sami…",
-   "link": "https://www.cakovec.hr/izlozba-u-domu-za-starije-i-nemocne-osobe-cakovec-kreativnost-trud-i-blagdanski-duh-u-svakom-radu/",
+   "id": "na-PTImYWlkPTEwNjgw",
+   "naslov": "Tradicionalnom molitvom kod kipa svetog Nikole članovi Nautičkog kluba Labud obilježili Dan Grada",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-09",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10680",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10680_81213_vipro047.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNjcw",
+   "naslov": "Zajedništvom, druženjem i sjećanjem na preminule sugrađane započelo obilježavanje Dana Grada Preloga",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-09",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10670",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10670_81050_vipro002.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNjc2",
+   "naslov": "„Bjelobradi nosi darove“, blagdanska kazališna čarolija za najmlađe",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-09",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10676",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10676_81095_dsc0213.jpg"
+  },
+  {
+   "id": "na-YWdkYWxlbmljLw==",
+   "naslov": "Koncert učenika područnog odjela Umjetničke škole Miroslav Magdalenić",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-09",
+   "opis": "Danas, u srijedu, 9. prosinca 2026. godine, s početkom u 17.30 sati, u Centru za kulturu „Rudar” u Murskom Središću održat će se koncert učenika područnog odjela Umjetničke škole Miroslav Magdalenić Čakovec. Mladi…",
+   "link": "https://mursko-sredisce.hr/koncert-ucenika-podrucnog-odjela-umjetnicke-skole-miroslav-magdalenic/",
    "slika": null
+  },
+  {
+   "id": "na-dS1vYml0ZWxqaS8=",
+   "naslov": "Tradicionalni božićni koncert pod nazivom „Božić u obitelji”",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-08",
+   "opis": "U nedjelju, 13. prosinca 2026. godine, s početkom u 18.00 sati, u Centru za kulturu „Rudar” u Murskom Središću održat će se tradicionalni božićni koncert pod nazivom „Božić u obitelji”, u izvedbi Mješovitog pjevačkog…",
+   "link": "https://mursko-sredisce.hr/tradicionalni-bozicni-koncert-pod-nazivom-bozic-u-obitelji/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Plakat-Bozicni-koncert-scaled.webp"
+  },
+  {
+   "id": "na-ZG9zdGFqYXRpLw==",
+   "naslov": "Advent u Brezju: Djed Božićnjak spustit će se s visina, iznenađenja neće nedostajati",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-12-08",
+   "opis": "Brezje prvi put dobiva svoju adventsku čaroliju. Mališane očekuje nesvakidašnji dolazak Djeda Božićnjaka, mjesto će zasjati u blagdanskom ruhu, a posjetitelje očekuju bogat program, humanitarna priča, povijesne…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/08/advent-u-brezju-djed-bozicnjak-spustit-ce-se-s-visina-iznenadenja-nece-nedostajati/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/viber_image_2026-12-08_11-15-42-698-768x1024-1.jpg"
   },
   {
    "id": "na-c2FqYW0tMjAyNi8=",
@@ -4501,42 +4546,6 @@
    "slika": "https://pribislavec.hr/wp-content/uploads/2026/12/Snimka-zaslona-2026-12-08-134926-716x1024.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNjgw",
-   "naslov": "Tradicionalnom molitvom kod kipa svetog Nikole članovi Nautičkog kluba Labud obilježili Dan Grada",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-08",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10680",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10680_81213_vipro047.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjcw",
-   "naslov": "Zajedništvom, druženjem i sjećanjem na preminule sugrađane započelo obilježavanje Dana Grada Preloga",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-08",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10670",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10670_81050_vipro002.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjc2",
-   "naslov": "„Bjelobradi nosi darove“, blagdanska kazališna čarolija za najmlađe",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-08",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10676",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10676_81095_dsc0213.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjc3",
-   "naslov": "Članovi Nautičkog kluba Labud upalili drugu adventsku svijeću u Prelogu",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-08",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10677",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10677_81113_vipro075.jpg"
-  },
-  {
    "id": "na-bGFuYS1ocnppY2Uv",
    "naslov": "Božićni sajam u Murskom Središću uz dolazak Djeda Božićnjaka i koncert Alana Hržice",
    "opcina": "Mursko Središće",
@@ -4546,49 +4555,22 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/alan-hrzica.webp"
   },
   {
-   "id": "na-emEtbmFqbWxhZGUv",
-   "naslov": "„Božićna avantura“ u Mihovljanu- blagdansko druženje i humanost za najmlađe",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-07",
-   "opis": "Vrijeme Došašća donosi poruke nade i radosti, a upravo su te vrijednosti obilježile ovogodišnji Advent u Mihovljanu. U organizaciji Udruge žena Mihovljan, održano je tradicionalno blagdansko druženje pod nazivom „Božićna…",
-   "link": "https://www.cakovec.hr/bozicna-avantura-u-mihovljanu-blagdansko-druzenje-i-humanost-za-najmlade/",
-   "slika": null
-  },
-  {
-   "id": "na-YS1zdmlqZWNhLTIv",
-   "naslov": "U Murskom Središću upaljena druga adventska svijeća",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-06",
-   "opis": "U Murskom Središću u subotu, 5. prosinca 2026. godine, paljenjem druge svijeće na adventskom vijencu nastavljeno je obilježavanje adventskog vremena. Druga adventska svijeća poznata je i kao Betlehemska svijeća te…",
-   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-druga-adventska-svijeca-2/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/2-adventska-svijeca-2026-2.webp"
-  },
-  {
-   "id": "na-ZXRpdGVsamltYS8=",
-   "naslov": "Druga subota manifestacije „Čakovec u srcu Adventa“ ponovno je ispunila središte Čakovca blagdanskim ugođajem, osmijesima i brojnim posjetiteljima.",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-05",
-   "opis": "Od najmlađih izvođača i humanitarnih akcija do Moto mrazova i sportskih aktivnosti, gradsko je središte tijekom prijepodneva postalo mjesto susreta, druženja i darivanja. Program na pozornici Franjevačkog trga otvorili…",
-   "link": "https://www.cakovec.hr/druga-subota-manifestacije-cakovec-u-srcu-adventa-ponovno-je-ispunila-srediste-cakovca-blagdanskim-ugodajem-osmijesima-i-brojnim-posjetiteljima/",
-   "slika": null
-  },
-  {
-   "id": "na-bS1zcmVkaXNjdS8=",
-   "naslov": "Na blagdan svete Barbare svečano otvoren obnovljeni Vatrogasni dom u Murskom Središću",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-04",
-   "opis": "Na blagdan svete Barbare svečano otvoren obnovljeni Vatrogasni dom u Murskom Središću – investicija vrijedna više od 1,2 milijuna eura Na blagdan svete Barbare, zaštitnice rudara, koji u Murskom Središću ima posebno…",
-   "link": "https://mursko-sredisce.hr/na-blagdan-svete-barbare-svecano-otvoren-obnovljeni-vatrogasni-dom-u-murskom-srediscu/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/eu-dvd-obnova.webp"
-  },
-  {
-   "id": "na-YXNhZGJyZWctNzcv",
-   "naslov": "TRADICIONALNI TURNIR U PIKADU – NK ZASADBREG 77",
+   "id": "na-bmlyLXUtYmVsaS8=",
+   "naslov": "Napeto za kartaškim stolovima: Evo tko je osvojio turnir u beli!",
    "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-04",
-   "opis": "I ove godine NK Zasadbreg 77 organizira sada već tradicionalni turnir u pikadu! Pozivamo sve ljubitelje pikada, dobre zabave i natjecateljskog duha da nam se pridruže i zajedno s nama provedu još jednu odličnu sportsku…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/04/tradicionalni-turnir-u-pikadu-nk-zasadbreg-77/",
-   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/t7e/1/16/1f4c5.png"
+   "objavljeno": "2026-12-07",
+   "opis": "U prostorijama SRC-a Mali Mihaljevec ove je subote bilo posebno živo i natjecateljski raspoloženo. U organizaciji Nogometnog kluba Mali Mihaljevec održan je tradicionalni turnir u beli koji je okupio ljubitelje ove…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/07/napeto-za-kartaskim-stolovima-evo-tko-je-osvojio-turnir-u-beli/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/Bela-turnir-3-1-1024x768.jpg"
+  },
+  {
+   "id": "na-dS10YW1idXJlLw==",
+   "naslov": "ZASADBREG Tamburaši briljirali na petom samostalnom koncertu „U san mi dođu tambure“!",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-12-06",
+   "opis": "Glazba koja budi uspomene, čuva tradiciju i povezuje generacije već petu godinu zaredom ispunjava Dom kulture u Zasadbregu U nedjelju, 6. prosinca, u Domu kulture u Zasadbregu održan je peti samostalni koncert tamburaša…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/06/zasadbreg-tamburasi-briljirali-na-petom-samostalnom-koncertu-u-san-mi-dodu-tambure/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/u-san-mi-dodu-tambure-koncert-1-f50d9288b6fda5b7000dfa2f-1260x945-1-1024x768.webp"
   },
   {
    "id": "na-LWdhcmRpbm92Y3Uv",
@@ -4598,15 +4580,6 @@
    "opis": "",
    "link": "https://www.belica.hr/wp/advent-u-belici-i-gardinovcu/",
    "slika": null
-  },
-  {
-   "id": "na-b3JuYW1lbmF0YS8=",
-   "naslov": "Otkrij sebe – radionica ornamenata",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-02",
-   "opis": "Za kraj godine, diiivna anti-stres radionica koju nam donosi mladi vizualni umjetnik @leo_pavlovic iz Osijeka. Na radionici 𝗢𝘁𝗸𝗿𝗶𝗷 𝘀𝗲𝗯𝗲 𝗨 𝗣𝗘𝗧𝗔𝗞, 𝟭𝟭. 𝗣𝗥𝗢𝗦𝗜𝗡𝗖𝗔 𝗨 𝟭𝟳:𝟬𝟬 u našem ateljeu…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/02/otkrij-sebe-radionica-ornamenata/",
-   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/tfd/1/16/1f9e1.png"
   },
   {
    "id": "na-cmliaXNsYXZlYy8=",
@@ -6067,7 +6040,7 @@
    "web": "https://www.mamica.com.hr/en",
    "tjedan": null,
    "foto": null,
-   "opis": "U idiličnom zelenom okruženju na pola puta između Čakovca i Varaždina, Mamica Pansion & Restoran nudi iznimno udobne sobe, doručak za pamćenje, a restoran odlikuje domaća međimurska kuhinja s modernim…"
+   "opis": null
   },
   {
    "id": "osm-w317781063",
