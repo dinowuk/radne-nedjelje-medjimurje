@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-09T15:03:59.736Z",
+ "azurirano": "2026-12-10T16:58:21.355Z",
  "nadolazeca": "2026-12-13",
  "nedjelje": [
   "2026-10-04",
@@ -20,47 +20,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-09T15:03:59.736Z"
+   "provjereno": "2026-12-10T16:58:21.355Z"
   },
   "Eurospin": {
    "ok": false,
@@ -281,12 +281,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -308,12 +308,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -335,12 +335,12 @@
     "2026-12-13": "08:00-18:00"
    },
    "tjedan": {
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -1115,12 +1115,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1554,12 +1554,12 @@
     "2026-12-13": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1862,12 +1862,12 @@
     "2026-12-13": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -2374,12 +2374,12 @@
     "2026-12-13": "08:00-18:00"
    },
    "tjedan": {
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -2971,12 +2971,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -2998,12 +2998,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
     "pon": null,
-    "uto": null
+    "uto": null,
+    "sri": null
    }
   },
   {
@@ -3234,12 +3234,12 @@
     "2026-12-13": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -4337,20 +4337,20 @@
    "link": "https://eventinfo.com.hr/dogadaj/advent-u-starom-gradu-cakovec2026"
   },
   {
-   "id": "ei-4952",
-   "naslov": "Studio suvremenog plesa “Teuta”: Božićne plesopriče",
-   "od": "2026-12-09",
-   "do": "2026-12-09",
+   "id": "ei-4963",
+   "naslov": "Popularno predavanje petkom: Silvija Kolar-Fodor",
+   "od": "2026-12-11",
+   "do": "2026-12-11",
    "vrijeme": "19:00",
-   "mjesto": "CZK Čakovec",
+   "mjesto": "Multimedijalna dvorana Riznice Međimurja",
    "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "kazalište",
-   "cijena": null,
-   "opis": "U ovoj blagdanskoj radosti Studio suvremenog plesa “TEUTA”, svojim plesnim stvaralaštvom i dragim gostima: Osnovnom baletnom školom Umjetničke škole Miroslav Magdalenić Čakovec Plesnom grupom III.osnovne škole Čakovec Plesno- gimnastičim klubom “FLIK” Šenkovec i Plesno- scenskom…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/studio_suvremenog_plesa__teuta___bo_i_ne_plesopri_e_1795173609.jpeg",
-   "link": "https://eventinfo.com.hr/dogadaj/studio-suvremenog-plesa-teuta-bozicne-plesoprice"
+   "lat": 46.389277,
+   "lng": 16.432363,
+   "kategorija": "predstavljanje",
+   "cijena": "Besplatno",
+   "opis": "Posljednje predavanje u ciklusu Popularnih predavanja petkom u 2026. godini održat će Silvija Kolar-Fodor, predsjednica udruge “Biovrt – u skladu s prirodom”, predavačica i edukatorica o biovrtlarenju. Uz predavanje naslova „Kako u vrtu raditi manje, a uzgojiti više – uz pomoć…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/popularno_predavanje_petkom__silvija_kolar_fodor_1796914170.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/popularno-predavanje-petkom-silvija-kolarfodor"
   },
   {
    "id": "ei-4884",
@@ -4385,6 +4385,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/6-humanitarni-bozicni-buvljak"
   },
   {
+   "id": "ei-4965",
+   "naslov": "Subotnja prijepodneva u Muzeju",
+   "od": "2026-12-12",
+   "do": "2026-12-12",
+   "vrijeme": "10:00",
+   "mjesto": "Muzej Međimurja Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.388878,
+   "lng": 16.431982,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Čekaju nas nove priče, pjesma, igra i kreativnost! Nakon veselog i razigranog prvog susreta, subotnja druženja u Muzeju Međimurja Čakovec nastavljaju se i ove subote, 12. prosinca! Pozivamo sve mališane, njihove roditelje, bake i djedove da nam se pridruže u još jednom…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/subotnja_prijepodneva_u_muzeju_1796916850.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/subotnja-prijepodneva-u-muzeju"
+  },
+  {
    "id": "ei-4949",
    "naslov": "15. Svetomartinski Krampuslauf 2026.",
    "od": "2026-12-12",
@@ -4417,6 +4433,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/krzneni-kradljivci-bozicnih-darova-predstava-s-djedom-mrazom"
   },
   {
+   "id": "ei-4967",
+   "naslov": "NINA BEŠLIĆ: DEMATERIJALIZACIJA PROSTORA – RUBOVI BESKRAJA",
+   "od": "2026-12-17",
+   "do": "2027-01-12",
+   "vrijeme": "10:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "izložba",
+   "cijena": null,
+   "opis": "Otvorenje izložbe: četvrtak, 17. prosinca 2026. u 19.00 sati Kao osobe neprestano se mijenjamo – rastemo, razvijamo se i postupno postajemo nove verzije sebe. Slično se događa i u umjetničkom stvaranju: iz jednoga oblika nastaje drugi koji u sebi sadržava tragove začetne forme,…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/nina_be_li___dematerijalizacija_prostora___rubovi_beskraja_1796917116.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/nina-beslic-dematerijalizacija-prostora-rubovi-beskraja"
+  },
+  {
    "id": "ei-4953",
    "naslov": "Božićni koncert čakovečkih amatera: ZDRAVO BUDI, MLADI KRALJU!",
    "od": "2026-12-17",
@@ -4431,6 +4463,54 @@
    "opis": "Čakovec će i ove godine dočekati Božić glazbom, pjesmom i plesom. Na velikom božićnom koncertu „Zdravo budi, mladi kralju!” na jednoj će se pozornici okupiti više stotina izvođača, od najmlađih pjevača i plesača do iskusnih zborova, solista i orkestralnih glazbenika. Bit će to…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/bo_i_ni_koncert__akove_kih_amatera__zdravo_budi__mladi_kralju__1795173953.png",
    "link": "https://eventinfo.com.hr/dogadaj/bozicni-koncert-cakoveckih-amatera-zdravo-budi-mladi-kralju"
+  },
+  {
+   "id": "ei-4964",
+   "naslov": "Od tradicije do Božićne čarolije",
+   "od": "2026-12-18",
+   "do": "2027-01-20",
+   "vrijeme": null,
+   "mjesto": "Multimedijalna dvorana Riznice Međimurja",
+   "grad": "Čakovec",
+   "lat": 46.389277,
+   "lng": 16.432363,
+   "kategorija": "izložba",
+   "cijena": null,
+   "opis": "Otvorenje: petak, 18. 12. 2026. u 12 sati Koliko se mašte, kreativnosti i ljubavi prema baštini može utkati u jedan dječji rad? Odgovor ćemo dobiti na izložbi „Od tradicije do božićne čarolije” čije je otvorenje u petak, 18. prosinca 2026. godine, u 12 sati, u Multimedijalnoj…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/od_tradicije_do_bo_i_ne__arolije_1796916645.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/od-tradicije-do-bozicne-carolije"
+  },
+  {
+   "id": "ei-4966",
+   "naslov": "Subotnja prijepodneva u Muzeju",
+   "od": "2026-12-19",
+   "do": "2026-12-19",
+   "vrijeme": "10:00",
+   "mjesto": "Muzej Međimurja Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.388878,
+   "lng": 16.431982,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Čekaju nas nove priče, pjesma, igra i kreativnost! Nakon veselog i razigranog prvog susreta, subotnja druženja u Muzeju Međimurja Čakovec nastavljaju se i ove subote, 12. prosinca! Pozivamo sve mališane, njihove roditelje, bake i djedove da nam se pridruže u još jednom…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/subotnja_prijepodneva_u_muzeju_1796916850.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/subotnja-prijepodneva-u-muzeju-2"
+  },
+  {
+   "id": "ei-4968",
+   "naslov": "Dječje gradsko kazalište Čakovec: 3..2…1..Božić!",
+   "od": "2026-12-20",
+   "do": "2026-12-20",
+   "vrijeme": "16:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "5,00 EUR",
+   "opis": "Tipolino i Loki obožavaju Božić. Baš kao i sva djeca. Dvojica najnespretnijih, najsmješnijih i najgladnijih astronauta dobili su sjajnu priliku upravo na Badnju večer. Priliku da pomognu Djedu Mrazu, ali i svim onim čudesnim bićima koja djeci diljem svijeta na božićnu noć dijele…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/m2m-logo.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/djecje-gradsko-kazaliste-cakovec-321bozic"
   },
   {
    "id": "ei-4914",
@@ -4483,10 +4563,19 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNjg1",
+   "naslov": "Otvorena godišnja izložba Likovne udruge Donjeg Međimurja Prelog",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-10",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10685",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10685_81337_vipro036.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNjgw",
    "naslov": "Tradicionalnom molitvom kod kipa svetog Nikole članovi Nautičkog kluba Labud obilježili Dan Grada",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-09",
+   "objavljeno": "2026-12-10",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10680",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10680_81213_vipro047.jpg"
@@ -4495,19 +4584,19 @@
    "id": "na-PTImYWlkPTEwNjcw",
    "naslov": "Zajedništvom, druženjem i sjećanjem na preminule sugrađane započelo obilježavanje Dana Grada Preloga",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-09",
+   "objavljeno": "2026-12-10",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10670",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10670_81050_vipro002.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNjc2",
-   "naslov": "„Bjelobradi nosi darove“, blagdanska kazališna čarolija za najmlađe",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-09",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10676",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10676_81095_dsc0213.jpg"
+   "id": "na-ZS1zYWRyemFqZS8=",
+   "naslov": "Preloška ulica u novom ruhu – Tri milijuna eura za sigurniji promet, biciklističke staze i nove javne sadržaje",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-12-10",
+   "opis": "Grad Čakovec nastavlja s kontinuiranim ulaganjem u prometnu infrastrukturu, a značajni projekti usmjereni na sigurnije, kvalitetnije i funkcionalnije prometno okruženje obilježit će i sljedeće razdoblje. Među…",
+   "link": "https://www.cakovec.hr/preloska-ulica-u-novom-ruhu-tri-milijuna-eura-za-sigurniji-promet-biciklisticke-staze-i-nove-javne-sadrzaje/",
+   "slika": null
   },
   {
    "id": "na-YWdkYWxlbmljLw==",
@@ -4528,15 +4617,6 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Plakat-Bozicni-koncert-scaled.webp"
   },
   {
-   "id": "na-ZG9zdGFqYXRpLw==",
-   "naslov": "Advent u Brezju: Djed Božićnjak spustit će se s visina, iznenađenja neće nedostajati",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-08",
-   "opis": "Brezje prvi put dobiva svoju adventsku čaroliju. Mališane očekuje nesvakidašnji dolazak Djeda Božićnjaka, mjesto će zasjati u blagdanskom ruhu, a posjetitelje očekuju bogat program, humanitarna priča, povijesne…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/08/advent-u-brezju-djed-bozicnjak-spustit-ce-se-s-visina-iznenadenja-nece-nedostajati/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/viber_image_2026-12-08_11-15-42-698-768x1024-1.jpg"
-  },
-  {
    "id": "na-c2FqYW0tMjAyNi8=",
    "naslov": "Božićni sajam 2026",
    "opcina": "Pribislavec",
@@ -4546,13 +4626,13 @@
    "slika": "https://pribislavec.hr/wp-content/uploads/2026/12/Snimka-zaslona-2026-12-08-134926-716x1024.jpg"
   },
   {
-   "id": "na-bGFuYS1ocnppY2Uv",
-   "naslov": "Božićni sajam u Murskom Središću uz dolazak Djeda Božićnjaka i koncert Alana Hržice",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-07",
-   "opis": "U subotu, 19. prosinca 2026., na Šetnici svete Barbare u Murskom Središću održat će se Božićni sajam. Poslijepodne počinje dočekom Djeda Božićnjaka i druženjem uz sajamske kućice, a navečer se program seli u Centar za…",
-   "link": "https://mursko-sredisce.hr/bozicni-sajam-u-murskom-srediscu-uz-dolazak-djeda-bozicnjaka-i-koncert-alana-hrzice/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/alan-hrzica.webp"
+   "id": "na-ZG9zdGFqYXRpLw==",
+   "naslov": "Advent u Brezju: Djed Božićnjak spustit će se s visina, iznenađenja neće nedostajati",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-12-08",
+   "opis": "Brezje prvi put dobiva svoju adventsku čaroliju. Mališane očekuje nesvakidašnji dolazak Djeda Božićnjaka, mjesto će zasjati u blagdanskom ruhu, a posjetitelje očekuju bogat program, humanitarna priča, povijesne…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/08/advent-u-brezju-djed-bozicnjak-spustit-ce-se-s-visina-iznenadenja-nece-nedostajati/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/viber_image_2026-12-08_11-15-42-698-768x1024-1.jpg"
   },
   {
    "id": "na-bmlyLXUtYmVsaS8=",
@@ -4616,15 +4696,6 @@
    "opis": "Općina Selnica poziva najmlađe na veselo božićno druženje uz predstavu „Velika zbrka u zemlji bajki”, koja će se održati u subotu, 19. prosinca 2026. godine, s početkom u 14:00 sati, u Dječjem vrtiću „Selnički zvončići”.…",
    "link": "https://www.selnica.hr/bozicna-predstava-i-darovi-za-djecu-velika-zbrka-u-zemlji-bajki/",
    "slika": "https://www.selnica.hr/cms/wp-content/uploads/2026/11/priredba26.webp"
-  },
-  {
-   "id": "na-a3JhbGpldmVjLTMv",
-   "naslov": "ADVENT U OPĆINI DONJI KRALJEVEC",
-   "opcina": "Donji Kraljevec",
-   "objavljeno": "2026-11-20",
-   "opis": "",
-   "link": "https://www.donjikraljevec.hr/2026/11/20/advent-u-opcini-donji-kraljevec-3/",
-   "slika": "https://www.donjikraljevec.hr/web2019/wp-content/uploads/2026/11/advent2026.jpg"
   }
  ],
  "restorani": [
