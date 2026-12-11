@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-10T16:58:21.355Z",
+ "azurirano": "2026-12-11T18:22:37.182Z",
  "nadolazeca": "2026-12-13",
  "nedjelje": [
   "2026-10-04",
@@ -14,53 +14,105 @@
   "2026-12-06",
   "2026-12-13",
   "2026-12-20",
-  "2026-12-27"
+  "2026-12-27",
+  "2027-01-03",
+  "2027-01-10",
+  "2027-01-17",
+  "2027-01-24",
+  "2027-01-31",
+  "2027-02-07",
+  "2027-02-14",
+  "2027-02-21",
+  "2027-02-28",
+  "2027-03-07",
+  "2027-03-14",
+  "2027-03-21",
+  "2027-03-28",
+  "2027-04-04",
+  "2027-04-11",
+  "2027-04-18",
+  "2027-04-25",
+  "2027-05-02",
+  "2027-05-09",
+  "2027-05-16",
+  "2027-05-23",
+  "2027-05-30",
+  "2027-06-06",
+  "2027-06-13",
+  "2027-06-20",
+  "2027-06-27",
+  "2027-07-04",
+  "2027-07-11",
+  "2027-07-18",
+  "2027-07-25",
+  "2027-08-01",
+  "2027-08-08",
+  "2027-08-15",
+  "2027-08-22",
+  "2027-08-29",
+  "2027-09-05",
+  "2027-09-12",
+  "2027-09-19",
+  "2027-09-26",
+  "2027-10-03",
+  "2027-10-10",
+  "2027-10-17",
+  "2027-10-24",
+  "2027-10-31",
+  "2027-11-07",
+  "2027-11-14",
+  "2027-11-21",
+  "2027-11-28",
+  "2027-12-05",
+  "2027-12-12",
+  "2027-12-19",
+  "2027-12-26"
  ],
  "lanci": {
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-10T16:58:21.355Z"
+   "provjereno": "2026-12-11T18:22:37.182Z"
   },
   "Eurospin": {
    "ok": false,
@@ -70,7 +122,8 @@
   }
  },
  "greske": [
-  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
+  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)",
+  "Restorani: Overpass: HTTP 504"
  ],
  "upozorenja": [
   "Studenac: preskočena \"Trg Dr. Franje Tuđmana 3, Otok\" (ime mjesta postoji i izvan Međimurja)",
@@ -278,15 +331,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": null,
-    "2026-12-13": null
+    "2026-12-13": null,
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -305,15 +359,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": "08:00-18:00",
-    "2026-12-13": null
+    "2026-12-13": null,
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": "07:00-21:00"
+    "sri": "07:00-21:00",
+    "cet": "07:00-21:00"
    }
   },
   {
@@ -332,15 +387,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": null,
-    "2026-12-13": "08:00-18:00"
+    "2026-12-13": "08:00-18:00",
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": "07:00-21:00"
+    "sri": "07:00-21:00",
+    "cet": "07:00-21:00"
    }
   },
   {
@@ -1112,15 +1168,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": "08:00-14:00",
-    "2026-12-13": null
+    "2026-12-13": null,
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -1551,15 +1608,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": null,
-    "2026-12-13": "08:00-14:00"
+    "2026-12-13": "08:00-14:00",
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -1859,15 +1917,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": "08:00-14:00",
-    "2026-12-13": "08:00-14:00"
+    "2026-12-13": "08:00-14:00",
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -2371,15 +2430,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": "08:00-18:00",
-    "2026-12-13": "08:00-18:00"
+    "2026-12-13": "08:00-18:00",
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": "07:00-21:00"
+    "sri": "07:00-21:00",
+    "cet": "07:00-21:00"
    }
   },
   {
@@ -2968,15 +3028,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": null,
-    "2026-12-13": null
+    "2026-12-13": null,
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -2998,12 +3059,12 @@
     "2026-12-13": null
    },
    "tjedan": {
-    "cet": null,
     "pet": null,
     "sub": null,
     "pon": null,
     "uto": null,
-    "sri": null
+    "sri": null,
+    "cet": null
    }
   },
   {
@@ -3231,15 +3292,16 @@
     "2026-11-22": null,
     "2026-11-29": null,
     "2026-12-06": "08:00-14:00",
-    "2026-12-13": "08:00-14:00"
+    "2026-12-13": "08:00-14:00",
+    "2026-12-20": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -4183,7 +4245,59 @@
     "2026-12-06": "09:00-14:00",
     "2026-12-13": "09:00-14:00",
     "2026-12-20": "09:00-14:00",
-    "2026-12-27": "09:00-14:00"
+    "2026-12-27": "09:00-14:00",
+    "2027-01-03": null,
+    "2027-01-10": null,
+    "2027-01-17": "09:00-14:00",
+    "2027-01-24": null,
+    "2027-01-31": "09:00-14:00",
+    "2027-02-07": null,
+    "2027-02-14": "09:00-14:00",
+    "2027-02-21": null,
+    "2027-02-28": null,
+    "2027-03-07": "09:00-14:00",
+    "2027-03-14": null,
+    "2027-03-21": "09:00-14:00",
+    "2027-03-28": null,
+    "2027-04-04": null,
+    "2027-04-11": null,
+    "2027-04-18": "09:00-14:00",
+    "2027-04-25": null,
+    "2027-05-02": null,
+    "2027-05-09": null,
+    "2027-05-16": "09:00-14:00",
+    "2027-05-23": "09:00-14:00",
+    "2027-05-30": null,
+    "2027-06-06": null,
+    "2027-06-13": null,
+    "2027-06-20": null,
+    "2027-06-27": null,
+    "2027-07-04": null,
+    "2027-07-11": null,
+    "2027-07-18": null,
+    "2027-07-25": null,
+    "2027-08-01": null,
+    "2027-08-08": null,
+    "2027-08-15": null,
+    "2027-08-22": null,
+    "2027-08-29": null,
+    "2027-09-05": "09:00-14:00",
+    "2027-09-12": null,
+    "2027-09-19": null,
+    "2027-09-26": null,
+    "2027-10-03": null,
+    "2027-10-10": null,
+    "2027-10-17": "09:00-14:00",
+    "2027-10-24": "09:00-14:00",
+    "2027-10-31": "09:00-14:00",
+    "2027-11-07": null,
+    "2027-11-14": null,
+    "2027-11-21": null,
+    "2027-11-28": "09:00-14:00",
+    "2027-12-05": "09:00-14:00",
+    "2027-12-12": "09:00-14:00",
+    "2027-12-19": "09:00-14:00",
+    "2027-12-26": null
    },
    "tjedan": {
     "pon": "09:00-21:00",
@@ -4509,7 +4623,7 @@
    "kategorija": "kazalište",
    "cijena": "5,00 EUR",
    "opis": "Tipolino i Loki obožavaju Božić. Baš kao i sva djeca. Dvojica najnespretnijih, najsmješnijih i najgladnijih astronauta dobili su sjajnu priliku upravo na Badnju večer. Priliku da pomognu Djedu Mrazu, ali i svim onim čudesnim bićima koja djeci diljem svijeta na božićnu noć dijele…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/m2m-logo.jpg",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/dje_je_gradsko_kazali_te__akovec__3__2___1__bo_i___1796977452.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/djecje-gradsko-kazaliste-cakovec-321bozic"
   },
   {
@@ -4559,6 +4673,70 @@
    "opis": "Tradicionalni Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije 30. prosinca vraća se u Čakovec. Večer prije Silvestrova, odnosno, na pretposljednji dan u godini imat ćemo priliku uživati u skladbama kakve se slušaju čak u i slavnom Musikvereinu te osjetiti…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/novogodi_nji_koncert_simfonijskog_orkestra_hrvatske_radiotelevizije_1794218759.png",
    "link": "https://eventinfo.com.hr/dogadaj/novogodisnji-koncert-simfonijskog-orkestra-hrvatske-radiotelevizije2026"
+  },
+  {
+   "id": "ei-4969",
+   "naslov": "OVO JE ZA CIJELI ŽIVOT - 9. Dani smijeha u Čakovcu",
+   "od": "2027-01-28",
+   "do": "2027-01-28",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "15,00 EUR",
+   "opis": "Poštovane dame i gospodo, Ljubomir Kerekeš završio je na sudu. Tužbu je pokrenula Republika Hrvatska jer je, svima dobro poznati hrvatski glumac, ozbiljno oštetio hrvatsku automobilsku industriju. Obitelj Kerekeš pridružila se tužitelju jer je, zbog neutažive želje Ljubomira…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/ovo_je_za_cijeli__ivot___9__dani_smijeha_u__akovcu_1796975888.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/ovo-je-za-cijeli-zivot-9-dani-smijeha-u-cakovcu"
+  },
+  {
+   "id": "ei-4970",
+   "naslov": "MAMA SE VRAĆA - 9. Dani smijeha u Čakovcu",
+   "od": "2027-01-29",
+   "do": "2027-01-29",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "18,00 EUR",
+   "opis": "Ocu Marku (Zlatan Zuhrić) i sinu Žarku (Tin Sedlar) prijekopotrebna je ženska ruka. Malo su se previše opustili i trebalo bi uvesti reda. “Mama se vraća” svojevrsni je nastavak predstava “Ocat i sin” i “Kad u vojsku pođem”, iako ne ovisi o njima. Otac i sin ponovo imaju neke…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/mama_se_vra_a___9__dani_smijeha_u__akovcu_1796976211.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/mama-se-vraca-9-dani-smijeha-u-cakovcu"
+  },
+  {
+   "id": "ei-4971",
+   "naslov": "KAJ KAK? DO IBERLAUFA! - 9. DANI SMIJEHA U ČAKOVCU",
+   "od": "2027-01-30",
+   "do": "2027-01-30",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "18,00 EUR",
+   "opis": "Kaj kak? Do iberlaufa! je šesti po redu šou u Aleksovih 7 godina staža na Stand up sceni. Kak se ponašati kad postaneš deda, a još si dijete u duši? Kak živjeti sa spoznajom da si u drugom poluvremenu života? Kaj kak?! Do iberlaufa! Da, išel sam prvi put na tajlandsku masažu,…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/kaj_kak__do_iberlaufa____9__dani_smijeha_u__akovcu_1796977287.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/kaj-kak-do-iberlaufa-9-dani-smijeha-u-cakovcu"
+  },
+  {
+   "id": "ei-4972",
+   "naslov": "OVO JE ZA CIJELI ŽIVOT - 9. Dani smijeha u Čakovcu",
+   "od": "2027-01-31",
+   "do": "2027-01-31",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "15,00 EUR",
+   "opis": "Poštovane dame i gospodo, Ljubomir Kerekeš završio je na sudu. Tužbu je pokrenula Republika Hrvatska jer je, svima dobro poznati hrvatski glumac, ozbiljno oštetio hrvatsku automobilsku industriju. Obitelj Kerekeš pridružila se tužitelju jer je, zbog neutažive želje Ljubomira…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/ovo_je_za_cijeli__ivot___9__dani_smijeha_u__akovcu_1796975888.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/ovo-je-za-cijeli-zivot-9-dani-smijeha-u-cakovcu-2"
   }
  ],
  "najave": [
@@ -4566,7 +4744,7 @@
    "id": "na-PTImYWlkPTEwNjg1",
    "naslov": "Otvorena godišnja izložba Likovne udruge Donjeg Međimurja Prelog",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-10",
+   "objavljeno": "2026-12-11",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10685",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10685_81337_vipro036.jpg"
@@ -4575,28 +4753,10 @@
    "id": "na-PTImYWlkPTEwNjgw",
    "naslov": "Tradicionalnom molitvom kod kipa svetog Nikole članovi Nautičkog kluba Labud obilježili Dan Grada",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-10",
+   "objavljeno": "2026-12-11",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10680",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10680_81213_vipro047.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjcw",
-   "naslov": "Zajedništvom, druženjem i sjećanjem na preminule sugrađane započelo obilježavanje Dana Grada Preloga",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-10",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10670",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10670_81050_vipro002.jpg"
-  },
-  {
-   "id": "na-ZS1zYWRyemFqZS8=",
-   "naslov": "Preloška ulica u novom ruhu – Tri milijuna eura za sigurniji promet, biciklističke staze i nove javne sadržaje",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-10",
-   "opis": "Grad Čakovec nastavlja s kontinuiranim ulaganjem u prometnu infrastrukturu, a značajni projekti usmjereni na sigurnije, kvalitetnije i funkcionalnije prometno okruženje obilježit će i sljedeće razdoblje. Među…",
-   "link": "https://www.cakovec.hr/preloska-ulica-u-novom-ruhu-tri-milijuna-eura-za-sigurniji-promet-biciklisticke-staze-i-nove-javne-sadrzaje/",
-   "slika": null
   },
   {
    "id": "na-YWdkYWxlbmljLw==",
