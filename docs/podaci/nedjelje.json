@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-12T07:06:21.979Z",
+ "azurirano": "2026-12-12T16:59:57.488Z",
  "nadolazeca": "2026-12-13",
  "nedjelje": [
   "2026-10-04",
@@ -72,47 +72,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 10,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-12T07:06:21.979Z"
+   "provjereno": "2026-12-12T16:59:57.488Z"
   },
   "Eurospin": {
    "ok": false,
@@ -391,11 +391,11 @@
    },
    "tjedan": {
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00",
-    "uto": "07:00-21:00",
-    "sri": "07:00-21:00",
-    "cet": "07:00-21:00",
-    "pet": "07:00-21:00"
+    "pon": "07:00-22:00",
+    "uto": "07:00-22:00",
+    "sri": "07:00-22:00",
+    "cet": "07:00-22:00",
+    "pet": "07:00-22:00"
    }
   },
   {
