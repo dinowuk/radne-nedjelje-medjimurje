@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-15T21:50:33.620Z",
+ "azurirano": "2026-12-16T13:34:31.278Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-15T21:50:33.620Z"
+   "provjereno": "2026-12-16T13:34:31.278Z"
   },
   "Eurospin": {
    "ok": false,
@@ -333,12 +333,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -361,12 +361,12 @@
     "2026-12-20": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-22:00",
     "pet": "07:00-22:00",
     "sub": "07:00-22:00",
-    "pon": "07:00-22:00"
+    "pon": "07:00-22:00",
+    "uto": "07:00-22:00"
    }
   },
   {
@@ -389,12 +389,12 @@
     "2026-12-20": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-22:00",
     "pet": "07:00-22:00",
     "sub": "07:00-22:00",
-    "pon": "07:00-22:00"
+    "pon": "07:00-22:00",
+    "uto": "07:00-22:00"
    }
   },
   {
@@ -1167,12 +1167,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1603,12 +1603,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1907,12 +1907,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -2411,12 +2411,12 @@
     "2026-12-20": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -3007,12 +3007,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -3035,12 +3035,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
-    "pon": null
+    "pon": null,
+    "uto": null
    }
   },
   {
@@ -3272,12 +3272,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -3800,12 +3800,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -4356,22 +4356,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/cakovec-u-srcu-adventa2026"
   },
   {
-   "id": "ei-4941",
-   "naslov": "Odsjek za likovnu kulturu i likovnu umjetnost Umjetničke akademije Sveučilišta u Splitu",
-   "od": "2026-11-26",
-   "do": "2026-12-15",
-   "vrijeme": null,
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "izložba",
-   "cijena": null,
-   "opis": "Otvorenje izložbe: četvrtak, 26. studenoga 2026. u 19.00 sati Odsjek za likovnu kulturu i likovnu umjetnost Umjetničke akademije Sveučilišta u Splitu Na skupnoj izložbi svoje grafičke radove predstavljaju mlade umjetnice Sara Dorčić, Nina Grebenar, Viktorija Ivelja, Lucia Lukšić,…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/odsjek_za_likovnu_kulturu_i_likovnu_umjetnost_umjetni_ke_akademije_sveu_ili_ta_u_splitu_1794218346.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/odsjek-za-likovnu-kulturu-i-likovnu-umjetnost-umjetnicke-akademije-sveucilista-u-splitu"
-  },
-  {
    "id": "ei-4962",
    "naslov": "Advent na Mađerkinom bregu",
    "od": "2026-11-28",
@@ -4665,7 +4649,7 @@
    "id": "na-PTImYWlkPTEwNjk2",
    "naslov": "Priče iz davnine i božićni sajam u Draškovcu povezali generacije",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-15",
+   "objavljeno": "2026-12-16",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10696",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10696_81483_vipro028.jpg"
@@ -4674,7 +4658,7 @@
    "id": "na-PTImYWlkPTEwNjk0",
    "naslov": "Treću adventsku svijeću u Prelogu upalili članovi Lovačkog društva „Prepelica“",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-15",
+   "objavljeno": "2026-12-16",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10694",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
@@ -4683,7 +4667,7 @@
    "id": "na-PTImYWlkPTEwNjk1",
    "naslov": "Božićni sajam u Prelogu okupio brojne izlagače i posjetitelje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-15",
+   "objavljeno": "2026-12-16",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10695",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10695_81439_vipro051.jpg"
@@ -4692,10 +4676,19 @@
    "id": "na-PTImYWlkPTEwNjg1",
    "naslov": "Otvorena godišnja izložba Likovne udruge Donjeg Međimurja Prelog",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-15",
+   "objavljeno": "2026-12-16",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10685",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10685_81337_vipro036.jpg"
+  },
+  {
+   "id": "na-anUtdXN0YW5vdmUv",
+   "naslov": "Pučko otvoreno učilište Čakovec proslavilo 66 godina: Više od 13.000 polaznika, 40 projekata i nova poglavlja u razvoju ustanove",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-12-16",
+   "opis": "Od Narodnog sveučilišta osnovanog 1960. godine do suvremene ustanove za obrazovanje odraslih koja povezuje lokalnu zajednicu s europskim obrazovnim prostorom – Pučko otvoreno učilište Čakovec obilježilo je 66 godina…",
+   "link": "https://www.cakovec.hr/pucko-otvoreno-uciliste-cakovec-proslavilo-66-godina-vise-od-13-000-polaznika-40-projekata-i-nova-poglavlja-u-razvoju-ustanove/",
+   "slika": null
   },
   {
    "id": "na-b20tbXJhem9tLw==",
@@ -4723,15 +4716,6 @@
    "opis": "Pred nama je posljednji adventski vikend, a najsjeverniji hrvatski grad pripremio je još jednu subotu ispunjenu blagdanskim druženjem, dječjim veseljem i glazbom. Svega nekoliko dana prije Božića, Mursko Središće ugostit…",
    "link": "https://mursko-sredisce.hr/ove-subote-bozicni-sajam-dolazak-djeda-bozicnjaka-i-vecer-slavljenja-s-alanom-hrzicom/",
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-sajam.webp"
-  },
-  {
-   "id": "na-bGVtZW5pY2FtYS8=",
-   "naslov": "Adventsko druženje u Slemenicama",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-14",
-   "opis": "Advent je vrijeme kada svakodnevica nakratko uspori, kada se više nego inače okrećemo jedni drugima, a toplina zajedničkog druženja postaje najljepši blagdanski ukras. Upravo takvu večer, ispunjenu pjesmom, recitacijama,…",
-   "link": "https://www.cakovec.hr/adventsko-druzenje-u-slemenicama/",
-   "slika": null
   },
   {
    "id": "na-YS1yYWRvc3RpLw==",
