@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-16T13:34:31.278Z",
+ "azurirano": "2026-12-17T08:35:37.291Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-16T13:34:31.278Z"
+   "provjereno": "2026-12-17T08:35:37.291Z"
   },
   "Eurospin": {
    "ok": false,
@@ -121,7 +121,8 @@
   }
  },
  "greske": [
-  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
+  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)",
+  "Restorani: Overpass: HTTP 504"
  ],
  "upozorenja": [
   "Studenac: preskočena \"Trg Dr. Franje Tuđmana 3, Otok\" (ime mjesta postoji i izvan Međimurja)",
@@ -333,12 +334,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -361,12 +362,12 @@
     "2026-12-20": "08:00-18:00"
    },
    "tjedan": {
-    "sri": "07:00-22:00",
     "cet": "07:00-22:00",
     "pet": "07:00-22:00",
     "sub": "07:00-22:00",
     "pon": "07:00-22:00",
-    "uto": "07:00-22:00"
+    "uto": "07:00-22:00",
+    "sri": "07:00-22:00"
    }
   },
   {
@@ -389,12 +390,12 @@
     "2026-12-20": "08:00-18:00"
    },
    "tjedan": {
-    "sri": "07:00-22:00",
     "cet": "07:00-22:00",
     "pet": "07:00-22:00",
     "sub": "07:00-22:00",
     "pon": "07:00-22:00",
-    "uto": "07:00-22:00"
+    "uto": "07:00-22:00",
+    "sri": "07:00-22:00"
    }
   },
   {
@@ -556,7 +557,9 @@
     "2026-11-29": null,
     "2026-12-06": "07:00-14:00",
     "2026-12-13": "07:00-14:00",
-    "2026-12-20": "07:00-14:00"
+    "2026-12-20": "07:00-14:00",
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -584,7 +587,8 @@
     "2026-11-29": null,
     "2026-12-06": "08:00-16:00",
     "2026-12-13": "08:00-16:00",
-    "2026-12-20": "08:00-16:00"
+    "2026-12-20": "08:00-16:00",
+    "2027-01-03": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -1167,12 +1171,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1603,12 +1607,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1907,12 +1911,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -2411,12 +2415,12 @@
     "2026-12-20": "08:00-18:00"
    },
    "tjedan": {
-    "sri": "07:00-21:00",
     "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -3007,12 +3011,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -3035,12 +3039,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
     "pon": null,
-    "uto": null
+    "uto": null,
+    "sri": null
    }
   },
   {
@@ -3145,7 +3149,9 @@
     "2026-11-29": "08:00-15:00",
     "2026-12-06": "08:00-15:00",
     "2026-12-13": "08:00-15:00",
-    "2026-12-20": "08:00-15:00"
+    "2026-12-20": "08:00-15:00",
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -3272,12 +3278,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -3800,12 +3806,12 @@
     "2026-12-20": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -4649,7 +4655,7 @@
    "id": "na-PTImYWlkPTEwNjk2",
    "naslov": "Priče iz davnine i božićni sajam u Draškovcu povezali generacije",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-16",
+   "objavljeno": "2026-12-17",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10696",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10696_81483_vipro028.jpg"
@@ -4658,7 +4664,7 @@
    "id": "na-PTImYWlkPTEwNjk0",
    "naslov": "Treću adventsku svijeću u Prelogu upalili članovi Lovačkog društva „Prepelica“",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-16",
+   "objavljeno": "2026-12-17",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10694",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
@@ -4667,19 +4673,10 @@
    "id": "na-PTImYWlkPTEwNjk1",
    "naslov": "Božićni sajam u Prelogu okupio brojne izlagače i posjetitelje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-16",
+   "objavljeno": "2026-12-17",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10695",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10695_81439_vipro051.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNjg1",
-   "naslov": "Otvorena godišnja izložba Likovne udruge Donjeg Međimurja Prelog",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-16",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10685",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10685_81337_vipro036.jpg"
   },
   {
    "id": "na-anUtdXN0YW5vdmUv",
