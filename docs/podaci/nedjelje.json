@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-17T08:35:37.291Z",
+ "azurirano": "2026-12-18T08:27:56.059Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-17T08:35:37.291Z"
+   "provjereno": "2026-12-18T08:27:56.059Z"
   },
   "Eurospin": {
    "ok": false,
@@ -121,8 +121,7 @@
   }
  },
  "greske": [
-  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)",
-  "Restorani: Overpass: HTTP 504"
+  "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
  ],
  "upozorenja": [
   "Studenac: preskočena \"Trg Dr. Franje Tuđmana 3, Otok\" (ime mjesta postoji i izvan Međimurja)",
@@ -331,15 +330,16 @@
     "2026-11-29": null,
     "2026-12-06": null,
     "2026-12-13": null,
-    "2026-12-20": null
+    "2026-12-20": null,
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -359,15 +359,16 @@
     "2026-11-29": null,
     "2026-12-06": "08:00-18:00",
     "2026-12-13": null,
-    "2026-12-20": "08:00-18:00"
+    "2026-12-20": "08:00-18:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-22:00",
     "pet": "07:00-22:00",
     "sub": "07:00-22:00",
     "pon": "07:00-22:00",
     "uto": "07:00-22:00",
-    "sri": "07:00-22:00"
+    "sri": "07:00-22:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -387,15 +388,16 @@
     "2026-11-29": null,
     "2026-12-06": null,
     "2026-12-13": "08:00-18:00",
-    "2026-12-20": "08:00-18:00"
+    "2026-12-20": "08:00-18:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-22:00",
     "pet": "07:00-22:00",
     "sub": "07:00-22:00",
     "pon": "07:00-22:00",
     "uto": "07:00-22:00",
-    "sri": "07:00-22:00"
+    "sri": "07:00-22:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -559,7 +561,10 @@
     "2026-12-13": "07:00-14:00",
     "2026-12-20": "07:00-14:00",
     "2027-01-03": null,
-    "2027-01-10": null
+    "2027-01-10": null,
+    "2027-01-24": null,
+    "2027-02-07": null,
+    "2027-03-28": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -588,7 +593,12 @@
     "2026-12-06": "08:00-16:00",
     "2026-12-13": "08:00-16:00",
     "2026-12-20": "08:00-16:00",
-    "2027-01-03": null
+    "2027-01-03": null,
+    "2027-01-17": null,
+    "2027-01-24": null,
+    "2027-01-31": null,
+    "2027-02-07": null,
+    "2027-03-28": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -1168,15 +1178,16 @@
     "2026-11-29": null,
     "2026-12-06": "08:00-14:00",
     "2026-12-13": null,
-    "2026-12-20": null
+    "2026-12-20": null,
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -1604,15 +1615,16 @@
     "2026-11-29": null,
     "2026-12-06": null,
     "2026-12-13": "08:00-14:00",
-    "2026-12-20": "08:00-14:00"
+    "2026-12-20": "08:00-14:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -1908,15 +1920,16 @@
     "2026-11-29": null,
     "2026-12-06": "08:00-14:00",
     "2026-12-13": "08:00-14:00",
-    "2026-12-20": "08:00-14:00"
+    "2026-12-20": "08:00-14:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -2412,15 +2425,16 @@
     "2026-11-29": null,
     "2026-12-06": "08:00-18:00",
     "2026-12-13": "08:00-18:00",
-    "2026-12-20": "08:00-18:00"
+    "2026-12-20": "08:00-18:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-21:00",
     "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": "07:00-21:00"
+    "sri": "07:00-21:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -3008,15 +3022,16 @@
     "2026-11-29": null,
     "2026-12-06": null,
     "2026-12-13": null,
-    "2026-12-20": "08:00-14:00"
+    "2026-12-20": "08:00-14:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -3039,12 +3054,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "cet": null,
     "pet": null,
     "sub": null,
     "pon": null,
     "uto": null,
-    "sri": null
+    "sri": null,
+    "cet": null
    }
   },
   {
@@ -3151,7 +3166,11 @@
     "2026-12-13": "08:00-15:00",
     "2026-12-20": "08:00-15:00",
     "2027-01-03": null,
-    "2027-01-10": null
+    "2027-01-10": null,
+    "2027-01-17": null,
+    "2027-01-24": null,
+    "2027-02-07": null,
+    "2027-03-28": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -3275,15 +3294,16 @@
     "2026-11-29": null,
     "2026-12-06": "08:00-14:00",
     "2026-12-13": "08:00-14:00",
-    "2026-12-20": "08:00-14:00"
+    "2026-12-20": "08:00-14:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -3803,15 +3823,16 @@
    "lat": 46.5006398,
    "lng": 16.2872459,
    "nedjelje": {
-    "2026-12-20": "08:00-14:00"
+    "2026-12-20": "08:00-14:00",
+    "2026-12-27": null
    },
    "tjedan": {
-    "cet": "07:00-20:00",
     "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": "07:00-20:00"
+    "sri": "07:00-20:00",
+    "cet": "07:00-17:00"
    }
   },
   {
@@ -4362,20 +4383,20 @@
    "link": "https://eventinfo.com.hr/dogadaj/cakovec-u-srcu-adventa2026"
   },
   {
-   "id": "ei-4962",
-   "naslov": "Advent na Mađerkinom bregu",
+   "id": "ei-4958",
+   "naslov": "ADVENT U ŠTRIGOVI",
    "od": "2026-11-28",
    "do": "2027-01-06",
    "vrijeme": null,
-   "mjesto": "Vidikovac Mađerkin breg",
-   "grad": "Robadje",
-   "lat": 46.492424,
-   "lng": 16.261568,
+   "mjesto": "Štrigova",
+   "grad": "Štrigova",
+   "lat": 46.500372,
+   "lng": 16.287478,
    "kategorija": "ostalo",
    "cijena": "Besplatno",
-   "opis": "Snježna čarolija na Mađerki! Pozivamo vas da nam se pridružite u blagdanskoj atmosferi, uživate u zimskim čarima i prekrasnom pogledu koji je u ovo doba godine još posebniji. 19.12. u 16:00 sati stiže nam Djed Božićnjak koji će razveseliti najmlađe i darivati djecu! 31.12.…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_na_ma_erkinom_bregu_1796719871.jpeg",
-   "link": "https://eventinfo.com.hr/dogadaj/advent-na-maderkinom-bregu"
+   "opis": "Pridružite nam se u Štrigovi tijekom najljepšeg razdoblja u godini, onog adventskog. Od 28. studenog 2026. godine do 06. siječnja 2027. godine očekuje vas pregršt događanja u sklopu Adventa u Štrigovi, od paljenja adventskih svijeća do prigodnih koncerata. Posjetite i Vidikovac…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_u__trigovi_1796125841.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/advent-u-strigovi2026"
   },
   {
    "id": "ei-4961",
@@ -4394,20 +4415,20 @@
    "link": "https://eventinfo.com.hr/dogadaj/advent-u-svetom-martinu-na-muri2026"
   },
   {
-   "id": "ei-4958",
-   "naslov": "ADVENT U ŠTRIGOVI",
+   "id": "ei-4962",
+   "naslov": "Advent na Mađerkinom bregu",
    "od": "2026-11-28",
    "do": "2027-01-06",
    "vrijeme": null,
-   "mjesto": "Štrigova",
-   "grad": "Štrigova",
-   "lat": 46.500372,
-   "lng": 16.287478,
+   "mjesto": "Vidikovac Mađerkin breg",
+   "grad": "Robadje",
+   "lat": 46.492424,
+   "lng": 16.261568,
    "kategorija": "ostalo",
    "cijena": "Besplatno",
-   "opis": "Pridružite nam se u Štrigovi tijekom najljepšeg razdoblja u godini, onog adventskog. Od 28. studenog 2026. godine do 06. siječnja 2027. godine očekuje vas pregršt događanja u sklopu Adventa u Štrigovi, od paljenja adventskih svijeća do prigodnih koncerata. Posjetite i Vidikovac…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_u__trigovi_1796125841.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/advent-u-strigovi2026"
+   "opis": "Snježna čarolija na Mađerki! Pozivamo vas da nam se pridružite u blagdanskoj atmosferi, uživate u zimskim čarima i prekrasnom pogledu koji je u ovo doba godine još posebniji. 19.12. u 16:00 sati stiže nam Djed Božićnjak koji će razveseliti najmlađe i darivati djecu! 31.12.…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_na_ma_erkinom_bregu_1796719871.jpeg",
+   "link": "https://eventinfo.com.hr/dogadaj/advent-na-maderkinom-bregu"
   },
   {
    "id": "ei-4960",
@@ -4456,22 +4477,6 @@
    "opis": "Otvorenje izložbe: četvrtak, 17. prosinca 2026. u 19.00 sati Kao osobe neprestano se mijenjamo – rastemo, razvijamo se i postupno postajemo nove verzije sebe. Slično se događa i u umjetničkom stvaranju: iz jednoga oblika nastaje drugi koji u sebi sadržava tragove začetne forme,…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/nina_be_li___dematerijalizacija_prostora___rubovi_beskraja_1796917116.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/nina-beslic-dematerijalizacija-prostora-rubovi-beskraja"
-  },
-  {
-   "id": "ei-4953",
-   "naslov": "Božićni koncert čakovečkih amatera: ZDRAVO BUDI, MLADI KRALJU!",
-   "od": "2026-12-17",
-   "do": "2026-12-17",
-   "vrijeme": "20:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "koncert",
-   "cijena": "10,00 EUR",
-   "opis": "Čakovec će i ove godine dočekati Božić glazbom, pjesmom i plesom. Na velikom božićnom koncertu „Zdravo budi, mladi kralju!” na jednoj će se pozornici okupiti više stotina izvođača, od najmlađih pjevača i plesača do iskusnih zborova, solista i orkestralnih glazbenika. Bit će to…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/bo_i_ni_koncert__akove_kih_amatera__zdravo_budi__mladi_kralju__1795173953.png",
-   "link": "https://eventinfo.com.hr/dogadaj/bozicni-koncert-cakoveckih-amatera-zdravo-budi-mladi-kralju"
   },
   {
    "id": "ei-4964",
@@ -4655,7 +4660,7 @@
    "id": "na-PTImYWlkPTEwNjk2",
    "naslov": "Priče iz davnine i božićni sajam u Draškovcu povezali generacije",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-17",
+   "objavljeno": "2026-12-18",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10696",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10696_81483_vipro028.jpg"
@@ -4664,7 +4669,7 @@
    "id": "na-PTImYWlkPTEwNjk0",
    "naslov": "Treću adventsku svijeću u Prelogu upalili članovi Lovačkog društva „Prepelica“",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-17",
+   "objavljeno": "2026-12-18",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10694",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
@@ -4673,10 +4678,28 @@
    "id": "na-PTImYWlkPTEwNjk1",
    "naslov": "Božićni sajam u Prelogu okupio brojne izlagače i posjetitelje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-17",
+   "objavljeno": "2026-12-18",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10695",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10695_81439_vipro051.jpg"
+  },
+  {
+   "id": "na-cmVwdWJsaWtlLw==",
+   "naslov": "Advent Run ponovno donosi blagdanski duh na čakovečki Trg Republike",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-12-18",
+   "opis": "Zajednica sportskih udruga Grada Čakovca, Turistička zajednica Grada Čakovca, Udruga Naša djeca i Atletski klub Međimurje organiziraju Advent Run, božićno humanitarno trčanje koje će u subotu, 19. prosinca 2026. godine,…",
+   "link": "https://www.cakovec.hr/advent-run-ponovno-donosi-blagdanski-duh-na-cakovecki-trg-republike/",
+   "slika": null
+  },
+  {
+   "id": "na-LW9wY2luZS0yLw==",
+   "naslov": "Općina Donji Kraljevec organizira druženje uz večeru studenata s predstavnicima Općine",
+   "opcina": "Donji Kraljevec",
+   "objavljeno": "2026-12-17",
+   "opis": "",
+   "link": "https://www.donjikraljevec.hr/2026/12/17/opcina-donji-kraljevec-organizira-druzenje-uz-veceru-studenata-s-predstavnicima-opcine-2/",
+   "slika": null
   },
   {
    "id": "na-anUtdXN0YW5vdmUv",
@@ -4794,15 +4817,6 @@
    "opis": "",
    "link": "https://orehovica.hr/advent-u-opcini-orehovica-paljenje-1-adventske-svijece/",
    "slika": "https://orehovica.hr/wp-content/uploads/2026/11/Paljenje-1.-adventske-svijece_aa9bcee4-ffee-4f13-99f1-98e5491584f6-274x300.jpg"
-  },
-  {
-   "id": "na-LzI0L2FkdmVudC8=",
-   "naslov": "Advent",
-   "opcina": "Šenkovec",
-   "objavljeno": "2026-11-24",
-   "opis": "",
-   "link": "https://senkovec.hr/2026/11/24/advent/",
-   "slika": null
   },
   {
    "id": "na-ZW1samktYmFqa2kv",
@@ -5404,8 +5418,8 @@
     "sub": "09:00-23:00",
     "ned": "09:00-23:00"
    },
-   "foto": "https://pomodoro.hr/wp-content/uploads/2020/12/Izrezak.png",
-   "opis": "Pizza – jer ljubav na svim jezicima ima isto ime – jelo kojem smo posvetili najviše pažnje, pomnoodabranih sastojaka poput San Marzano rajčica, brašna visokog udjela proteina, duga…"
+   "foto": null,
+   "opis": null
   },
   {
    "id": "osm-n12196669020",
