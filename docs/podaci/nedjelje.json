@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-18T08:27:56.059Z",
+ "azurirano": "2026-12-18T18:59:20.894Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T08:27:56.059Z"
+   "provjereno": "2026-12-18T18:59:20.894Z"
   },
   "Eurospin": {
    "ok": false,
@@ -4511,6 +4511,102 @@
    "link": "https://eventinfo.com.hr/dogadaj/subotnja-prijepodneva-u-muzeju-2"
   },
   {
+   "id": "ei-4984",
+   "naslov": "Sajam gramofonskih ploča",
+   "od": "2026-12-19",
+   "do": "2026-12-19",
+   "vrijeme": "10:00",
+   "mjesto": "Klub Prostor, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.384778,
+   "lng": 16.430318,
+   "kategorija": "sajam",
+   "cijena": null,
+   "opis": "Udruga Zvuk Vinila Sjever i Centar za Mlade Čakovec pozivaju Vas na dvadeset i treće izdanje Sajma gramofonskih ploča Božićno izdanje u Čakovcu. U alternativnom ambijentu koncertnog kluba čekaju Vas već poznati izlagači, opuštena atmosfera te glazbena podloga s gramofonskih ploča…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/sajam_gramofonskih_plo_a___bo_i_no_izdanje_1797598779.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/sajam-gramofonskih-ploca"
+  },
+  {
+   "id": "ei-4983",
+   "naslov": "Humanitarna utrka Advent Run Čakovec",
+   "od": "2026-12-19",
+   "do": "2026-12-19",
+   "vrijeme": "11:00",
+   "mjesto": "Trg republike, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.390154,
+   "lng": 16.43475,
+   "kategorija": "sport",
+   "cijena": "3,00 € / 7,00 €",
+   "opis": "U subotu, 19. prosinca 2026. godine, s početkom u 11:00 sati, u Čakovcu će se održati humanitarna utrka ADVENT RUN ČAKOVEC Start i cilj utrke nalaze se na novouređenom Trgu Republike u Čakovcu, a duljina staze iznosi 2 km. Utrku organiziraju Zajednica sportskih udruga Grada…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/humanitarna_utrka_advent_run__akovec_1797602903.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/humanitarna-utrka-advent-run-cakovec"
+  },
+  {
+   "id": "ei-4985",
+   "naslov": "Premotaj na Božić | Božićni disco za velike i male",
+   "od": "2026-12-19",
+   "do": "2026-12-19",
+   "vrijeme": "17:00",
+   "mjesto": "Trg republike, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.390154,
+   "lng": 16.43475,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Premotajte na Božić! Ove subote plešemo dvaput. Mali disco za najmlađe zagrijava atmosferu kod Doma sindikata, a navečer se zabava seli na Franjevački trg, gdje uz DJ I’m vrtimo božićne hitove koje svi znamo napamet. Subota, 19. 12. 17–19 h · Dom sindikata · mali disco 19:30–22 h…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/premotaj_na_bo_i____bo_i_ni_disco_za_velike_i_male_1797603448.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/premotaj-na-bozic-bozicni-disco-za-velike-i-male"
+  },
+  {
+   "id": "ei-4979",
+   "naslov": "14. Maraton kratkometražnog filma DOMAĆI MALI MARATONCI",
+   "od": "2026-12-19",
+   "do": "2026-12-20",
+   "vrijeme": "18:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": "Besplatno",
+   "opis": "19. i 20. prosinca 2026. u 18.00 sati / Ulaz je besplatan, besplatne ulaznice se podižu na blagajni Centra #14 Maraton kratkometražnog filma DOMAĆI MALI MARATONCI Domaći mali maratonci – blok hrvatskih filmova za djecu Evolucija herojskog čina, animirani film, r. Tara Klepac…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_14_maraton_kratkometra_nog_filma__doma_i_mali_maratonci_1797585741.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/14-maraton-kratkometraznog-filma-domaci-mali-maratonci"
+  },
+  {
+   "id": "ei-4982",
+   "naslov": "Izložba skulptura od šibica autora Tomislava Horvata",
+   "od": "2026-12-19",
+   "do": "2026-12-19",
+   "vrijeme": "18:00",
+   "mjesto": "Metalska jezgra",
+   "grad": "Čakovec",
+   "lat": 46.392441,
+   "lng": 16.450213,
+   "kategorija": "izložba",
+   "cijena": null,
+   "opis": "POZIVNICA 10. samostalna izložba Tomislava Horvata Od šibice do života – umjetnost koja pomiče granice Velika mi je čast pozvati Vas na otvorenje moje 10. samostalne izložbe, koja će se održati u prostoru Metalske jezgre u Čakovcu, na adresi Josipa Bana Jelačića 22D. Središnje…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/izlo_ba_skulptura_od__ibica_autora_tomislava_horvata_1797603403.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/izlozba-skulptura-od-sibica-autora-tomislava-horvata"
+  },
+  {
+   "id": "ei-4981",
+   "naslov": "Srećko Pospišil: “Božićne i novogodišnje čakovečke stare razglednice - čestitke”",
+   "od": "2026-12-19",
+   "do": "2027-01-02",
+   "vrijeme": null,
+   "mjesto": "Zgrada Scheier Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.389895,
+   "lng": 16.435728,
+   "kategorija": "izložba",
+   "cijena": null,
+   "opis": "19. 12. 2026. SUBOTA, u 18:00 Otvorenje izložbe | Srećko Pospišil: “Božićne i novogodišnje čakovečke stare razglednice - čestitke”, Zgrada Scheier.",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/sre_ko_pospi_il__bo_i_ne_i_novogodi_nje__akove_ke_stare_razglednice____estitke_1797585776.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
+  },
+  {
    "id": "ei-4968",
    "naslov": "Dječje gradsko kazalište Čakovec: 3..2…1..Božić!",
    "od": "2026-12-20",
@@ -4527,6 +4623,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/djecje-gradsko-kazaliste-cakovec-321bozic"
   },
   {
+   "id": "ei-4986",
+   "naslov": "Adventski duhovni koncert: Stjepan Lach i band",
+   "od": "2026-12-20",
+   "do": "2026-12-20",
+   "vrijeme": "16:30",
+   "mjesto": "Franjevački trg Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.389862,
+   "lng": 16.437642,
+   "kategorija": "koncert",
+   "cijena": null,
+   "opis": "ČAKOVEC U SRCU ADVENTA ADVENTSKI DUHOVNI KONCERT Stjepan Lach i band Nedjelja, 20. prosinca 2026. 16:30 sati Franjevački trg, Čakovec Dođite i zajedno s nama doživite radost došašća uz duhovnu glazbu, zajedništvo i pjesmu u iščekivanju Kristova rođenja. Radujemo se vašem dolasku!",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/adventski_duhovni_koncert__stjepan_lach_i_band_1797603486.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/adventski-duhovni-koncert-stjepan-lach-i-band"
+  },
+  {
    "id": "ei-4973",
    "naslov": "Tradicionalni Božićni koncert u Nedelišću",
    "od": "2026-12-20",
@@ -4541,6 +4653,22 @@
    "opis": "Blagdansko vrijeme u Nedelišću i ove će godine biti obogaćeno posebnim glazbenim događajem. U nedjelju, 20. prosinca 2026. godine, s početkom u 18 sati, u dvorani Sport Hub Nedelišće održat će se tradicionalni Božićni koncert Pjevačkog zbora „Josip Vrhovski”, koji već godinama…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/tradicionalni_bo_i_ni_koncert_u_nedeli__u_1797345450.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/tradicionalni-bozicni-koncert-u-nedeliscu"
+  },
+  {
+   "id": "ei-4987",
+   "naslov": "Svjetlo Božića - večer pjesme, glazbe i božićne poruke",
+   "od": "2026-12-20",
+   "do": "2026-12-20",
+   "vrijeme": "18:00",
+   "mjesto": "Dvorana Baptističke crkve Mačkovec",
+   "grad": "Mačkovec",
+   "lat": 46.42357,
+   "lng": 16.426041,
+   "kategorija": "koncert",
+   "cijena": "Besplatno",
+   "opis": "SVJETLO BOŽIĆA – večer pjesme, glazbe i božićne poruke Dragi prijatelji, od srca vas pozivamo da nam se i ove godine pridružite na posebnoj božićnoj večeri ispunjenoj pjesmom, glazbom, radošću i zajedništvom! Ove godine pripremamo nešto malo drugačije. Očekuje nas novi program,…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/svjetlo_bo_i_a___ve_er_pjesme__glazbe_i_bo_i_ne_poruke_1797603333.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/svjetlo-bozica-vecer-pjesme-glazbe-i-bozicne-poruke"
   },
   {
    "id": "ei-4914",
@@ -4575,6 +4703,54 @@
    "link": "https://eventinfo.com.hr/dogadaj/xmas-lights-run"
   },
   {
+   "id": "ei-4976",
+   "naslov": "Ljubav i praznici",
+   "od": "2026-12-22",
+   "do": "2026-12-22",
+   "vrijeme": "18:00",
+   "mjesto": "Centar za kulturu &quot;Rudar&quot;",
+   "grad": "Mursko Središće",
+   "lat": 46.513704,
+   "lng": 16.439224,
+   "kategorija": "film",
+   "cijena": "Besplatno",
+   "opis": "Ljubav i praznici Utorak, 22. prosinca u 18.00 sati Centar za kulturu „Rudar”, Mursko Središće Iako je program osmišljen u suradnji s našim umirovljenicima, dobrodošle su sve generacije, a ulaz na obje projekcije besplatan je za sve! Provedimo dio adventskog vremena zajedno, uz…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/adventsko_kino__ljubav_i_praznici__the_holiday__1797585680.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/ljubav-i-praznici"
+  },
+  {
+   "id": "ei-4977",
+   "naslov": "MAASEJ &amp; HYDI: LAND OF GRACE – promocija albuma",
+   "od": "2026-12-23",
+   "do": "2026-12-23",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "koncert",
+   "cijena": "Besplatno",
+   "opis": "Koncertna promocija albuma „Land of Grace” Ulaz je besplatan, a besplatne ulaznice se podižu na blagajni Centra. MAASEJ I HAIDY KOVAČEVIĆ su glazbeni duo, suprug i supruga, koji spaja hrvatskog jazz pijanista i egipatsku kantautoricu u sanjivom, filmskom dijalogu jazza i arapske…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/maasej__amp__hydi__land_of_grace___promocija_albuma_1797585706.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/maasej-hydi-land-of-grace-promocija-albuma"
+  },
+  {
+   "id": "ei-4989",
+   "naslov": "Božićem kroz Hrvatsku",
+   "od": "2026-12-27",
+   "do": "2026-12-27",
+   "vrijeme": "19:00",
+   "mjesto": "Crkva Sv. Antuna padovanskog, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.379201,
+   "lng": 16.444312,
+   "kategorija": "koncert",
+   "cijena": "Besplatno",
+   "opis": "Ženska vokalna skupina KUU „Veseli Međimurci“ iz Čakovca poziva Vas na koncert &quot;Božićem kroz Hrvatsku&quot;. Koncert je to koji spaja tradicionalne božićne napjeve i pjesme iz različitih krajeva Hrvatske. Uz Žvs, kao tamburaška pratnja, ove godine biti će Varaždinski…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/bo_i_em_kroz_hrvatsku_1797603153.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/bozicem-kroz-hrvatsku-2026"
+  },
+  {
    "id": "ei-4943",
    "naslov": "Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije",
    "od": "2026-12-30",
@@ -4589,6 +4765,38 @@
    "opis": "Tradicionalni Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije 30. prosinca vraća se u Čakovec. Večer prije Silvestrova, odnosno, na pretposljednji dan u godini imat ćemo priliku uživati u skladbama kakve se slušaju čak u i slavnom Musikvereinu te osjetiti…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/novogodi_nji_koncert_simfonijskog_orkestra_hrvatske_radiotelevizije_1794218759.png",
    "link": "https://eventinfo.com.hr/dogadaj/novogodisnji-koncert-simfonijskog-orkestra-hrvatske-radiotelevizije2026"
+  },
+  {
+   "id": "ei-4975",
+   "naslov": "FILIPOVIĆ SHOW",
+   "od": "2027-01-15",
+   "do": "2027-01-15",
+   "vrijeme": "19:00",
+   "mjesto": "Centar za kulturu &quot;Rudar&quot;",
+   "grad": "Mursko Središće",
+   "lat": 46.513704,
+   "lng": 16.439224,
+   "kategorija": "kazalište",
+   "cijena": "12,00 €",
+   "opis": "Tko ne voli dobar vic? A i oni koji ih ne vole će se nasmiješiti ako im ga dobro ispričate. Kažu da je Kain “zamjerio” Abelu jer je pričao stare viceve. Nee, samo ih je loše pričao… Od kada su vicevi, tko ih priča, tko ih smišlja, kada je zapisan prvi vic u povijesti, čemu smo se…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/filipovi__show___tarik_filipovi__1797585554.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/filipovic-show"
+  },
+  {
+   "id": "ei-4978",
+   "naslov": "13. Zimska plesna produkcija Vivone",
+   "od": "2027-01-17",
+   "do": "2027-01-17",
+   "vrijeme": "16:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "kazalište",
+   "cijena": "5,00 €",
+   "opis": "13. Zimska plesna produkcija Vivone Okupit će sve generacije plesača Vivone od najmlađih Baby, Kikića, Mini, Djeca, Juniorke i Seniorke. Osim veći grupnih koreografija ,publika će uživati u manjim te duo, trio. Očekuje se rapsodija plesa, emocija, strasti te glazbe. Vivona u…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/13__zimska_plesna_produkcija_vivone_1797585725.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/13-zimska-plesna-produkcija-vivone"
   },
   {
    "id": "ei-4969",
@@ -4675,15 +4883,6 @@
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNjk1",
-   "naslov": "Božićni sajam u Prelogu okupio brojne izlagače i posjetitelje",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-18",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10695",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10695_81439_vipro051.jpg"
-  },
-  {
    "id": "na-cmVwdWJsaWtlLw==",
    "naslov": "Advent Run ponovno donosi blagdanski duh na čakovečki Trg Republike",
    "opcina": "Čakovec",
@@ -4702,13 +4901,13 @@
    "slika": null
   },
   {
-   "id": "na-anUtdXN0YW5vdmUv",
-   "naslov": "Pučko otvoreno učilište Čakovec proslavilo 66 godina: Više od 13.000 polaznika, 40 projekata i nova poglavlja u razvoju ustanove",
-   "opcina": "Čakovec",
+   "id": "na-amR1ay1icmV6amUv",
+   "naslov": "TURNIR U BELI – NK Hajduk Brezje",
+   "opcina": "Sveti Juraj na Bregu",
    "objavljeno": "2026-12-16",
-   "opis": "Od Narodnog sveučilišta osnovanog 1960. godine do suvremene ustanove za obrazovanje odraslih koja povezuje lokalnu zajednicu s europskim obrazovnim prostorom – Pučko otvoreno učilište Čakovec obilježilo je 66 godina…",
-   "link": "https://www.cakovec.hr/pucko-otvoreno-uciliste-cakovec-proslavilo-66-godina-vise-od-13-000-polaznika-40-projekata-i-nova-poglavlja-u-razvoju-ustanove/",
-   "slika": null
+   "opis": "● Ako su vam se slegli dojmovi adventa,vidimo se već ove nedjelje od 14:00h na turniru u beli! ● Lokacija je ista! Kotizacija: 30€ po paru preneseno s: fb Nk Hajduk Brezje",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/16/turnir-u-beli-nk-hajduk-brezje/",
+   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/bela-2.jpg"
   },
   {
    "id": "na-b20tbXJhem9tLw==",
@@ -4738,6 +4937,15 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-sajam.webp"
   },
   {
+   "id": "na-aWhhbGpldmN1LTIv",
+   "naslov": "Advent u Malom Mihaljevcu",
+   "opcina": "Sveti Juraj na Bregu",
+   "objavljeno": "2026-12-15",
+   "opis": "Neka se našim selom prošire dječji osmijesi, blagdanska radost, pjesma i toplina zajedništva. Jer upravo su ovakvi trenuci ono što čini naše malo mjesto posebnim. Dođite, povedite svoje najmilije i budite dio jedne…",
+   "link": "https://www.svetijurajnabregu.hr/2026/12/15/advent-u-malom-mihaljevcu-2/",
+   "slika": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAY1BMVEVHcEzf6v3D0OX5+vzu8/zm6/Ly9fmqvdv3+fzg6PfG1fHk6vHg6//J1/Lu8fXh6vvS3fDF0+3z9vv7/P36+/33+fvu8fa6zOzI2PbJ1/LV4vvV4fv////8/f/5/P/0+P/s8/+czD3uAAAAHHRSTlMA+Q7R9SyfBeq8bRv/hGPpZD/98ty6U03VhurpP6Fi5AAAAH9JREFUeNpVyIMVwFAAxdD37dref8pa9zABoJyj2FDnFDZCsqKslKrKgkmxNRs2eRTlw4YJyOGg9XCQ0MOPRjb8ZODDD4eZvj0ZJHx8e+QJqJmn8cppNhRI4+3sto5TbCyZ52kzL8Rip1qyzJuFBIXnbJ4GlO28763Cq26aGocV/+oRy65bPdYAAAAASUVORK5CYII="
+  },
+  {
    "id": "na-YS1yYWRvc3RpLw==",
    "naslov": "Upaljena treća adventska svijeća – svijeća radosti",
    "opcina": "Mursko Središće",
@@ -4754,15 +4962,6 @@
    "opis": "U nedjelju, 13. prosinca, na Trgu svete Jelene u Šenkovcu nastavljeno je tradicionalno obilježavanje Adventa paljenjem treće adventske svijeće. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu…",
    "link": "https://senkovec.hr/2026/12/13/zasjala-treca-adventska-svijeca-u-opcini-senkovec/",
    "slika": null
-  },
-  {
-   "id": "na-dS1jYWtvdmVjLw==",
-   "naslov": "Članovi ‘Sporta za sve’ Sveti Juraj na Bregu ponovno pješice stigli na Advent u Čakovec!",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-09",
-   "opis": "Članovi USR-a „Sport za sve“ Sveti Juraj na Bregu i ove su godine nastavili svoju lijepu tradiciju te se pješice uputili na Advent u Čakovec. Bez obzira na vremenske uvjete, s puno dobre volje, osmijeha i pozitivne…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/09/clanovi-sporta-za-sve-sveti-juraj-na-bregu-ponovno-pjesice-stigli-na-advent-u-cakovec/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/936378798_983222211264495_806353258733908054_n.jfif_-768x1024-1.jpg"
   },
   {
    "id": "na-c2FqYW0tMjAyNi8=",
