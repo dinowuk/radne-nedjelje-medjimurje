@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-18T18:59:20.894Z",
+ "azurirano": "2026-12-19T08:04:49.100Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-18T18:59:20.894Z"
+   "provjereno": "2026-12-19T08:04:49.100Z"
   },
   "Eurospin": {
    "ok": false,
@@ -128,7 +128,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
+  "Najave Štrigova: HTTP 403 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
   {
@@ -334,12 +334,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -363,12 +363,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-22:00",
     "sub": "07:00-22:00",
     "pon": "07:00-22:00",
     "uto": "07:00-22:00",
     "sri": "07:00-22:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -392,12 +392,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-22:00",
     "sub": "07:00-22:00",
     "pon": "07:00-22:00",
     "uto": "07:00-22:00",
     "sri": "07:00-22:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -1182,12 +1182,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -1619,12 +1619,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -1924,12 +1924,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -2429,12 +2429,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-21:00",
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -3026,12 +3026,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -3054,12 +3054,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": null,
     "uto": null,
     "sri": null,
-    "cet": null
+    "cet": null,
+    "pet": null
    }
   },
   {
@@ -3298,12 +3298,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -3827,12 +3827,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": "07:00-20:00",
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-17:00"
+    "cet": "07:00-17:00",
+    "pet": null
    }
   },
   {
@@ -4447,22 +4447,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/advent-u-starom-gradu-cakovec2026"
   },
   {
-   "id": "ei-4974",
-   "naslov": "Dvorac Feštetić - dani otvorenih vrata",
-   "od": "2026-12-15",
-   "do": "2026-12-18",
-   "vrijeme": "15:00",
-   "mjesto": "Dvorac Feštetić",
-   "grad": "Pribislavec",
-   "lat": 46.395778,
-   "lng": 16.477937,
-   "kategorija": "izložba",
-   "cijena": "Besplatno",
-   "opis": "Zbog velikog interesa Dane otvorenih vrata produljili smo do petka, 18. prosinca, a u ljepotama dvorca moći ćeš uživati i tijekom blagdanskih dana, prema posebnom radnom vremenu.",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/dvorac_fe_teti____dani_otvorenih_vrata_1797345795.jpeg",
-   "link": "https://eventinfo.com.hr/dogadaj/dvorac-festetic-dani-otvorenih-vrata"
-  },
-  {
    "id": "ei-4967",
    "naslov": "NINA BEŠLIĆ: DEMATERIJALIZACIJA PROSTORA – RUBOVI BESKRAJA",
    "od": "2026-12-17",
@@ -4559,22 +4543,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/premotaj-na-bozic-bozicni-disco-za-velike-i-male"
   },
   {
-   "id": "ei-4979",
-   "naslov": "14. Maraton kratkometražnog filma DOMAĆI MALI MARATONCI",
-   "od": "2026-12-19",
-   "do": "2026-12-20",
-   "vrijeme": "18:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "film",
-   "cijena": "Besplatno",
-   "opis": "19. i 20. prosinca 2026. u 18.00 sati / Ulaz je besplatan, besplatne ulaznice se podižu na blagajni Centra #14 Maraton kratkometražnog filma DOMAĆI MALI MARATONCI Domaći mali maratonci – blok hrvatskih filmova za djecu Evolucija herojskog čina, animirani film, r. Tara Klepac…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_14_maraton_kratkometra_nog_filma__doma_i_mali_maratonci_1797585741.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/14-maraton-kratkometraznog-filma-domaci-mali-maratonci"
-  },
-  {
    "id": "ei-4982",
    "naslov": "Izložba skulptura od šibica autora Tomislava Horvata",
    "od": "2026-12-19",
@@ -4589,6 +4557,22 @@
    "opis": "POZIVNICA 10. samostalna izložba Tomislava Horvata Od šibice do života – umjetnost koja pomiče granice Velika mi je čast pozvati Vas na otvorenje moje 10. samostalne izložbe, koja će se održati u prostoru Metalske jezgre u Čakovcu, na adresi Josipa Bana Jelačića 22D. Središnje…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/izlo_ba_skulptura_od__ibica_autora_tomislava_horvata_1797603403.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/izlozba-skulptura-od-sibica-autora-tomislava-horvata"
+  },
+  {
+   "id": "ei-4979",
+   "naslov": "14. Maraton kratkometražnog filma DOMAĆI MALI MARATONCI",
+   "od": "2026-12-19",
+   "do": "2026-12-20",
+   "vrijeme": "18:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": "Besplatno",
+   "opis": "19. i 20. prosinca 2026. u 18.00 sati / Ulaz je besplatan, besplatne ulaznice se podižu na blagajni Centra #14 Maraton kratkometražnog filma DOMAĆI MALI MARATONCI Domaći mali maratonci – blok hrvatskih filmova za djecu Evolucija herojskog čina, animirani film, r. Tara Klepac…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_14_maraton_kratkometra_nog_filma__doma_i_mali_maratonci_1797585741.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/14-maraton-kratkometraznog-filma-domaci-mali-maratonci"
   },
   {
    "id": "ei-4981",
@@ -4639,22 +4623,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/adventski-duhovni-koncert-stjepan-lach-i-band"
   },
   {
-   "id": "ei-4973",
-   "naslov": "Tradicionalni Božićni koncert u Nedelišću",
-   "od": "2026-12-20",
-   "do": "2026-12-20",
-   "vrijeme": "18:00",
-   "mjesto": "Sport Hub Nedelišće",
-   "grad": "Nedelišće",
-   "lat": 46.381248,
-   "lng": 16.38992,
-   "kategorija": "koncert",
-   "cijena": "25,00 EUR",
-   "opis": "Blagdansko vrijeme u Nedelišću i ove će godine biti obogaćeno posebnim glazbenim događajem. U nedjelju, 20. prosinca 2026. godine, s početkom u 18 sati, u dvorani Sport Hub Nedelišće održat će se tradicionalni Božićni koncert Pjevačkog zbora „Josip Vrhovski”, koji već godinama…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/tradicionalni_bo_i_ni_koncert_u_nedeli__u_1797345450.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/tradicionalni-bozicni-koncert-u-nedeliscu"
-  },
-  {
    "id": "ei-4987",
    "naslov": "Svjetlo Božića - večer pjesme, glazbe i božićne poruke",
    "od": "2026-12-20",
@@ -4669,6 +4637,22 @@
    "opis": "SVJETLO BOŽIĆA – večer pjesme, glazbe i božićne poruke Dragi prijatelji, od srca vas pozivamo da nam se i ove godine pridružite na posebnoj božićnoj večeri ispunjenoj pjesmom, glazbom, radošću i zajedništvom! Ove godine pripremamo nešto malo drugačije. Očekuje nas novi program,…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/svjetlo_bo_i_a___ve_er_pjesme__glazbe_i_bo_i_ne_poruke_1797603333.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/svjetlo-bozica-vecer-pjesme-glazbe-i-bozicne-poruke"
+  },
+  {
+   "id": "ei-4973",
+   "naslov": "Tradicionalni Božićni koncert u Nedelišću",
+   "od": "2026-12-20",
+   "do": "2026-12-20",
+   "vrijeme": "18:00",
+   "mjesto": "Sport Hub Nedelišće",
+   "grad": "Nedelišće",
+   "lat": 46.381248,
+   "lng": 16.38992,
+   "kategorija": "koncert",
+   "cijena": "25,00 EUR",
+   "opis": "Blagdansko vrijeme u Nedelišću i ove će godine biti obogaćeno posebnim glazbenim događajem. U nedjelju, 20. prosinca 2026. godine, s početkom u 18 sati, u dvorani Sport Hub Nedelišće održat će se tradicionalni Božićni koncert Pjevačkog zbora „Josip Vrhovski”, koji već godinama…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/tradicionalni_bo_i_ni_koncert_u_nedeli__u_1797345450.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/tradicionalni-bozicni-koncert-u-nedeliscu"
   },
   {
    "id": "ei-4914",
@@ -4868,7 +4852,7 @@
    "id": "na-PTImYWlkPTEwNjk2",
    "naslov": "Priče iz davnine i božićni sajam u Draškovcu povezali generacije",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-18",
+   "objavljeno": "2026-12-19",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10696",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10696_81483_vipro028.jpg"
@@ -4877,7 +4861,7 @@
    "id": "na-PTImYWlkPTEwNjk0",
    "naslov": "Treću adventsku svijeću u Prelogu upalili članovi Lovačkog društva „Prepelica“",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-18",
+   "objavljeno": "2026-12-19",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10694",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
@@ -5000,15 +4984,6 @@
    "slika": null
   },
   {
-   "id": "na-cmliaXNsYXZlYy8=",
-   "naslov": "Poziv izlagačima – 5. Božićni sajam Općine Pribislavec",
-   "opcina": "Pribislavec",
-   "objavljeno": "2026-11-25",
-   "opis": "Općina Pribislavec organizira 5. Božićni sajam, koji će se održati 12. prosinca 2026. godine, na prostoru ispred Općine Pribislavec, Braće Radića 47, Pribislavec, s početkom u 16:00 sati. Ovim putem pozivamo…",
-   "link": "https://pribislavec.hr/2026/11/25/poziv-izlagacima-5-bozicni-sajam-opcine-pribislavec/",
-   "slika": null
-  },
-  {
    "id": "na-ZS1zdmlqZWNlLw==",
    "naslov": "Advent u Općini Orehovica – paljenje 1. adventske svijeće",
    "opcina": "Orehovica",
@@ -5016,6 +4991,15 @@
    "opis": "",
    "link": "https://orehovica.hr/advent-u-opcini-orehovica-paljenje-1-adventske-svijece/",
    "slika": "https://orehovica.hr/wp-content/uploads/2026/11/Paljenje-1.-adventske-svijece_aa9bcee4-ffee-4f13-99f1-98e5491584f6-274x300.jpg"
+  },
+  {
+   "id": "na-cmliaXNsYXZlYy8=",
+   "naslov": "Poziv izlagačima – 5. Božićni sajam Općine Pribislavec",
+   "opcina": "Pribislavec",
+   "objavljeno": "2026-11-25",
+   "opis": "Općina Pribislavec organizira 5. Božićni sajam, koji će se održati 12. prosinca 2026. godine, na prostoru ispred Općine Pribislavec, Braće Radića 47, Pribislavec, s početkom u 16:00 sati. Ovim putem pozivamo…",
+   "link": "https://pribislavec.hr/2026/11/25/poziv-izlagacima-5-bozicni-sajam-opcine-pribislavec/",
+   "slika": null
   },
   {
    "id": "na-ZW1samktYmFqa2kv",
