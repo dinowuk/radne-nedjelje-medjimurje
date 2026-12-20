@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-19T18:32:43.981Z",
+ "azurirano": "2026-12-20T08:23:18.827Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-19T18:32:43.981Z"
+   "provjereno": "2026-12-20T08:23:18.827Z"
   },
   "Eurospin": {
    "ok": false,
@@ -334,12 +334,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -363,12 +363,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-22:00",
     "pon": "07:00-22:00",
     "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -392,12 +392,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-22:00",
     "pon": "07:00-22:00",
     "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -1182,12 +1182,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -1619,12 +1619,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -1924,12 +1924,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -2429,12 +2429,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -3026,12 +3026,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -3054,12 +3054,12 @@
     "2026-12-20": null
    },
    "tjedan": {
-    "sub": null,
     "pon": null,
     "uto": null,
     "sri": null,
     "cet": null,
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -3298,12 +3298,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -3827,12 +3827,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
-    "pet": null
+    "pet": null,
+    "sub": null
    }
   },
   {
@@ -4431,22 +4431,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/advent-na-maderkinom-bregu"
   },
   {
-   "id": "ei-4960",
-   "naslov": "Advent u Starom gradu Čakovec",
-   "od": "2026-12-04",
-   "do": "2026-12-19",
-   "vrijeme": null,
-   "mjesto": "Muzej Međimurja Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.388878,
-   "lng": 16.431982,
-   "kategorija": "ostalo",
-   "cijena": "Besplatno",
-   "opis": "Doživite čaroliju Božića u srcu Staroga grada! Prosinac je vrijeme druženja, veselja, topline i malih čuda, a ove godine jedan od najljepših blagdanskih doživljaja za cijelu obitelj čeka vas u Muzeju Međimurja Čakovec. U čarobnom ambijentu čakovečkoga Staroga grada, među…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/advent_u_starom_gradu__akovec_1796127139.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/advent-u-starom-gradu-cakovec2026"
-  },
-  {
    "id": "ei-4967",
    "naslov": "NINA BEŠLIĆ: DEMATERIJALIZACIJA PROSTORA – RUBOVI BESKRAJA",
    "od": "2026-12-17",
@@ -4477,86 +4461,6 @@
    "opis": "Otvorenje: petak, 18. 12. 2026. u 12 sati Koliko se mašte, kreativnosti i ljubavi prema baštini može utkati u jedan dječji rad? Odgovor ćemo dobiti na izložbi „Od tradicije do božićne čarolije” čije je otvorenje u petak, 18. prosinca 2026. godine, u 12 sati, u Multimedijalnoj…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/od_tradicije_do_bo_i_ne__arolije_1796916645.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/od-tradicije-do-bozicne-carolije"
-  },
-  {
-   "id": "ei-4966",
-   "naslov": "Subotnja prijepodneva u Muzeju",
-   "od": "2026-12-19",
-   "do": "2026-12-19",
-   "vrijeme": "10:00",
-   "mjesto": "Muzej Međimurja Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.388878,
-   "lng": 16.431982,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Čekaju nas nove priče, pjesma, igra i kreativnost! Nakon veselog i razigranog prvog susreta, subotnja druženja u Muzeju Međimurja Čakovec nastavljaju se i ove subote, 12. prosinca! Pozivamo sve mališane, njihove roditelje, bake i djedove da nam se pridruže u još jednom…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/subotnja_prijepodneva_u_muzeju_1796916850.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/subotnja-prijepodneva-u-muzeju-2"
-  },
-  {
-   "id": "ei-4984",
-   "naslov": "Sajam gramofonskih ploča",
-   "od": "2026-12-19",
-   "do": "2026-12-19",
-   "vrijeme": "10:00",
-   "mjesto": "Klub Prostor, Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.384778,
-   "lng": 16.430318,
-   "kategorija": "sajam",
-   "cijena": null,
-   "opis": "Udruga Zvuk Vinila Sjever i Centar za Mlade Čakovec pozivaju Vas na dvadeset i treće izdanje Sajma gramofonskih ploča Božićno izdanje u Čakovcu. U alternativnom ambijentu koncertnog kluba čekaju Vas već poznati izlagači, opuštena atmosfera te glazbena podloga s gramofonskih ploča…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/sajam_gramofonskih_plo_a___bo_i_no_izdanje_1797598779.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/sajam-gramofonskih-ploca"
-  },
-  {
-   "id": "ei-4983",
-   "naslov": "Humanitarna utrka Advent Run Čakovec",
-   "od": "2026-12-19",
-   "do": "2026-12-19",
-   "vrijeme": "11:00",
-   "mjesto": "Trg republike, Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.390154,
-   "lng": 16.43475,
-   "kategorija": "sport",
-   "cijena": "3,00 € / 7,00 €",
-   "opis": "U subotu, 19. prosinca 2026. godine, s početkom u 11:00 sati, u Čakovcu će se održati humanitarna utrka ADVENT RUN ČAKOVEC Start i cilj utrke nalaze se na novouređenom Trgu Republike u Čakovcu, a duljina staze iznosi 2 km. Utrku organiziraju Zajednica sportskih udruga Grada…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/humanitarna_utrka_advent_run__akovec_1797602903.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/humanitarna-utrka-advent-run-cakovec"
-  },
-  {
-   "id": "ei-4985",
-   "naslov": "Premotaj na Božić | Božićni disco za velike i male",
-   "od": "2026-12-19",
-   "do": "2026-12-19",
-   "vrijeme": "17:00",
-   "mjesto": "Trg republike, Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.390154,
-   "lng": 16.43475,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Premotajte na Božić! Ove subote plešemo dvaput. Mali disco za najmlađe zagrijava atmosferu kod Doma sindikata, a navečer se zabava seli na Franjevački trg, gdje uz DJ I’m vrtimo božićne hitove koje svi znamo napamet. Subota, 19. 12. 17–19 h · Dom sindikata · mali disco 19:30–22 h…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/premotaj_na_bo_i____bo_i_ni_disco_za_velike_i_male_1797603448.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/premotaj-na-bozic-bozicni-disco-za-velike-i-male"
-  },
-  {
-   "id": "ei-4982",
-   "naslov": "Izložba skulptura od šibica autora Tomislava Horvata",
-   "od": "2026-12-19",
-   "do": "2026-12-19",
-   "vrijeme": "18:00",
-   "mjesto": "Metalska jezgra",
-   "grad": "Čakovec",
-   "lat": 46.392441,
-   "lng": 16.450213,
-   "kategorija": "izložba",
-   "cijena": null,
-   "opis": "POZIVNICA 10. samostalna izložba Tomislava Horvata Od šibice do života – umjetnost koja pomiče granice Velika mi je čast pozvati Vas na otvorenje moje 10. samostalne izložbe, koja će se održati u prostoru Metalske jezgre u Čakovcu, na adresi Josipa Bana Jelačića 22D. Središnje…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/izlo_ba_skulptura_od__ibica_autora_tomislava_horvata_1797603403.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/izlozba-skulptura-od-sibica-autora-tomislava-horvata"
   },
   {
    "id": "ei-4979",
@@ -4623,22 +4527,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/adventski-duhovni-koncert-stjepan-lach-i-band"
   },
   {
-   "id": "ei-4987",
-   "naslov": "Svjetlo Božića - večer pjesme, glazbe i božićne poruke",
-   "od": "2026-12-20",
-   "do": "2026-12-20",
-   "vrijeme": "18:00",
-   "mjesto": "Dvorana Baptističke crkve Mačkovec",
-   "grad": "Mačkovec",
-   "lat": 46.42357,
-   "lng": 16.426041,
-   "kategorija": "koncert",
-   "cijena": "Besplatno",
-   "opis": "SVJETLO BOŽIĆA – večer pjesme, glazbe i božićne poruke Dragi prijatelji, od srca vas pozivamo da nam se i ove godine pridružite na posebnoj božićnoj večeri ispunjenoj pjesmom, glazbom, radošću i zajedništvom! Ove godine pripremamo nešto malo drugačije. Očekuje nas novi program,…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/svjetlo_bo_i_a___ve_er_pjesme__glazbe_i_bo_i_ne_poruke_1797603333.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/svjetlo-bozica-vecer-pjesme-glazbe-i-bozicne-poruke"
-  },
-  {
    "id": "ei-4973",
    "naslov": "Tradicionalni Božićni koncert u Nedelišću",
    "od": "2026-12-20",
@@ -4653,6 +4541,22 @@
    "opis": "Blagdansko vrijeme u Nedelišću i ove će godine biti obogaćeno posebnim glazbenim događajem. U nedjelju, 20. prosinca 2026. godine, s početkom u 18 sati, u dvorani Sport Hub Nedelišće održat će se tradicionalni Božićni koncert Pjevačkog zbora „Josip Vrhovski”, koji već godinama…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/tradicionalni_bo_i_ni_koncert_u_nedeli__u_1797345450.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/tradicionalni-bozicni-koncert-u-nedeliscu"
+  },
+  {
+   "id": "ei-4987",
+   "naslov": "Svjetlo Božića - večer pjesme, glazbe i božićne poruke",
+   "od": "2026-12-20",
+   "do": "2026-12-20",
+   "vrijeme": "18:00",
+   "mjesto": "Dvorana Baptističke crkve Mačkovec",
+   "grad": "Mačkovec",
+   "lat": 46.42357,
+   "lng": 16.426041,
+   "kategorija": "koncert",
+   "cijena": "Besplatno",
+   "opis": "SVJETLO BOŽIĆA – večer pjesme, glazbe i božićne poruke Dragi prijatelji, od srca vas pozivamo da nam se i ove godine pridružite na posebnoj božićnoj večeri ispunjenoj pjesmom, glazbom, radošću i zajedništvom! Ove godine pripremamo nešto malo drugačije. Očekuje nas novi program,…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/svjetlo_bo_i_a___ve_er_pjesme__glazbe_i_bo_i_ne_poruke_1797603333.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/svjetlo-bozica-vecer-pjesme-glazbe-i-bozicne-poruke"
   },
   {
    "id": "ei-4914",
@@ -4852,7 +4756,7 @@
    "id": "na-PTImYWlkPTEwNjk2",
    "naslov": "Priče iz davnine i božićni sajam u Draškovcu povezali generacije",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-19",
+   "objavljeno": "2026-12-20",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10696",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10696_81483_vipro028.jpg"
@@ -4861,7 +4765,7 @@
    "id": "na-PTImYWlkPTEwNjk0",
    "naslov": "Treću adventsku svijeću u Prelogu upalili članovi Lovačkog društva „Prepelica“",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-19",
+   "objavljeno": "2026-12-20",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10694",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
