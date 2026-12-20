@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-20T08:23:18.827Z",
+ "azurirano": "2026-12-20T10:22:14.131Z",
  "nadolazeca": "2026-12-20",
  "nedjelje": [
   "2026-10-11",
@@ -71,47 +71,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-20T08:23:18.827Z"
+   "provjereno": "2026-12-20T10:22:14.131Z"
   },
   "Eurospin": {
    "ok": false,
@@ -128,7 +128,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
+  "Najave Štrigova: HTTP 403 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
   {
@@ -4771,24 +4771,6 @@
    "slika": "http://www.prelog.hr/articlefiles/thumb_10694_81422_vipro047.jpg"
   },
   {
-   "id": "na-ZGlqZWxqZW5lLw==",
-   "naslov": "Danas – Božićni sajam i dolazak Djeda Božićnjaka, sve ulaznice za Alana Hržicu su podijeljene!",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-19",
-   "opis": "Posljednja adventska subota u Murskom Središću donosi tradicionalni Božićni sajam, posebno veselje za najmlađe te glazbenu večer u Centru za kulturu „Rudar“. Već danas u 14:30 sati na Šetnici svete Barbare najmlađe…",
-   "link": "https://mursko-sredisce.hr/danas-bozicni-sajam-i-dolazak-djeda-bozicnjaka-sve-ulaznice-za-alana-hrzicu-su-podijeljene/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/boz-sajam.webp"
-  },
-  {
-   "id": "na-YS11bGF6bmljYS8=",
-   "naslov": "Za koncert Alana Hržice u Murskom Središću više nema ulaznica",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-19",
-   "opis": "Sudeći prema velikom interesu za koncert Alana Hržice, mnogi su upravo subotnju večer odlučili provesti uz duhovnu glazbu u Centru za kulturu „Rudar“ u Murskom Središću. Sve su ulaznice podijeljene, a brojni upiti za…",
-   "link": "https://mursko-sredisce.hr/za-koncert-alana-hrzice-u-murskom-srediscu-vise-nema-ulaznica/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Podijeljene-ulaznice-za-Alana-Hrzicu.webp"
-  },
-  {
    "id": "na-aXRlLWNha292ZWMv",
    "naslov": "GLASAJTE ZA NAJLJEPŠI ADVENT U HRVATSKOJ- Podržite Čakovec",
    "opcina": "Čakovec",
@@ -4805,6 +4787,24 @@
    "opis": "Blagdansko druženje, sportski duh i humanost ponovno su se susreli na čakovečkom Trgu Republike, gdje je u subotu prijepodne održan šesti Advent Run Čakovec. Više od 340 sudionika svih generacija odazvalo se ovoj…",
    "link": "https://www.cakovec.hr/u-cakovcu-se-trcalo-za-djecje-osmijehe-vise-od-340-sudionika-na-humanitarnom-advent-runu/",
    "slika": null
+  },
+  {
+   "id": "na-ZGlqZWxqZW5lLw==",
+   "naslov": "Danas – Božićni sajam i dolazak Djeda Božićnjaka, sve ulaznice za Alana Hržicu su podijeljene!",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-19",
+   "opis": "Posljednja adventska subota u Murskom Središću donosi tradicionalni Božićni sajam, posebno veselje za najmlađe te glazbenu večer u Centru za kulturu „Rudar“. Već danas u 14:30 sati na Šetnici svete Barbare najmlađe…",
+   "link": "https://mursko-sredisce.hr/danas-bozicni-sajam-i-dolazak-djeda-bozicnjaka-sve-ulaznice-za-alana-hrzicu-su-podijeljene/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/boz-sajam.webp"
+  },
+  {
+   "id": "na-YS11bGF6bmljYS8=",
+   "naslov": "Za koncert Alana Hržice u Murskom Središću više nema ulaznica",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-19",
+   "opis": "Sudeći prema velikom interesu za koncert Alana Hržice, mnogi su upravo subotnju večer odlučili provesti uz duhovnu glazbu u Centru za kulturu „Rudar“ u Murskom Središću. Sve su ulaznice podijeljene, a brojni upiti za…",
+   "link": "https://mursko-sredisce.hr/za-koncert-alana-hrzice-u-murskom-srediscu-vise-nema-ulaznica/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Podijeljene-ulaznice-za-Alana-Hrzicu.webp"
   },
   {
    "id": "na-cmVwdWJsaWtlLw==",
