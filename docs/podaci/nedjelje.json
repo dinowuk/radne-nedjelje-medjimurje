@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-21T09:08:46.276Z",
+ "azurirano": "2026-12-22T09:08:56.585Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -70,47 +70,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-21T09:08:46.276Z"
+   "provjereno": "2026-12-22T09:08:56.585Z"
   },
   "Eurospin": {
    "ok": false,
@@ -333,12 +333,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -362,12 +362,12 @@
     "2026-12-27": "08:00-18:00"
    },
    "tjedan": {
-    "pon": "07:00-22:00",
     "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -391,12 +391,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-22:00",
     "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -1176,12 +1176,12 @@
     "2026-12-27": "08:00-14:00"
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -1609,12 +1609,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -1909,12 +1909,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -2405,12 +2405,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -3000,12 +3000,12 @@
     "2026-12-27": "08:00-14:00"
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -3029,12 +3029,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": null,
     "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": null
    }
   },
   {
@@ -3272,12 +3272,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -3795,12 +3795,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -4442,22 +4442,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
   },
   {
-   "id": "ei-4914",
-   "naslov": "P. I. ČAJKOVSKI: ORAŠAR",
-   "od": "2026-12-21",
-   "do": "2026-12-21",
-   "vrijeme": "20:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "kazalište",
-   "cijena": "40,00 EUR",
-   "opis": "Božićna čarolija veličanstvenog Orašara ponovno u Čakovcu! Uoči božićnih blagdana na pozornicu Centra za kulturu Čakovec vraća se najomiljeniji božićni balet svih vremena – Orašar P. I. Čajkovskog, u raskošnoj i očaravajućoj izvedbi ansambla UCB Ballet (Ukrajinski klasični…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/p__i___ajkovski__ora_ar_1791984752.png",
-   "link": "https://eventinfo.com.hr/dogadaj/p-i-cajkovski-orasar"
-  },
-  {
    "id": "ei-4936",
    "naslov": "Xmas Lights Run",
    "od": "2026-12-22",
@@ -4506,6 +4490,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/maasej-hydi-land-of-grace-promocija-albuma"
   },
   {
+   "id": "ei-4988",
+   "naslov": "Štefanjski koncert: Božićni koncert zborova",
+   "od": "2026-12-26",
+   "do": "2026-12-26",
+   "vrijeme": "19:15",
+   "mjesto": "Crkva sv. Nikole, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.389921,
+   "lng": 16.437829,
+   "kategorija": "koncert",
+   "cijena": null,
+   "opis": "26. 12. 2026. SUBOTA | SVETI STJEPAN 19:15 Štefanjski koncert: Božićni koncert zborova, Crkva sv. Nikole Biskupa",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/sre_ko_pospi_il__bo_i_ne_i_novogodi_nje__akove_ke_stare_razglednice____estitke_1797585776.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/stefanjski-koncert-bozicni-koncert-zborova"
+  },
+  {
    "id": "ei-4989",
    "naslov": "Božićem kroz Hrvatsku",
    "od": "2026-12-27",
@@ -4536,6 +4536,22 @@
    "opis": "Tradicionalni Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije 30. prosinca vraća se u Čakovec. Večer prije Silvestrova, odnosno, na pretposljednji dan u godini imat ćemo priliku uživati u skladbama kakve se slušaju čak u i slavnom Musikvereinu te osjetiti…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/novogodi_nji_koncert_simfonijskog_orkestra_hrvatske_radiotelevizije_1794218759.png",
    "link": "https://eventinfo.com.hr/dogadaj/novogodisnji-koncert-simfonijskog-orkestra-hrvatske-radiotelevizije2026"
+  },
+  {
+   "id": "ei-4990",
+   "naslov": "Doček Nove 2027. uz Zodiac band",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "22:00",
+   "mjesto": "Trg republike, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.390154,
+   "lng": 16.43475,
+   "kategorija": "koncert",
+   "cijena": null,
+   "opis": "Drago nam je najaviti da ćemo u 2027. ući na domaćem terenu, u provjereno dobrom društvu! Čakovec, obećajemo vam fantastičnu atmosferu, najbolju glazbu i doček kakav publika poput vas zaslužuje! Toplo se obucite i svoje najbliže pod ruku. Sve ostalo vas čeka na Trgu Republike, a…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/do_ek_nove_2027__uz_zodiac_band_1797850159.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/docek-nove-2027-uz-zodiac-band"
   },
   {
    "id": "ei-4975",
@@ -4639,7 +4655,7 @@
    "id": "na-PTImYWlkPTEwNzA3",
    "naslov": "Vatrogasci DVD - a Prelog upalili četvrtu adventsku svijeću",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-21",
+   "objavljeno": "2026-12-22",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10707",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10707_81625_vipro032.jpg"
@@ -4648,7 +4664,7 @@
    "id": "na-PTImYWlkPTEwNzA4",
    "naslov": "Poljoprivrednici iz Preloga zajedničkim druženjem obilježili završetak radne godine",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-21",
+   "objavljeno": "2026-12-22",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10708",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
@@ -4657,10 +4673,37 @@
    "id": "na-PTImYWlkPTEwNzA5",
    "naslov": "Advent u Čukovcu uz tamburicu, blagdanske delicije i druženje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-21",
+   "objavljeno": "2026-12-22",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10709",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10709_81670_vipro033.jpg"
+  },
+  {
+   "id": "na-ZG5qZS1qdXRyby8=",
+   "naslov": "Još samo dva dana do omiljenog druženja na Badnje jutro",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-22",
+   "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
+   "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
+  },
+  {
+   "id": "na-a28tc3JlZGlzY2Uv",
+   "naslov": "Božićno-novogodišnji koncert i 30 godina Gradskog puhačkog orkestra Mursko Središće",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-21",
+   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
+   "link": "https://mursko-sredisce.hr/bozicno-novogodisnji-koncert-i-30-godina-gradskog-puhackog-orkestra-mursko-sredisce/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
+  },
+  {
+   "id": "na-YS1sanViYXZpLw==",
+   "naslov": "U Murskom Središću upaljena četvrta adventska svijeća – svijeća ljubavi",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-19",
+   "opis": "U subotu 19. prosinca, uoči posljednje nedjelje došašća, u Murskom Središću upaljena je četvrta adventska svijeća, čime je simbolično zaokružen adventski hod prema Božiću. Četvrta adventska svijeća poznata je i kao…",
+   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-cetvrta-adventska-svijeca-svijeca-ljubavi/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/4-adv-svijeca-GMS-5.webp"
   },
   {
    "id": "na-ZGlqZWxqZW5lLw==",
@@ -4681,24 +4724,6 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Podijeljene-ulaznice-za-Alana-Hrzicu.webp"
   },
   {
-   "id": "na-aXRlLWNha292ZWMv",
-   "naslov": "GLASAJTE ZA NAJLJEPŠI ADVENT U HRVATSKOJ- Podržite Čakovec",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-19",
-   "opis": "Blagdanski ugođaj, raskošne dekoracije, bogat program i posebna adventska atmosfera ponovno su u središtu izbora najljepšeg Adventa u Hrvatskoj! Glasanje koje organizira portal Gradonačelnik.hr prilika je da građani…",
-   "link": "https://www.cakovec.hr/glasajte-za-najljepsi-advent-u-hrvatskoj-podrzite-cakovec/",
-   "slika": null
-  },
-  {
-   "id": "na-dmVudC1ydW51Lw==",
-   "naslov": "U Čakovcu se trčalo za dječje osmijehe – više od 340 sudionika na humanitarnom Advent Runu",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-19",
-   "opis": "Blagdansko druženje, sportski duh i humanost ponovno su se susreli na čakovečkom Trgu Republike, gdje je u subotu prijepodne održan šesti Advent Run Čakovec. Više od 340 sudionika svih generacija odazvalo se ovoj…",
-   "link": "https://www.cakovec.hr/u-cakovcu-se-trcalo-za-djecje-osmijehe-vise-od-340-sudionika-na-humanitarnom-advent-runu/",
-   "slika": null
-  },
-  {
    "id": "na-LW9wY2luZS0yLw==",
    "naslov": "Općina Donji Kraljevec organizira druženje uz večeru studenata s predstavnicima Općine",
    "opcina": "Donji Kraljevec",
@@ -4715,33 +4740,6 @@
    "opis": "● Ako su vam se slegli dojmovi adventa,vidimo se već ove nedjelje od 14:00h na turniru u beli! ● Lokacija je ista! Kotizacija: 30€ po paru preneseno s: fb Nk Hajduk Brezje",
    "link": "https://www.svetijurajnabregu.hr/2026/12/16/turnir-u-beli-nk-hajduk-brezje/",
    "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/bela-2.jpg"
-  },
-  {
-   "id": "na-b20tbXJhem9tLw==",
-   "naslov": "PAHULJASTA – druženje sa Zoranom Vakulom i Djedom Mrazom",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-15",
-   "opis": "U sklopu adventskih događanja u Murskom Središću danas, u ponedjeljak, 14. prosinca, s početkom u 18.30 sati, u Centru za kulturu „Rudar“ održat će se predstavljanje dječje meteoslikovnice „Pahuljasta“ iz serije…",
-   "link": "https://mursko-sredisce.hr/pahuljasta-druzenje-sa-zoranom-vakulom-i-djedom-mrazom/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Zoran-Vakula.webp"
-  },
-  {
-   "id": "na-b2Rhbi16YS1zdmUv",
-   "naslov": "Adventsko kino u CZK Rudar – ulaz slobodan za sve",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-15",
-   "opis": "ADVENTSKO KINO U CENTRU ZA KULTURU „RUDAR” – POVRATAK U NEKA DRUGA VREMENA – ULAZ SLOBODAN ZA SVE U dogovoru s umirovljenicima Murskog Središća, u sklopu adventskog programa pripremili smo dvije posebne filmske večeri…",
-   "link": "https://mursko-sredisce.hr/advenstko-kino-u-czk-rudar-ulaz-slobodan-za-sve/",
-   "slika": null
-  },
-  {
-   "id": "na-b20taHJ6aWNvbS8=",
-   "naslov": "Ove subote – Božićni sajam, dolazak Djeda Božićnjaka i Večer slavljenja s Alanom Hržicom",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-15",
-   "opis": "Pred nama je posljednji adventski vikend, a najsjeverniji hrvatski grad pripremio je još jednu subotu ispunjenu blagdanskim druženjem, dječjim veseljem i glazbom. Svega nekoliko dana prije Božića, Mursko Središće ugostit…",
-   "link": "https://mursko-sredisce.hr/ove-subote-bozicni-sajam-dolazak-djeda-bozicnjaka-i-vecer-slavljenja-s-alanom-hrzicom/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-sajam.webp"
   },
   {
    "id": "na-aWhhbGpldmN1LTIv",
