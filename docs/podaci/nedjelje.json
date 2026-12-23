@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-22T09:08:56.585Z",
+ "azurirano": "2026-12-23T08:54:00.242Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -70,47 +70,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-22T09:08:56.585Z"
+   "provjereno": "2026-12-23T08:54:00.242Z"
   },
   "Eurospin": {
    "ok": false,
@@ -333,12 +333,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -362,12 +362,12 @@
     "2026-12-27": "08:00-18:00"
    },
    "tjedan": {
-    "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -391,12 +391,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-22:00",
     "sri": "07:00-22:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -1176,12 +1176,12 @@
     "2026-12-27": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1609,12 +1609,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1909,12 +1909,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -2405,12 +2405,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -3000,12 +3000,12 @@
     "2026-12-27": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -3029,12 +3029,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
-    "pon": null
+    "pon": null,
+    "uto": null
    }
   },
   {
@@ -3272,12 +3272,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -3795,12 +3795,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -4442,38 +4442,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
   },
   {
-   "id": "ei-4936",
-   "naslov": "Xmas Lights Run",
-   "od": "2026-12-22",
-   "do": "2026-12-22",
-   "vrijeme": "17:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "sport",
-   "cijena": "Besplatno",
-   "opis": "Trčanje s lampicama nikad nije bilo zabavnije! I ove godine CK10 ekipa uz podrčku TK Međimurje Runners trči s lampicama. Pridruži se našoj ekipi, omotaj se lampicama, obuci crveno i završi najšareniji 5k run! Jesi spreman/a za trčati za Božić? Ne trebaš ništa osim volje,…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/xmas_lights_run_1793794270.jpeg",
-   "link": "https://eventinfo.com.hr/dogadaj/xmas-lights-run"
-  },
-  {
-   "id": "ei-4976",
-   "naslov": "Ljubav i praznici",
-   "od": "2026-12-22",
-   "do": "2026-12-22",
-   "vrijeme": "18:00",
-   "mjesto": "Centar za kulturu &quot;Rudar&quot;",
-   "grad": "Mursko Središće",
-   "lat": 46.513704,
-   "lng": 16.439224,
-   "kategorija": "film",
-   "cijena": "Besplatno",
-   "opis": "Ljubav i praznici Utorak, 22. prosinca u 18.00 sati Centar za kulturu „Rudar”, Mursko Središće Iako je program osmišljen u suradnji s našim umirovljenicima, dobrodošle su sve generacije, a ulaz na obje projekcije besplatan je za sve! Provedimo dio adventskog vremena zajedno, uz…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/adventsko_kino__ljubav_i_praznici__the_holiday__1797585680.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/ljubav-i-praznici"
-  },
-  {
    "id": "ei-4977",
    "naslov": "MAASEJ &amp; HYDI: LAND OF GRACE – promocija albuma",
    "od": "2026-12-23",
@@ -4652,10 +4620,19 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNzE1",
+   "naslov": "Tradicionalni prijem za predstavnike javnih službi i institucija u Prelogu",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-23",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10715",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10715_81725_vipro034.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNzA3",
    "naslov": "Vatrogasci DVD - a Prelog upalili četvrtu adventsku svijeću",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-22",
+   "objavljeno": "2026-12-23",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10707",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10707_81625_vipro032.jpg"
@@ -4664,7 +4641,7 @@
    "id": "na-PTImYWlkPTEwNzA4",
    "naslov": "Poljoprivrednici iz Preloga zajedničkim druženjem obilježili završetak radne godine",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-22",
+   "objavljeno": "2026-12-23",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10708",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
@@ -4673,10 +4650,19 @@
    "id": "na-PTImYWlkPTEwNzA5",
    "naslov": "Advent u Čukovcu uz tamburicu, blagdanske delicije i druženje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-22",
+   "objavljeno": "2026-12-23",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10709",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10709_81670_vipro033.jpg"
+  },
+  {
+   "id": "na-ZXQtYm96aWN1Lw==",
+   "naslov": "Paljenjem četvrte adventske svijeće ususret Božiću",
+   "opcina": "Šenkovec",
+   "objavljeno": "2026-12-23",
+   "opis": "U nedjelju, 20. prosinca, na Trgu svete Jelene u Šenkovcu paljenjem četvrte adventske svijeće obilježena je posljednja adventska nedjelja. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu župnog…",
+   "link": "https://senkovec.hr/2026/12/23/paljenjem-cetvrte-adventske-svijece-ususret-bozicu/",
+   "slika": null
   },
   {
    "id": "na-ZG5qZS1qdXRyby8=",
@@ -4686,6 +4672,15 @@
    "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
    "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
+  },
+  {
+   "id": "na-bmUtc3JkZWxlLw==",
+   "naslov": "Badnjak u Čakovcu – druženje uz besplatne srdele",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-12-22",
+   "opis": "Udruge s područja Grada Čakovca, u suradnji s Gradom Čakovcem, pozivaju sve građanke i građane na tradicionalno predblagdansko druženje na Badnjak! U četvrtak, 24. prosinca 2026., od 10 do 12 sati, Franjevački trg u…",
+   "link": "https://www.cakovec.hr/badnjak-u-cakovcu-druzenje-uz-besplatne-srdele/",
+   "slika": null
   },
   {
    "id": "na-a28tc3JlZGlzY2Uv",
@@ -4812,15 +4807,6 @@
    "opis": "",
    "link": "https://orehovica.hr/advent-u-opcini-orehovica-paljenje-1-adventske-svijece/",
    "slika": "https://orehovica.hr/wp-content/uploads/2026/11/Paljenje-1.-adventske-svijece_aa9bcee4-ffee-4f13-99f1-98e5491584f6-274x300.jpg"
-  },
-  {
-   "id": "na-ZW1samktYmFqa2kv",
-   "naslov": "Božićna predstava i darovi za djecu – „Velika zbrka u zemlji bajki”",
-   "opcina": "Selnica",
-   "objavljeno": "2026-11-22",
-   "opis": "Općina Selnica poziva najmlađe na veselo božićno druženje uz predstavu „Velika zbrka u zemlji bajki”, koja će se održati u subotu, 19. prosinca 2026. godine, s početkom u 14:00 sati, u Dječjem vrtiću „Selnički zvončići”.…",
-   "link": "https://www.selnica.hr/bozicna-predstava-i-darovi-za-djecu-velika-zbrka-u-zemlji-bajki/",
-   "slika": "https://www.selnica.hr/cms/wp-content/uploads/2026/11/priredba26.webp"
   }
  ],
  "restorani": [
