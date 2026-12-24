@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-23T08:54:00.242Z",
+ "azurirano": "2026-12-24T08:59:13.423Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -70,47 +70,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-23T08:54:00.242Z"
+   "provjereno": "2026-12-24T08:59:13.423Z"
   },
   "Eurospin": {
    "ok": false,
@@ -333,12 +333,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -362,12 +362,12 @@
     "2026-12-27": "08:00-18:00"
    },
    "tjedan": {
-    "sri": "07:00-22:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -391,12 +391,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-22:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -1176,12 +1176,12 @@
     "2026-12-27": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1609,12 +1609,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -1909,12 +1909,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -2405,12 +2405,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-21:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-21:00",
-    "uto": "07:00-21:00"
+    "uto": "07:00-21:00",
+    "sri": "07:00-21:00"
    }
   },
   {
@@ -3000,12 +3000,12 @@
     "2026-12-27": "08:00-14:00"
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -3029,12 +3029,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
     "pon": null,
-    "uto": null
+    "uto": null,
+    "sri": null
    }
   },
   {
@@ -3272,12 +3272,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -3795,12 +3795,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "sri": "07:00-20:00",
     "cet": "07:00-17:00",
     "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
-    "uto": "07:00-20:00"
+    "uto": "07:00-20:00",
+    "sri": "07:00-20:00"
    }
   },
   {
@@ -4442,22 +4442,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
   },
   {
-   "id": "ei-4977",
-   "naslov": "MAASEJ &amp; HYDI: LAND OF GRACE – promocija albuma",
-   "od": "2026-12-23",
-   "do": "2026-12-23",
-   "vrijeme": "20:00",
-   "mjesto": "CZK Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.3904,
-   "lng": 16.434567,
-   "kategorija": "koncert",
-   "cijena": "Besplatno",
-   "opis": "Koncertna promocija albuma „Land of Grace” Ulaz je besplatan, a besplatne ulaznice se podižu na blagajni Centra. MAASEJ I HAIDY KOVAČEVIĆ su glazbeni duo, suprug i supruga, koji spaja hrvatskog jazz pijanista i egipatsku kantautoricu u sanjivom, filmskom dijalogu jazza i arapske…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/maasej__amp__hydi__land_of_grace___promocija_albuma_1797585706.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/maasej-hydi-land-of-grace-promocija-albuma"
-  },
-  {
    "id": "ei-4988",
    "naslov": "Štefanjski koncert: Božićni koncert zborova",
    "od": "2026-12-26",
@@ -4623,7 +4607,7 @@
    "id": "na-PTImYWlkPTEwNzE1",
    "naslov": "Tradicionalni prijem za predstavnike javnih službi i institucija u Prelogu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-23",
+   "objavljeno": "2026-12-24",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10715",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10715_81725_vipro034.jpg"
@@ -4632,7 +4616,7 @@
    "id": "na-PTImYWlkPTEwNzA3",
    "naslov": "Vatrogasci DVD - a Prelog upalili četvrtu adventsku svijeću",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-23",
+   "objavljeno": "2026-12-24",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10707",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10707_81625_vipro032.jpg"
@@ -4641,7 +4625,7 @@
    "id": "na-PTImYWlkPTEwNzA4",
    "naslov": "Poljoprivrednici iz Preloga zajedničkim druženjem obilježili završetak radne godine",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-23",
+   "objavljeno": "2026-12-24",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10708",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
@@ -4650,7 +4634,7 @@
    "id": "na-PTImYWlkPTEwNzA5",
    "naslov": "Advent u Čukovcu uz tamburicu, blagdanske delicije i druženje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-23",
+   "objavljeno": "2026-12-24",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10709",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10709_81670_vipro033.jpg"
@@ -4665,6 +4649,15 @@
    "slika": null
   },
   {
+   "id": "na-a3QtdGVyYXNpLw==",
+   "naslov": "ZAKLJUČAK o određivanju prigodnog (drugačijeg) radnog vremena ugostiteljskih objekata i vremenu korištenja elektroakustičkih i akustičkih uređaja na otvorenom prostoru uz ugostiteljski objekt (terasi) za vrijeme održavanja kulturno turističke manifestacije „Čakovec, u srcu Adventa“ te doček Nove godine",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-12-23",
+   "opis": "Vijesti ZAKLJUČAK o određivanju prigodnog (drugačijeg) radnog vremena ugostiteljskih objekata i vremenu korištenja elektroakustičkih i akustičkih uređaja na otvorenom prostoru uz ugostiteljski objekt (terasi) za vrijeme…",
+   "link": "https://www.cakovec.hr/zakljucak-o-odredivanju-prigodnog-drugacijeg-radnog-vremena-ugostiteljskih-objekata-i-vremenu-koristenja-elektroakustickih-i-akustickih-uredaja-na-otvorenom-prostoru-uz-ugostiteljski-objekt-terasi/",
+   "slika": null
+  },
+  {
    "id": "na-ZG5qZS1qdXRyby8=",
    "naslov": "Još samo dva dana do omiljenog druženja na Badnje jutro",
    "opcina": "Mursko Središće",
@@ -4672,15 +4665,6 @@
    "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
    "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
-  },
-  {
-   "id": "na-bmUtc3JkZWxlLw==",
-   "naslov": "Badnjak u Čakovcu – druženje uz besplatne srdele",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-22",
-   "opis": "Udruge s područja Grada Čakovca, u suradnji s Gradom Čakovcem, pozivaju sve građanke i građane na tradicionalno predblagdansko druženje na Badnjak! U četvrtak, 24. prosinca 2026., od 10 do 12 sati, Franjevački trg u…",
-   "link": "https://www.cakovec.hr/badnjak-u-cakovcu-druzenje-uz-besplatne-srdele/",
-   "slika": null
   },
   {
    "id": "na-a28tc3JlZGlzY2Uv",
@@ -4762,24 +4746,6 @@
    "opis": "",
    "link": "https://pribislavec.hr/2026/12/08/bozicni-sajam-2026/",
    "slika": "https://pribislavec.hr/wp-content/uploads/2026/12/Snimka-zaslona-2026-12-08-134926-716x1024.jpg"
-  },
-  {
-   "id": "na-bmktc2Vua292ZWMv",
-   "naslov": "Druga adventska svijeća i posjet svetog Nikole u Općini Šenkovec",
-   "opcina": "Šenkovec",
-   "objavljeno": "2026-12-07",
-   "opis": "U nedjelju, 6. prosinca, na Trgu svete Jelene u Šenkovcu nastavljeno je tradicionalno adventsko druženje u organizaciji Općine Šenkovec u suradnji sa župom. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana…",
-   "link": "https://senkovec.hr/2026/12/07/druga-adventska-svijeca-i-posjet-svetog-nikole-u-opcini-senkovec/",
-   "slika": null
-  },
-  {
-   "id": "na-LXUtc2Vua292Y3Uv",
-   "naslov": "Paljenjem prve adventske svijeće započeo Advent u Šenkovcu",
-   "opcina": "Šenkovec",
-   "objavljeno": "2026-12-05",
-   "opis": "U nedjelju, 29. studenoga, na Trgu svete Jelene u Šenkovcu tradicionalnim paljenjem prve adventske svijeće obilježen je početak došašća. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu župnog…",
-   "link": "https://senkovec.hr/2026/12/05/paljenjem-prve-adventske-svijece-zapoceo-advent-u-senkovcu/",
-   "slika": null
   },
   {
    "id": "na-LWdhcmRpbm92Y3Uv",
