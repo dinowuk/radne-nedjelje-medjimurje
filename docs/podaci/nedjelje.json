@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-25T09:11:27.618Z",
+ "azurirano": "2026-12-25T19:56:00.759Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -70,47 +70,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T09:11:27.618Z"
+   "provjereno": "2026-12-25T19:56:00.759Z"
   },
   "Eurospin": {
    "ok": false,
@@ -127,6 +127,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
+  "Najave Selnica: HTTP 500 za https://www.selnica.hr/feed/",
   "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
@@ -4756,24 +4757,6 @@
    "opis": "",
    "link": "https://www.belica.hr/wp/advent-u-belici-i-gardinovcu/",
    "slika": null
-  },
-  {
-   "id": "na-cmliaXNsYXZlYy8=",
-   "naslov": "Poziv izlagačima – 5. Božićni sajam Općine Pribislavec",
-   "opcina": "Pribislavec",
-   "objavljeno": "2026-11-25",
-   "opis": "Općina Pribislavec organizira 5. Božićni sajam, koji će se održati 12. prosinca 2026. godine, na prostoru ispred Općine Pribislavec, Braće Radića 47, Pribislavec, s početkom u 16:00 sati. Ovim putem pozivamo…",
-   "link": "https://pribislavec.hr/2026/11/25/poziv-izlagacima-5-bozicni-sajam-opcine-pribislavec/",
-   "slika": null
-  },
-  {
-   "id": "na-ZS1zdmlqZWNlLw==",
-   "naslov": "Advent u Općini Orehovica – paljenje 1. adventske svijeće",
-   "opcina": "Orehovica",
-   "objavljeno": "2026-11-25",
-   "opis": "",
-   "link": "https://orehovica.hr/advent-u-opcini-orehovica-paljenje-1-adventske-svijece/",
-   "slika": "https://orehovica.hr/wp-content/uploads/2026/11/Paljenje-1.-adventske-svijece_aa9bcee4-ffee-4f13-99f1-98e5491584f6-274x300.jpg"
   }
  ],
  "restorani": [
