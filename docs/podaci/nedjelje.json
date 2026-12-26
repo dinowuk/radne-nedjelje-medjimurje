@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-26T08:47:46.757Z",
+ "azurirano": "2026-12-26T18:55:52.311Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -70,47 +70,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-26T08:47:46.757Z"
+   "provjereno": "2026-12-26T18:55:52.311Z"
   },
   "Eurospin": {
    "ok": false,
@@ -127,9 +127,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Mursko Središće: HTTP 500 za https://mursko-sredisce.hr/feed/",
-  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/",
-  "Najave Selnica: HTTP 500 za https://www.selnica.hr/feed/"
+  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
   {
@@ -4616,6 +4614,15 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNzIz",
+   "naslov": "U ozračju molitve, zajedništva i radosti proslavljen Božić u Prelogu",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-26",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10723",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10723_81773_vipro034.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNzE1",
    "naslov": "Tradicionalni prijem za predstavnike javnih službi i institucija u Prelogu",
    "opcina": "Prelog",
@@ -4643,15 +4650,6 @@
    "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNzA5",
-   "naslov": "Advent u Čukovcu uz tamburicu, blagdanske delicije i druženje",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-26",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10709",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10709_81670_vipro033.jpg"
-  },
-  {
    "id": "na-a3QtdGVyYXNpLw==",
    "naslov": "ZAKLJUČAK o određivanju prigodnog (drugačijeg) radnog vremena ugostiteljskih objekata i vremenu korištenja elektroakustičkih i akustičkih uređaja na otvorenom prostoru uz ugostiteljski objekt (terasi) za vrijeme održavanja kulturno turističke manifestacije „Čakovec, u srcu Adventa“ te doček Nove godine",
    "opcina": "Čakovec",
@@ -4668,6 +4666,42 @@
    "opis": "U nedjelju, 20. prosinca, na Trgu svete Jelene u Šenkovcu paljenjem četvrte adventske svijeće obilježena je posljednja adventska nedjelja. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu župnog…",
    "link": "https://senkovec.hr/2026/12/23/paljenjem-cetvrte-adventske-svijece-ususret-bozicu/",
    "slika": null
+  },
+  {
+   "id": "na-ZG5qZS1qdXRyby8=",
+   "naslov": "Još samo dva dana do omiljenog druženja na Badnje jutro",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-22",
+   "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
+   "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
+  },
+  {
+   "id": "na-a28tc3JlZGlzY2Uv",
+   "naslov": "Božićno-novogodišnji koncert i 30 godina Gradskog puhačkog orkestra Mursko Središće",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-21",
+   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
+   "link": "https://mursko-sredisce.hr/bozicno-novogodisnji-koncert-i-30-godina-gradskog-puhackog-orkestra-mursko-sredisce/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
+  },
+  {
+   "id": "na-YS1sanViYXZpLw==",
+   "naslov": "U Murskom Središću upaljena četvrta adventska svijeća – svijeća ljubavi",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-19",
+   "opis": "U subotu 19. prosinca, uoči posljednje nedjelje došašća, u Murskom Središću upaljena je četvrta adventska svijeća, čime je simbolično zaokružen adventski hod prema Božiću. Četvrta adventska svijeća poznata je i kao…",
+   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-cetvrta-adventska-svijeca-svijeca-ljubavi/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/4-adv-svijeca-GMS-5.webp"
+  },
+  {
+   "id": "na-ZGlqZWxqZW5lLw==",
+   "naslov": "Danas – Božićni sajam i dolazak Djeda Božićnjaka, sve ulaznice za Alana Hržicu su podijeljene!",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-19",
+   "opis": "Posljednja adventska subota u Murskom Središću donosi tradicionalni Božićni sajam, posebno veselje za najmlađe te glazbenu večer u Centru za kulturu „Rudar“. Već danas u 14:30 sati na Šetnici svete Barbare najmlađe…",
+   "link": "https://mursko-sredisce.hr/danas-bozicni-sajam-i-dolazak-djeda-bozicnjaka-sve-ulaznice-za-alana-hrzicu-su-podijeljene/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/boz-sajam.webp"
   },
   {
    "id": "na-LW9wY2luZS0yLw==",
