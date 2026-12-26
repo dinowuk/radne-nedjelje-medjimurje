@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-25T19:56:00.759Z",
+ "azurirano": "2026-12-26T08:47:46.757Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -70,47 +70,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-25T19:56:00.759Z"
+   "provjereno": "2026-12-26T08:47:46.757Z"
   },
   "Eurospin": {
    "ok": false,
@@ -127,8 +127,9 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Selnica: HTTP 500 za https://www.selnica.hr/feed/",
-  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
+  "Najave Mursko Središće: HTTP 500 za https://mursko-sredisce.hr/feed/",
+  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/",
+  "Najave Selnica: HTTP 500 za https://www.selnica.hr/feed/"
  ],
  "trgovine": [
   {
@@ -335,12 +336,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -365,12 +366,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -395,12 +396,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -515,7 +516,7 @@
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": null,
+    "pet": "07:00-21:00",
     "sub": null
    }
   },
@@ -544,7 +545,7 @@
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": null,
+    "pet": "07:00-21:00",
     "sub": null
    }
   },
@@ -1181,12 +1182,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -1615,12 +1616,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -1916,12 +1917,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -2413,12 +2414,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -3009,12 +3010,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -3038,12 +3039,12 @@
     "2026-12-27": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": null,
     "uto": null,
     "sri": null,
-    "cet": null
+    "cet": null,
+    "pet": null
    }
   },
   {
@@ -3129,7 +3130,7 @@
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": null,
+    "pet": "07:00-21:00",
     "sub": null
    }
   },
@@ -3282,12 +3283,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -3806,12 +3807,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pet": null,
     "sub": null,
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
-    "cet": "07:00-18:00"
+    "cet": "07:00-18:00",
+    "pet": null
    }
   },
   {
@@ -4618,7 +4619,7 @@
    "id": "na-PTImYWlkPTEwNzE1",
    "naslov": "Tradicionalni prijem za predstavnike javnih službi i institucija u Prelogu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-25",
+   "objavljeno": "2026-12-26",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10715",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10715_81725_vipro034.jpg"
@@ -4627,7 +4628,7 @@
    "id": "na-PTImYWlkPTEwNzA3",
    "naslov": "Vatrogasci DVD - a Prelog upalili četvrtu adventsku svijeću",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-25",
+   "objavljeno": "2026-12-26",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10707",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10707_81625_vipro032.jpg"
@@ -4636,7 +4637,7 @@
    "id": "na-PTImYWlkPTEwNzA4",
    "naslov": "Poljoprivrednici iz Preloga zajedničkim druženjem obilježili završetak radne godine",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-25",
+   "objavljeno": "2026-12-26",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10708",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
@@ -4645,7 +4646,7 @@
    "id": "na-PTImYWlkPTEwNzA5",
    "naslov": "Advent u Čukovcu uz tamburicu, blagdanske delicije i druženje",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-25",
+   "objavljeno": "2026-12-26",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10709",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10709_81670_vipro033.jpg"
@@ -4669,42 +4670,6 @@
    "slika": null
   },
   {
-   "id": "na-ZG5qZS1qdXRyby8=",
-   "naslov": "Još samo dva dana do omiljenog druženja na Badnje jutro",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-22",
-   "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
-   "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
-  },
-  {
-   "id": "na-a28tc3JlZGlzY2Uv",
-   "naslov": "Božićno-novogodišnji koncert i 30 godina Gradskog puhačkog orkestra Mursko Središće",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-21",
-   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
-   "link": "https://mursko-sredisce.hr/bozicno-novogodisnji-koncert-i-30-godina-gradskog-puhackog-orkestra-mursko-sredisce/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
-  },
-  {
-   "id": "na-YS1sanViYXZpLw==",
-   "naslov": "U Murskom Središću upaljena četvrta adventska svijeća – svijeća ljubavi",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-19",
-   "opis": "U subotu 19. prosinca, uoči posljednje nedjelje došašća, u Murskom Središću upaljena je četvrta adventska svijeća, čime je simbolično zaokružen adventski hod prema Božiću. Četvrta adventska svijeća poznata je i kao…",
-   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-cetvrta-adventska-svijeca-svijeca-ljubavi/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/4-adv-svijeca-GMS-5.webp"
-  },
-  {
-   "id": "na-ZGlqZWxqZW5lLw==",
-   "naslov": "Danas – Božićni sajam i dolazak Djeda Božićnjaka, sve ulaznice za Alana Hržicu su podijeljene!",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-19",
-   "opis": "Posljednja adventska subota u Murskom Središću donosi tradicionalni Božićni sajam, posebno veselje za najmlađe te glazbenu večer u Centru za kulturu „Rudar“. Već danas u 14:30 sati na Šetnici svete Barbare najmlađe…",
-   "link": "https://mursko-sredisce.hr/danas-bozicni-sajam-i-dolazak-djeda-bozicnjaka-sve-ulaznice-za-alana-hrzicu-su-podijeljene/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/boz-sajam.webp"
-  },
-  {
    "id": "na-LW9wY2luZS0yLw==",
    "naslov": "Općina Donji Kraljevec organizira druženje uz večeru studenata s predstavnicima Općine",
    "opcina": "Donji Kraljevec",
@@ -4712,24 +4677,6 @@
    "opis": "",
    "link": "https://www.donjikraljevec.hr/2026/12/17/opcina-donji-kraljevec-organizira-druzenje-uz-veceru-studenata-s-predstavnicima-opcine-2/",
    "slika": null
-  },
-  {
-   "id": "na-amR1ay1icmV6amUv",
-   "naslov": "TURNIR U BELI – NK Hajduk Brezje",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-16",
-   "opis": "● Ako su vam se slegli dojmovi adventa,vidimo se već ove nedjelje od 14:00h na turniru u beli! ● Lokacija je ista! Kotizacija: 30€ po paru preneseno s: fb Nk Hajduk Brezje",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/16/turnir-u-beli-nk-hajduk-brezje/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/bela-2.jpg"
-  },
-  {
-   "id": "na-aWhhbGpldmN1LTIv",
-   "naslov": "Advent u Malom Mihaljevcu",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-15",
-   "opis": "Neka se našim selom prošire dječji osmijesi, blagdanska radost, pjesma i toplina zajedništva. Jer upravo su ovakvi trenuci ono što čini naše malo mjesto posebnim. Dođite, povedite svoje najmilije i budite dio jedne…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/15/advent-u-malom-mihaljevcu-2/",
-   "slika": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAMAAAAoLQ9TAAAAY1BMVEVHcEzf6v3D0OX5+vzu8/zm6/Ly9fmqvdv3+fzg6PfG1fHk6vHg6//J1/Lu8fXh6vvS3fDF0+3z9vv7/P36+/33+fvu8fa6zOzI2PbJ1/LV4vvV4fv////8/f/5/P/0+P/s8/+czD3uAAAAHHRSTlMA+Q7R9SyfBeq8bRv/hGPpZD/98ty6U03VhurpP6Fi5AAAAH9JREFUeNpVyIMVwFAAxdD37dref8pa9zABoJyj2FDnFDZCsqKslKrKgkmxNRs2eRTlw4YJyOGg9XCQ0MOPRjb8ZODDD4eZvj0ZJHx8e+QJqJmn8cppNhRI4+3sto5TbCyZ52kzL8Rip1qyzJuFBIXnbJ4GlO28763Cq26aGocV/+oRy65bPdYAAAAASUVORK5CYII="
   },
   {
    "id": "na-bmktc2Vua292ZWMv",
