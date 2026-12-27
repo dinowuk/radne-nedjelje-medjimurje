@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-27T08:59:09.186Z",
+ "azurirano": "2026-12-27T11:23:59.852Z",
  "nadolazeca": "2026-12-27",
  "nedjelje": [
   "2026-10-18",
@@ -68,50 +68,49 @@
  ],
  "lanci": {
   "Trgovina Krk": {
-   "ok": false,
+   "ok": true,
    "poslovnica": 88,
-   "greska": "nema stupaca s datumima",
-   "provjereno": "2026-12-26T18:55:52.311Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "NTL": {
-   "ok": false,
+   "ok": true,
    "poslovnica": 34,
-   "greska": "fetch failed",
-   "provjereno": "2026-12-26T18:55:52.311Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-27T11:23:59.852Z"
   },
   "KTC": {
-   "ok": true,
+   "ok": false,
    "poslovnica": 3,
+   "greska": "HTTP 522 za https://www.ktc.hr/",
    "provjereno": "2026-12-27T08:59:09.186Z"
   },
   "Eurospin": {
@@ -122,8 +121,7 @@
   }
  },
  "greske": [
-  "Trgovina Krk: nema stupaca s datumima",
-  "NTL: fetch failed",
+  "KTC: HTTP 522 za https://www.ktc.hr/",
   "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
  ],
  "upozorenja": [
@@ -131,9 +129,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Belica: fetch failed",
-  "Najave Gornji Mihaljevec: fetch failed",
-  "Najave Šenkovec: fetch failed"
+  "Najave Štrigova: HTTP 403 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
   {
@@ -4604,6 +4600,15 @@
  ],
  "najave": [
   {
+   "id": "na-LXNyZWRpc2NlLw==",
+   "naslov": "Posjetite božićno novogodišnji koncert i proslavimo zajedno 30 godina rada Gradskog puhačkog orkestra Mursko Središće",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-27",
+   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
+   "link": "https://mursko-sredisce.hr/posjetite-bozicno-novogodisnji-koncert-i-proslavimo-zajedno-30-godina-rada-gradskog-puhackog-orkestra-mursko-sredisce/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
+  },
+  {
    "id": "na-PTImYWlkPTEwNzIz",
    "naslov": "U ozračju molitve, zajedništva i radosti proslavljen Božić u Prelogu",
    "opcina": "Prelog",
@@ -4640,6 +4645,69 @@
    "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
   },
   {
+   "id": "na-LXRyYWRpY2lqdS8=",
+   "naslov": "Štefanjski koncert i druženje u Žiškovcu uz pjesme i tradiciju",
+   "opcina": "Čakovec",
+   "objavljeno": "2026-12-26",
+   "opis": "U blagdanskom ozračju, uz pjesmu i glazbu u subotu je u Domu kulture u Žiškovcu održano tradicionalno Štefanjsko druženje, manifestacija kojom je Kulturno-umjetničko društvo Žiškovec još jednom potvrdilo svoju važnu…",
+   "link": "https://www.cakovec.hr/stefanjski-koncert-i-druzenje-u-ziskovcu-uz-pjesme-i-tradiciju/",
+   "slika": null
+  },
+  {
+   "id": "na-ZXQtYm96aWN1Lw==",
+   "naslov": "Paljenjem četvrte adventske svijeće ususret Božiću",
+   "opcina": "Šenkovec",
+   "objavljeno": "2026-12-23",
+   "opis": "U nedjelju, 20. prosinca, na Trgu svete Jelene u Šenkovcu paljenjem četvrte adventske svijeće obilježena je posljednja adventska nedjelja. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu župnog…",
+   "link": "https://senkovec.hr/2026/12/23/paljenjem-cetvrte-adventske-svijece-ususret-bozicu/",
+   "slika": null
+  },
+  {
+   "id": "na-ZG5qZS1qdXRyby8=",
+   "naslov": "Još samo dva dana do omiljenog druženja na Badnje jutro",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-22",
+   "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
+   "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
+  },
+  {
+   "id": "na-a28tc3JlZGlzY2Uv",
+   "naslov": "Božićno-novogodišnji koncert i 30 godina Gradskog puhačkog orkestra Mursko Središće",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-21",
+   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
+   "link": "https://mursko-sredisce.hr/bozicno-novogodisnji-koncert-i-30-godina-gradskog-puhackog-orkestra-mursko-sredisce/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
+  },
+  {
+   "id": "na-YS1sanViYXZpLw==",
+   "naslov": "U Murskom Središću upaljena četvrta adventska svijeća – svijeća ljubavi",
+   "opcina": "Mursko Središće",
+   "objavljeno": "2026-12-19",
+   "opis": "U subotu 19. prosinca, uoči posljednje nedjelje došašća, u Murskom Središću upaljena je četvrta adventska svijeća, čime je simbolično zaokružen adventski hod prema Božiću. Četvrta adventska svijeća poznata je i kao…",
+   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-cetvrta-adventska-svijeca-svijeca-ljubavi/",
+   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/4-adv-svijeca-GMS-5.webp"
+  },
+  {
+   "id": "na-LW9wY2luZS0yLw==",
+   "naslov": "Općina Donji Kraljevec organizira druženje uz večeru studenata s predstavnicima Općine",
+   "opcina": "Donji Kraljevec",
+   "objavljeno": "2026-12-17",
+   "opis": "",
+   "link": "https://www.donjikraljevec.hr/2026/12/17/opcina-donji-kraljevec-organizira-druzenje-uz-veceru-studenata-s-predstavnicima-opcine-2/",
+   "slika": null
+  },
+  {
+   "id": "na-bmktc2Vua292ZWMv",
+   "naslov": "Zasjala treća adventska svijeća u Općini Šenkovec",
+   "opcina": "Šenkovec",
+   "objavljeno": "2026-12-13",
+   "opis": "U nedjelju, 13. prosinca, na Trgu svete Jelene u Šenkovcu nastavljeno je tradicionalno obilježavanje Adventa paljenjem treće adventske svijeće. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu…",
+   "link": "https://senkovec.hr/2026/12/13/zasjala-treca-adventska-svijeca-u-opcini-senkovec/",
+   "slika": null
+  },
+  {
    "id": "na-c2FqYW0tMjAyNi8=",
    "naslov": "Božićni sajam 2026",
    "opcina": "Pribislavec",
@@ -4647,6 +4715,15 @@
    "opis": "",
    "link": "https://pribislavec.hr/2026/12/08/bozicni-sajam-2026/",
    "slika": "https://pribislavec.hr/wp-content/uploads/2026/12/Snimka-zaslona-2026-12-08-134926-716x1024.jpg"
+  },
+  {
+   "id": "na-LWdhcmRpbm92Y3Uv",
+   "naslov": "Advent u Belici i Gardinovcu",
+   "opcina": "Belica",
+   "objavljeno": "2026-12-03",
+   "opis": "",
+   "link": "https://www.belica.hr/wp/advent-u-belici-i-gardinovcu/",
+   "slika": null
   }
  ],
  "restorani": [
