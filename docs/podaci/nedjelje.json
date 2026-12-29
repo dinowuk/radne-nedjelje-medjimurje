@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-28T09:57:19.910Z",
+ "azurirano": "2026-12-29T09:44:10.344Z",
  "nadolazeca": "2027-01-03",
  "nedjelje": [
   "2026-10-25",
@@ -69,48 +69,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-28T09:57:19.910Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "KTC": {
-   "ok": false,
+   "ok": true,
    "poslovnica": 3,
-   "greska": "HTTP 403 za https://www.ktc.hr/",
-   "provjereno": "2026-12-27T08:59:09.186Z"
+   "provjereno": "2026-12-29T09:44:10.344Z"
   },
   "Eurospin": {
    "ok": false,
@@ -120,7 +119,6 @@
   }
  },
  "greske": [
-  "KTC: HTTP 403 za https://www.ktc.hr/",
   "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
  ],
  "upozorenja": [
@@ -332,15 +330,15 @@
     "2026-12-13": null,
     "2026-12-20": null,
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": "08:00-14:00"
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -365,12 +363,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-21:00"
+    "sub": "07:00-21:00",
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -395,12 +393,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-21:00"
+    "sub": "07:00-21:00",
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -421,7 +419,8 @@
     "2026-12-06": null,
     "2026-12-13": null,
     "2026-12-20": null,
-    "2026-12-27": null
+    "2026-12-27": null,
+    "2027-01-03": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -640,7 +639,7 @@
     "2026-12-13": null,
     "2026-12-20": null,
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": "otvoreno"
    },
    "tjedan": {
     "pon": "06:30-20:30",
@@ -1175,12 +1174,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -1605,12 +1604,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -1901,12 +1900,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -2389,12 +2388,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-21:00"
+    "sub": "07:00-21:00",
+    "pon": "07:00-21:00"
    }
   },
   {
@@ -2415,7 +2414,8 @@
     "2026-12-06": null,
     "2026-12-13": null,
     "2026-12-20": null,
-    "2026-12-27": null
+    "2026-12-27": null,
+    "2027-01-03": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -2982,12 +2982,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -3012,12 +3012,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": null,
     "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
-    "sub": null
+    "sub": null,
+    "pon": null
    }
   },
   {
@@ -3038,7 +3038,8 @@
     "2026-12-06": null,
     "2026-12-13": null,
     "2026-12-20": null,
-    "2026-12-27": null
+    "2026-12-27": null,
+    "2027-01-03": null
    },
    "tjedan": {
     "pon": "07:00-21:00",
@@ -3254,12 +3255,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -3772,12 +3773,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
-    "sub": "07:00-20:00"
+    "sub": "07:00-20:00",
+    "pon": "07:00-20:00"
    }
   },
   {
@@ -4398,6 +4399,22 @@
    "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
   },
   {
+   "id": "ei-5000",
+   "naslov": "Boardgaming u Prostoru",
+   "od": "2026-12-29",
+   "do": "2026-12-29",
+   "vrijeme": "18:00",
+   "mjesto": "Klub Prostor, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.384778,
+   "lng": 16.430318,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Gejmeri, Gejmašice i Gamemasteri! Zadnji ovogodišnji Boardgaming održavamo v ONO doba godine - pun si hrane, ne znaš koji je dan v tjednu, ali piva v 12:00 apsolutno dolazi v obzir isto kak i runda Terraforming Marsa v 23:30! S obzirom na to krećemo već od 18:00, a igramo tak…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/boardgaming_u_prostoru_1798467996.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/boardgaming-u-prostoru"
+  },
+  {
    "id": "ei-4943",
    "naslov": "Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije",
    "od": "2026-12-30",
@@ -4412,6 +4429,70 @@
    "opis": "Tradicionalni Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije 30. prosinca vraća se u Čakovec. Večer prije Silvestrova, odnosno, na pretposljednji dan u godini imat ćemo priliku uživati u skladbama kakve se slušaju čak u i slavnom Musikvereinu te osjetiti…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/novogodi_nji_koncert_simfonijskog_orkestra_hrvatske_radiotelevizije_1794218759.png",
    "link": "https://eventinfo.com.hr/dogadaj/novogodisnji-koncert-simfonijskog-orkestra-hrvatske-radiotelevizije2026"
+  },
+  {
+   "id": "ei-4992",
+   "naslov": "Nedelišće - doček u podne",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "10:00",
+   "mjesto": "MESAP Nedelišće",
+   "grad": "Nedelišće",
+   "lat": 46.38171,
+   "lng": 16.3879,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Doček u podne u Nedelišću uz Gloria bend! Zašto čekati ponoć kada Novu godinu možemo dočekati već u podne? I ove godine Nedelišće priprema veselo druženje povodom ispraćaja stare i dočeka nove godine! U četvrtak, 31. prosinca 2026. godine, u dvorani MESAP u Nedelišću održat će se…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/nedeli__e___do_ek_u_podne_1798468161.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/nedelisce-docek-u-podne"
+  },
+  {
+   "id": "ei-5003",
+   "naslov": "Mali doček - Bojan Jambrošić i New York Band",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "11:00",
+   "mjesto": "Trg republike, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.390154,
+   "lng": 16.43475,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_akovec___u_srcu_adventa_1764607242.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/mali-docek-bojan-jambrosic-i-new-york-band"
+  },
+  {
+   "id": "ei-4980",
+   "naslov": "Podnevni doček Nove godine",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "12:00",
+   "mjesto": "Vidikovac Mađerkin breg",
+   "grad": "Robadje",
+   "lat": 46.492424,
+   "lng": 16.261568,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Točno u podne ispratite staru i dočekajte novu godinu na jednom od najljepših vidikovaca u Hrvatskoj – Vidikovcu Mađerkin breg. Očekuju vas glazba, pjenušac i odlična atmosfera uz prekrasnu prirodu i nezaboravan pogled na međimurske vinograde.",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/podnevni_do_ek_nove_godine_na_vidikovcu_ma_erkin_breg_1797585757.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/podnevni-docek-nove-godine"
+  },
+  {
+   "id": "ei-5026",
+   "naslov": "Doček Nove u Kavani",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "20:00",
+   "mjesto": "Gradska kavana",
+   "grad": "Čakovec",
+   "lat": 46.389651,
+   "lng": 16.435556,
+   "kategorija": "zabava",
+   "cijena": "8,00 - 10,00 EUR",
+   "opis": "31/12 Četvrtak Doček Nove u Kavani Za kraj godine, najluđa noć je pred nama. Vrata otvaramo od 20:00h. Rezervacije stolova čuvamo do 21:15h. Ulaznice: Early bird 8€ // Regular 10€ Prodajna mjesta: Gradska Kavana i Entrio.hr ENTRIO -…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/do_ek_nove_u_kavani_1798454445.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/docek-nove-u-kavani2027"
   },
   {
    "id": "ei-4990",
@@ -4430,6 +4511,198 @@
    "link": "https://eventinfo.com.hr/dogadaj/docek-nove-2027-uz-zodiac-band"
   },
   {
+   "id": "ei-4994",
+   "naslov": "Doček Nove 2027. godine u Prelogu uz Grupu Vulkan",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "22:00",
+   "mjesto": "Trg Slobode, Prelog",
+   "grad": "Prelog",
+   "lat": 46.337429,
+   "lng": 16.616084,
+   "kategorija": "zabava",
+   "cijena": null,
+   "opis": "Već tradicionalno, građani Grada Preloga i njihovi gosti u Novu će 2027. godinu ući zajedničkim dočekom na Trgu slobode, ispred Doma kulture u Prelogu. Grad Prelog poziva sve željne dobre zabave, glazbe i druženja da posljednje sate stare godine provedu u veselom društvu te uz…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/do_ek_nove_2027__godine_u_prelogu_uz_grupu_vulkan_1798452207.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/docek-nove-2027-godine-u-prelogu-uz-grupu-vulkan-"
+  },
+  {
+   "id": "ei-5015",
+   "naslov": "ANGRY BIRDS 3",
+   "od": "2027-01-02",
+   "do": "2027-01-03",
+   "vrijeme": "16:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "DJEČJA FILMSKA TRIBINA Izvorni nalov: The Angry Birds Movie 3 animirani, sinkronizirano na hrvatski jezik / / 2026. Režija: John Rice Ovih blagdana jedna ljutita ptica suočit će se sa svojim dosad najvećim izazovom – preživjeti očinstvo… i pritom spasiti svijet! Trajanje: 1 sat i…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/angry_birds_3_1798454495.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/angry-birds-32"
+  },
+  {
+   "id": "ei-5016",
+   "naslov": "DEBI",
+   "od": "2027-01-02",
+   "do": "2027-01-04",
+   "vrijeme": "18:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: The Debut drama / SAD / 2026. Režija: Jesse Eisenberg Uloge: Julianne Moore, Paul Giamatti, Halle Bailey Dobitnica Oscara Julianne Moore i Paul Giamatti predvode britku i duhovitu priču Jesseja Eisenberga o povučenoj kućanici koja u amaterskom kazalištu otkriva…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/debi_1798454943.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/debi"
+  },
+  {
+   "id": "ei-5017",
+   "naslov": "FJORD",
+   "od": "2027-01-02",
+   "do": "2027-01-04",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Fjord drama / Rumunjska, Francuska, Norveška, Danska, Finska, Švedska / 2026. Režija: Cristian Mungiu Uloge: Sebastian Stan, Renate Reinsve, Lisa Carlehed Rumunjska imigrantska obitelj koja živi u Norveškoj predmet je istrage i suočava se s nadzorom lokalnog…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/fjord_1798455505.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/fjord"
+  },
+  {
+   "id": "ei-4995",
+   "naslov": "Glazbena novogodišnja čestitka Puhačkog orkestra Grada Preloga",
+   "od": "2027-01-03",
+   "do": "2027-01-03",
+   "vrijeme": "17:00",
+   "mjesto": "Dom kulture Prelog",
+   "grad": "Prelog",
+   "lat": 46.33764,
+   "lng": 16.61598,
+   "kategorija": "koncert",
+   "cijena": null,
+   "opis": "Brojna adventska, božićna i novogodišnja događanja u Prelogu tradicionalno će zaokružiti članovi Puhačkog orkestra Grada Preloga svojim Božićno novogodišnjim koncertom. Koncert će se održati u nedjelju, 3. siječnja 2027. godine, s početkom u 17 sati, u Domu kulture Grada Preloga.…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/glazbena_novogodi_nja__estitka_puha_kog_orkestra_grada_preloga_1798468118.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/glazbena-novogodisnja-cestitka-puhackog-orkestra-grada-preloga"
+  },
+  {
+   "id": "ei-4996",
+   "naslov": "Božićni koncert Udruge „Prijatelji svetog Roka“ u Draškovcu",
+   "od": "2027-01-03",
+   "do": "2027-01-03",
+   "vrijeme": "17:00",
+   "mjesto": "Sportska dvorana Osnovne škole Draškovec",
+   "grad": "Draškovec",
+   "lat": 46.345883,
+   "lng": 16.682479,
+   "kategorija": "koncert",
+   "cijena": null,
+   "opis": "U prvim danima nove, 2027. godine, ljubitelje glazbe u Draškovcu očekuje još jedno lijepo blagdansko događanje. Udruga „Prijatelji svetog Roka“ i Mješoviti pjevački zbor Udruge pozivaju na tradicionalni Božićni koncert, koji će se održati u nedjelju, 3. siječnja 2027. godine, s…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/bo_i_ni_koncert_udruge___prijatelji_svetog_roka__u_dra_kovcu_1798468383.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/bozicni-koncert-udruge-prijatelji-svetog-roka-u-draskovcu"
+  },
+  {
+   "id": "ei-5028",
+   "naslov": "PIPSCHIPS&amp;VIDEOCLIPS",
+   "od": "2027-01-05",
+   "do": "2027-01-05",
+   "vrijeme": "20:00",
+   "mjesto": "Caffe &amp; Noćni bar Meta",
+   "grad": "Čakovec",
+   "lat": 46.386387,
+   "lng": 16.423788,
+   "kategorija": "koncert",
+   "cijena": "19,00 - 25,00 EUR",
+   "opis": "Kako započeti novu godinu? E pa jedan od najvažnijih bendova domaće alternativne rock scene, PIPSCHIPS&amp;VIDEOCLIPS, nakon više od dvije godine vraća se u Čakovec! Pipsi će u utorak, 5. siječnja 2027., nastupiti u Meta baru i to u godini u kojoj slave 35 godina postojanja!…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/pipschips_amp_videoclips_1798467891.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/pipschipsvideoclips"
+  },
+  {
+   "id": "ei-5027",
+   "naslov": "MIROSLAV ILIĆ &amp; SINIŠA BIŠKO",
+   "od": "2027-01-05",
+   "do": "2027-01-05",
+   "vrijeme": "20:00",
+   "mjesto": "MESAP Nedelišće",
+   "grad": "Nedelišće",
+   "lat": 46.38171,
+   "lng": 16.3879,
+   "kategorija": "koncert",
+   "cijena": "15,00 - 25,00 EUR",
+   "opis": "Očekuje vas noć ispunjena hitovima, top atmosferom i ritmovima koji se ne zaboravljaju. Pripremite glas, noge za ples i dobro društvo – jer ovo će biti noć za pamćenje! Cijena ulaznica: Ulaznica 15€ VIP ulaznica 25€ ENTRIO -…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/miroslav_ili___amp__sini_a_bi_ko_1798463992.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/miroslav-ilic-sinisa-bisko"
+  },
+  {
+   "id": "ei-5014",
+   "naslov": "ZVJEROLUCIJA",
+   "od": "2027-01-09",
+   "do": "2027-01-16",
+   "vrijeme": "16:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Evolution animirani, sinkronizirano na hrvatski jezik / Španjolska / 2026. Režija: Zayra Munoz Dominguez, Julio Soto Gurpide Što kad ti narastu kandže, a tvoji ljubimci napokon dobiju priliku reći ti što misle? Dvanaestogodišnja Zoe slučajno pojede tajanstvene…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/zvjerolucija_1798454536.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/zvjerolucija"
+  },
+  {
+   "id": "ei-5018",
+   "naslov": "SVE JE SAMO ILUZIJA",
+   "od": "2027-01-09",
+   "do": "2027-01-11",
+   "vrijeme": "18:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Juste une illusion komedija, drama / Francuska / 2026. Režija: Olivier Nakache, Eric Toledano Uloge: Simon Boublil, Louis Garrel, Camille Cottin U pariškom predgrađu 1985. godine, dvanaestogodišnji Vincent živi sa svojim distanciranim starijim bratom i roditeljima…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/sve_je_samo_iluzija_1798455591.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/sve-je-samo-iluzija"
+  },
+  {
+   "id": "ei-5001",
+   "naslov": "ČrNa MeŠa vol. 4",
+   "od": "2027-01-09",
+   "do": "2027-01-09",
+   "vrijeme": "20:00",
+   "mjesto": "Klub Prostor, Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.384778,
+   "lng": 16.430318,
+   "kategorija": "koncert",
+   "cijena": "min. donacija 8 eura",
+   "opis": "Za prvi koncert u 2027. pripremamo epsku promociju dva albuma. Varaždinski Bogec i Take The Tides predstavljaju svoja prva studijska izdanja uz podršku nemilosrdne vojske Uruk High-a pod vodstvom još uvijek moćnog Sarumana. Očekujte razorno i glasno putovanje od riffova podzemlja…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_rna_me_a_vol__4_1798452089.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/crna-mesa-vol-4"
+  },
+  {
+   "id": "ei-5019",
+   "naslov": "UMJETNA INTELIGENCIJA",
+   "od": "2027-01-09",
+   "do": "2027-01-11",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Afrificial drama / SAD, Velika Britanija, Italija / 2026. Režija: Luca Guadagnino Uloge: Andrew Garfield, Mark Rylance i Yura Borisov, Monica Barbaro Redatelj Luca Guadagnino okuplja Andrewa Garfielda, oskarovca Marka Rylancea i Yuru Borisova u priči o nastanku…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/umjetna_inteligencija_1798455662.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/umjetna-inteligencija"
+  },
+  {
    "id": "ei-4975",
    "naslov": "FILIPOVIĆ SHOW",
    "od": "2027-01-15",
@@ -4446,6 +4719,38 @@
    "link": "https://eventinfo.com.hr/dogadaj/filipovic-show"
   },
   {
+   "id": "ei-5020",
+   "naslov": "ELSINORE",
+   "od": "2027-01-15",
+   "do": "2027-01-17",
+   "vrijeme": "20:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Elsinore drama / Velika Britanija, Italija, SAD, Francuska / 2026. Režija: Simon Stone Uloge: Andrew Scott, Olivia Colman, Billie Piper Snažna, duboko dirljiva i nadahnjujuća priča o glumcu Ianu Charlesonu, koji se suočio s nevjerojatnim preprekama dok se…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/elsinore_1798459963.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/elsinore"
+  },
+  {
+   "id": "ei-5021",
+   "naslov": "PČELAR 2",
+   "od": "2027-01-16",
+   "do": "2027-01-17",
+   "vrijeme": "18:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: The Beekeeer 2 akcija / SAD / 2027. Režija: Timo Tjahjanto Uloge: Jason Statham, Pom Klementieff, Jeremy Irons Sada kao tražena osoba, bivši vladin ubojica Adam Clay nastavlja svoju osvetu protiv onih koji su mu nanijeli nepravdu. Trajanje: 1 sat i 56 minuta",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/p_elar_2_1798460180.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/pcelar-2"
+  },
+  {
    "id": "ei-4978",
    "naslov": "13. Zimska plesna produkcija Vivone",
    "od": "2027-01-17",
@@ -4460,6 +4765,70 @@
    "opis": "13. Zimska plesna produkcija Vivone Okupit će sve generacije plesača Vivone od najmlađih Baby, Kikića, Mini, Djeca, Juniorke i Seniorke. Osim veći grupnih koreografija ,publika će uživati u manjim te duo, trio. Očekuje se rapsodija plesa, emocija, strasti te glazbe. Vivona u…",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/13__zimska_plesna_produkcija_vivone_1797585725.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/13-zimska-plesna-produkcija-vivone"
+  },
+  {
+   "id": "ei-5022",
+   "naslov": "BUM! | Moje malo kino vol.5",
+   "od": "2027-01-20",
+   "do": "2027-01-22",
+   "vrijeme": "10:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "5. i 6. razredi osnovnih škola BUM! Izvorni naslov: Boom! Edukatorica: Martina Horvat Kolar Film za djecu, komedija / Titl: hrvatski jezik. Trajanje: 1 sat i 20 minuta Režija: Marta Selecka, Andra Doršs",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/bum____moje_malo_kino_vol_5_1798460478.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/bum-moje-malo-kino-vol5"
+  },
+  {
+   "id": "ei-5023",
+   "naslov": "LORDS OF WAR",
+   "od": "2027-01-22",
+   "do": "2027-01-24",
+   "vrijeme": "18:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Lords of War krimi / SAD / 2027. Režija: Andrew Niccol Uloge: Nicolas Cage, Bill Skarsgård, Sylvia Hoeks Yuri Orlov, najpoznatiji svjetski trgovac oružjem, otkriva da ima sina Antona, koji pokušava nadmašiti svog oca okupljanjem vojske plaćenika za sudjelovanje u…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/lords_of_war_1798460026.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/lords-of-war"
+  },
+  {
+   "id": "ei-5025",
+   "naslov": "RUGLY",
+   "od": "2027-01-23",
+   "do": "2027-01-23",
+   "vrijeme": "16:00",
+   "mjesto": "CZK Čakovec",
+   "grad": "Čakovec",
+   "lat": 46.3904,
+   "lng": 16.434567,
+   "kategorija": "film",
+   "cijena": null,
+   "opis": "Izvorni naslov: Yugly animirani, sinkroniziran na hrvatski jezik / Francuska, Belgija / 2027. Režija: Yanis Belaid, Jérémie Degruson Upoznajte Yuglyja, najružnijeg psa na svijetu… a opet, čudnovato, i najslađeg! On sanja o nečemu naizgled nemogućem: sudjelovanju na prestižnoj…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/rugly_1798455537.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/rugly"
+  },
+  {
+   "id": "ei-5029",
+   "naslov": "Krankšvester",
+   "od": "2027-01-23",
+   "do": "2027-01-23",
+   "vrijeme": "21:00",
+   "mjesto": "Caffe &amp; Noćni bar Meta",
+   "grad": "Čakovec",
+   "lat": 46.386387,
+   "lng": 16.423788,
+   "kategorija": "koncert",
+   "cijena": "16,00 - 20,00 EUR",
+   "opis": "Eksplicitno. Eksplicitnije. Krankšvester. Veliki povratak u Čakovec! Ovaj maksimalno nezgodni dvojac u subotu, 23. siječnja 2027. stiže u Meta bar kako bi napravio još jedan koncert o kojem ćete sigurno pričati s ekipom, ali možda ne i s bakom i djedom te krštenim kumovima. Da se…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/krank_vester_1798460577.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/kranksvester2027"
   },
   {
    "id": "ei-4969",
@@ -4528,10 +4897,19 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNzI0",
+   "naslov": "Božićna pjesma povezala generacije u Prelogu na koncertu \"Kao novi Betlehem\"",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-29",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10724",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10724_81833_vipro287.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNzIz",
    "naslov": "U ozračju molitve, zajedništva i radosti proslavljen Božić u Prelogu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-28",
+   "objavljeno": "2026-12-29",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10723",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10723_81773_vipro034.jpg"
@@ -4540,28 +4918,19 @@
    "id": "na-PTImYWlkPTEwNzE1",
    "naslov": "Tradicionalni prijem za predstavnike javnih službi i institucija u Prelogu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-28",
+   "objavljeno": "2026-12-29",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10715",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10715_81725_vipro034.jpg"
   },
   {
-   "id": "na-PTImYWlkPTEwNzA3",
-   "naslov": "Vatrogasci DVD - a Prelog upalili četvrtu adventsku svijeću",
-   "opcina": "Prelog",
+   "id": "na-dS1yZXB1Ymxpa2Uv",
+   "naslov": "Čakovec priprema dva dočeka Nove, podnevni uz Bojana Jambrošića i ponoćni uz Zodiac band, na Trgu Republike",
+   "opcina": "Čakovec",
    "objavljeno": "2026-12-28",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10707",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10707_81625_vipro032.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNzA4",
-   "naslov": "Poljoprivrednici iz Preloga zajedničkim druženjem obilježili završetak radne godine",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-28",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10708",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10708_81687_vipro019.jpg"
+   "opis": "Grad Čakovec i Turistička zajednica Grada Čakovca organiziraju dvostruki program dočeka Nove 2027. godine na otvorenom. Tako će u četvrtak 31. prosinca već od 11 sati male i velike, na Trgu Republike zabavljati Bojan…",
+   "link": "https://www.cakovec.hr/cakovec-priprema-dva-doceka-nove-podnevni-uz-bojana-jambrosica-i-ponocni-uz-zodiac-band-na-trgu-republike/",
+   "slika": null
   },
   {
    "id": "na-LXNyZWRpc2NlLw==",
@@ -4607,15 +4976,6 @@
    "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
    "link": "https://mursko-sredisce.hr/bozicno-novogodisnji-koncert-i-30-godina-gradskog-puhackog-orkestra-mursko-sredisce/",
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
-  },
-  {
-   "id": "na-YS1sanViYXZpLw==",
-   "naslov": "U Murskom Središću upaljena četvrta adventska svijeća – svijeća ljubavi",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-19",
-   "opis": "U subotu 19. prosinca, uoči posljednje nedjelje došašća, u Murskom Središću upaljena je četvrta adventska svijeća, čime je simbolično zaokružen adventski hod prema Božiću. Četvrta adventska svijeća poznata je i kao…",
-   "link": "https://mursko-sredisce.hr/u-murskom-srediscu-upaljena-cetvrta-adventska-svijeca-svijeca-ljubavi/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/4-adv-svijeca-GMS-5.webp"
   },
   {
    "id": "na-LW9wY2luZS0yLw==",
