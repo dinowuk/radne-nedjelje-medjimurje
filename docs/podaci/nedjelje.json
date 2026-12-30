@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-29T09:44:10.344Z",
+ "azurirano": "2026-12-30T09:32:16.166Z",
  "nadolazeca": "2027-01-03",
  "nedjelje": [
   "2026-10-25",
@@ -69,47 +69,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-29T09:44:10.344Z"
+   "provjereno": "2026-12-30T09:32:16.166Z"
   },
   "Eurospin": {
    "ok": false,
@@ -333,12 +333,12 @@
     "2027-01-03": "08:00-14:00"
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -363,12 +363,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -393,12 +393,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -1174,12 +1174,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1604,12 +1604,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -1900,12 +1900,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -2388,12 +2388,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-21:00",
-    "pon": "07:00-21:00"
+    "pon": "07:00-21:00",
+    "uto": "07:00-21:00"
    }
   },
   {
@@ -2982,12 +2982,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -3012,12 +3012,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": null,
     "sri": null,
     "cet": null,
     "pet": null,
     "sub": null,
-    "pon": null
+    "pon": null,
+    "uto": null
    }
   },
   {
@@ -3255,12 +3255,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -3773,12 +3773,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
-    "pon": "07:00-20:00"
+    "pon": "07:00-20:00",
+    "uto": "07:00-20:00"
    }
   },
   {
@@ -4399,22 +4399,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
   },
   {
-   "id": "ei-5000",
-   "naslov": "Boardgaming u Prostoru",
-   "od": "2026-12-29",
-   "do": "2026-12-29",
-   "vrijeme": "18:00",
-   "mjesto": "Klub Prostor, Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.384778,
-   "lng": 16.430318,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Gejmeri, Gejmašice i Gamemasteri! Zadnji ovogodišnji Boardgaming održavamo v ONO doba godine - pun si hrane, ne znaš koji je dan v tjednu, ali piva v 12:00 apsolutno dolazi v obzir isto kak i runda Terraforming Marsa v 23:30! S obzirom na to krećemo već od 18:00, a igramo tak…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/boardgaming_u_prostoru_1798467996.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/boardgaming-u-prostoru"
-  },
-  {
    "id": "ei-4943",
    "naslov": "Novogodišnji koncert Simfonijskog orkestra Hrvatske radiotelevizije",
    "od": "2026-12-30",
@@ -4477,6 +4461,22 @@
    "opis": "Točno u podne ispratite staru i dočekajte novu godinu na jednom od najljepših vidikovaca u Hrvatskoj – Vidikovcu Mađerkin breg. Očekuju vas glazba, pjenušac i odlična atmosfera uz prekrasnu prirodu i nezaboravan pogled na međimurske vinograde.",
    "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/podnevni_do_ek_nove_godine_na_vidikovcu_ma_erkin_breg_1797585757.jpg",
    "link": "https://eventinfo.com.hr/dogadaj/podnevni-docek-nove-godine"
+  },
+  {
+   "id": "ei-5002",
+   "naslov": "Veliki Doček Nove 2027. uz MODUS BAND",
+   "od": "2026-12-31",
+   "do": "2026-12-31",
+   "vrijeme": "20:00",
+   "mjesto": "Caffe &amp; Noćni bar Meta",
+   "grad": "Čakovec",
+   "lat": 46.386387,
+   "lng": 16.423788,
+   "kategorija": "zabava",
+   "cijena": "10€ (Early bird)",
+   "opis": "VELIKI DOČEK NOVE 2027. GODINE META bar Dragi naši, Pozivamo Vas na spektakularan doček Nove 2027. godine u Meta baru! Za najluđi provod i najbolju novogodišnju atmosferu pobrinut će se MODUS BAND. Sa svojim nastupima punim pozitivne energije sigurni smo kako će Vam baš ovaj…",
+   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/veliki_do_ek_nove_2027__uz_modus_band_1798555714.jpg",
+   "link": "https://eventinfo.com.hr/dogadaj/veliki-docek-nove-2027-uz-modus-band"
   },
   {
    "id": "ei-5026",
@@ -4897,10 +4897,19 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNzI3",
+   "naslov": "Na tradicionalnom prijemu za predstavnike medija u Prelogu o uspjesima 2026. i planovima za 2027. godinu",
+   "opcina": "Prelog",
+   "objavljeno": "2026-12-30",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10727",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10727_81853_vipro028.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNzI0",
    "naslov": "Božićna pjesma povezala generacije u Prelogu na koncertu \"Kao novi Betlehem\"",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-29",
+   "objavljeno": "2026-12-30",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10724",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10724_81833_vipro287.jpg"
@@ -4909,7 +4918,7 @@
    "id": "na-PTImYWlkPTEwNzIz",
    "naslov": "U ozračju molitve, zajedništva i radosti proslavljen Božić u Prelogu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-29",
+   "objavljeno": "2026-12-30",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10723",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10723_81773_vipro034.jpg"
@@ -4918,19 +4927,10 @@
    "id": "na-PTImYWlkPTEwNzE1",
    "naslov": "Tradicionalni prijem za predstavnike javnih službi i institucija u Prelogu",
    "opcina": "Prelog",
-   "objavljeno": "2026-12-29",
+   "objavljeno": "2026-12-30",
    "opis": "",
    "link": "http://www.prelog.hr/?task=group&gid=2&aid=10715",
    "slika": "http://www.prelog.hr/articlefiles/thumb_10715_81725_vipro034.jpg"
-  },
-  {
-   "id": "na-dS1yZXB1Ymxpa2Uv",
-   "naslov": "Čakovec priprema dva dočeka Nove, podnevni uz Bojana Jambrošića i ponoćni uz Zodiac band, na Trgu Republike",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-28",
-   "opis": "Grad Čakovec i Turistička zajednica Grada Čakovca organiziraju dvostruki program dočeka Nove 2027. godine na otvorenom. Tako će u četvrtak 31. prosinca već od 11 sati male i velike, na Trgu Republike zabavljati Bojan…",
-   "link": "https://www.cakovec.hr/cakovec-priprema-dva-doceka-nove-podnevni-uz-bojana-jambrosica-i-ponocni-uz-zodiac-band-na-trgu-republike/",
-   "slika": null
   },
   {
    "id": "na-LXNyZWRpc2NlLw==",
@@ -4942,15 +4942,6 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
   },
   {
-   "id": "na-LXRyYWRpY2lqdS8=",
-   "naslov": "Štefanjski koncert i druženje u Žiškovcu uz pjesme i tradiciju",
-   "opcina": "Čakovec",
-   "objavljeno": "2026-12-26",
-   "opis": "U blagdanskom ozračju, uz pjesmu i glazbu u subotu je u Domu kulture u Žiškovcu održano tradicionalno Štefanjsko druženje, manifestacija kojom je Kulturno-umjetničko društvo Žiškovec još jednom potvrdilo svoju važnu…",
-   "link": "https://www.cakovec.hr/stefanjski-koncert-i-druzenje-u-ziskovcu-uz-pjesme-i-tradiciju/",
-   "slika": null
-  },
-  {
    "id": "na-ZXQtYm96aWN1Lw==",
    "naslov": "Paljenjem četvrte adventske svijeće ususret Božiću",
    "opcina": "Šenkovec",
@@ -4958,24 +4949,6 @@
    "opis": "U nedjelju, 20. prosinca, na Trgu svete Jelene u Šenkovcu paljenjem četvrte adventske svijeće obilježena je posljednja adventska nedjelja. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu župnog…",
    "link": "https://senkovec.hr/2026/12/23/paljenjem-cetvrte-adventske-svijece-ususret-bozicu/",
    "slika": null
-  },
-  {
-   "id": "na-ZG5qZS1qdXRyby8=",
-   "naslov": "Još samo dva dana do omiljenog druženja na Badnje jutro",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-22",
-   "opis": "Još nas samo dva dana dijele od Badnjaka, a time i od tradicionalnog druženja na Gradskoj tržnici u Murskom Središću, koje već godinama okuplja brojne građane i posjetitelje iz okolnih mjesta. Dok će jedni privoditi…",
-   "link": "https://mursko-sredisce.hr/jos-samo-dva-dana-do-omiljenog-druzenja-na-badnje-jutro/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Ribice-na-Badnje-jutro-3.webp"
-  },
-  {
-   "id": "na-a28tc3JlZGlzY2Uv",
-   "naslov": "Božićno-novogodišnji koncert i 30 godina Gradskog puhačkog orkestra Mursko Središće",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-21",
-   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
-   "link": "https://mursko-sredisce.hr/bozicno-novogodisnji-koncert-i-30-godina-gradskog-puhackog-orkestra-mursko-sredisce/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
   },
   {
    "id": "na-LW9wY2luZS0yLw==",
