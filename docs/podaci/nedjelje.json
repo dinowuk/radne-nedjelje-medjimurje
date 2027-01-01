@@ -1,5 +1,5 @@
 {
- "azurirano": "2026-12-31T09:35:31.331Z",
+ "azurirano": "2027-01-01T09:55:03.497Z",
  "nadolazeca": "2027-01-03",
  "nedjelje": [
   "2026-10-25",
@@ -69,47 +69,47 @@
   "Trgovina Krk": {
    "ok": true,
    "poslovnica": 88,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "NTL": {
    "ok": true,
    "poslovnica": 34,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2026-12-31T09:35:31.331Z"
+   "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Eurospin": {
    "ok": false,
@@ -126,7 +126,8 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Najave Štrigova: HTTP 404 za https://opcinastrigova.hr/feed/"
+  "Stop Shop Čakovec: ručni raspored je istekao — treba upisati novi",
+  "Najave Štrigova: HTTP 403 za https://opcinastrigova.hr/feed/"
  ],
  "trgovine": [
   {
@@ -178,14 +179,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -330,15 +331,16 @@
     "2026-12-13": null,
     "2026-12-20": null,
     "2026-12-27": null,
-    "2027-01-03": "08:00-14:00"
+    "2027-01-03": "08:00-14:00",
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -360,15 +362,16 @@
     "2026-12-13": null,
     "2026-12-20": "08:00-18:00",
     "2026-12-27": "08:00-18:00",
-    "2027-01-03": "08:00-18:00"
+    "2027-01-03": "08:00-18:00",
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-21:00"
    }
   },
   {
@@ -390,15 +393,16 @@
     "2026-12-13": "08:00-18:00",
     "2026-12-20": "08:00-18:00",
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-21:00"
    }
   },
   {
@@ -1044,7 +1048,7 @@
     "uto": "06:30-20:30",
     "sri": "06:30-20:30",
     "cet": "06:30-20:30",
-    "pet": "06:30-20:30",
+    "pet": null,
     "sub": "06:30-20:30"
    }
   },
@@ -1089,14 +1093,14 @@
     "2026-12-13": "07:00-12:00",
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "06:30-20:00",
     "uto": "06:30-20:00",
     "sri": "06:30-20:00",
     "cet": "06:30-20:00",
-    "pet": "06:30-20:00",
+    "pet": null,
     "sub": "06:30-20:00"
    }
   },
@@ -1171,15 +1175,16 @@
     "2026-12-13": null,
     "2026-12-20": null,
     "2026-12-27": "08:00-14:00",
-    "2027-01-03": null
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -1201,14 +1206,14 @@
     "2026-12-13": null,
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -1312,7 +1317,7 @@
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-20:30"
    }
   },
@@ -1394,7 +1399,7 @@
     "uto": "06:30-20:00",
     "sri": "06:30-20:00",
     "cet": "06:30-20:00",
-    "pet": "06:30-20:00",
+    "pet": null,
     "sub": "06:30-20:00"
    }
   },
@@ -1556,7 +1561,7 @@
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -1601,15 +1606,16 @@
     "2026-12-13": "08:00-14:00",
     "2026-12-20": "08:00-14:00",
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -1631,14 +1637,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:30",
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-20:30"
    }
   },
@@ -1778,7 +1784,7 @@
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-20:30"
    }
   },
@@ -1874,7 +1880,7 @@
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -1897,15 +1903,16 @@
     "2026-12-13": "08:00-14:00",
     "2026-12-20": "08:00-14:00",
     "2026-12-27": null,
-    "2027-01-03": "08:00-14:00"
+    "2027-01-03": "08:00-14:00",
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -1934,7 +1941,7 @@
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -2141,14 +2148,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -2355,14 +2362,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-20:30",
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-20:30"
    }
   },
@@ -2385,15 +2392,16 @@
     "2026-12-13": "08:00-18:00",
     "2026-12-20": "08:00-18:00",
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-21:00",
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-21:00"
    }
   },
   {
@@ -2452,7 +2460,7 @@
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -2482,7 +2490,7 @@
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-20:30"
    }
   },
@@ -2600,7 +2608,7 @@
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -2667,14 +2675,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-19:00",
     "uto": "07:00-19:00",
     "sri": "07:00-19:00",
     "cet": "07:00-19:00",
-    "pet": "07:00-19:00",
+    "pet": null,
     "sub": "07:00-19:00"
    }
   },
@@ -2697,14 +2705,14 @@
     "2026-12-13": null,
     "2026-12-20": null,
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-20:30",
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -2771,14 +2779,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-20:30",
     "uto": "07:00-20:30",
     "sri": "07:00-20:30",
     "cet": "07:00-20:30",
-    "pet": "07:00-20:30",
+    "pet": null,
     "sub": "07:00-20:30"
    }
   },
@@ -2830,7 +2838,7 @@
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -2853,14 +2861,14 @@
     "2026-12-13": "07:00-12:00",
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -2927,14 +2935,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -2979,15 +2987,16 @@
     "2026-12-13": null,
     "2026-12-20": "08:00-14:00",
     "2026-12-27": "08:00-14:00",
-    "2027-01-03": "08:00-14:00"
+    "2027-01-03": "08:00-14:00",
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -3012,12 +3021,12 @@
     "2027-01-03": null
    },
    "tjedan": {
-    "cet": null,
     "pet": null,
     "sub": null,
     "pon": null,
     "uto": null,
-    "sri": null
+    "sri": null,
+    "cet": null
    }
   },
   {
@@ -3252,15 +3261,16 @@
     "2026-12-13": "08:00-14:00",
     "2026-12-20": "08:00-14:00",
     "2026-12-27": null,
-    "2027-01-03": "08:00-14:00"
+    "2027-01-03": "08:00-14:00",
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -3334,14 +3344,14 @@
     "2026-12-13": "07:00-11:00",
     "2026-12-20": "07:00-11:00",
     "2026-12-27": "07:00-11:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-11:00"
    },
    "tjedan": {
     "pon": "07:00-15:00",
     "uto": "07:00-15:00",
     "sri": "07:00-15:00",
     "cet": "07:00-15:00",
-    "pet": "07:00-15:00",
+    "pet": null,
     "sub": "07:00-15:00"
    }
   },
@@ -3386,14 +3396,14 @@
     "2026-12-13": "07:00-12:00",
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -3467,7 +3477,7 @@
     "uto": "07:00-19:30",
     "sri": "07:00-19:30",
     "cet": "07:00-19:30",
-    "pet": "07:00-19:30",
+    "pet": null,
     "sub": "07:00-19:30"
    }
   },
@@ -3563,7 +3573,7 @@
     "uto": "07:00-19:00",
     "sri": "07:00-19:00",
     "cet": "07:00-19:00",
-    "pet": "07:00-19:00",
+    "pet": null,
     "sub": "07:00-19:00"
    }
   },
@@ -3608,14 +3618,14 @@
     "2026-12-13": "07:00-12:00",
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "06:30-20:00",
     "uto": "06:30-20:00",
     "sri": "06:30-20:00",
     "cet": "06:30-20:00",
-    "pet": "06:30-20:00",
+    "pet": null,
     "sub": "06:30-20:00"
    }
   },
@@ -3689,7 +3699,7 @@
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -3770,15 +3780,16 @@
    "nedjelje": {
     "2026-12-20": "08:00-14:00",
     "2026-12-27": null,
-    "2027-01-03": null
+    "2027-01-03": null,
+    "2027-01-10": null
    },
    "tjedan": {
-    "cet": "07:00-18:00",
     "pet": null,
     "sub": "07:00-20:00",
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
-    "sri": null
+    "sri": null,
+    "cet": "07:00-20:00"
    }
   },
   {
@@ -3800,14 +3811,14 @@
     "2026-12-13": "07:00-12:00",
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -3926,14 +3937,14 @@
     "2026-12-13": "07:00-12:00",
     "2026-12-20": "07:00-12:00",
     "2026-12-27": "07:00-12:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-12:00"
    },
    "tjedan": {
     "pon": "07:00-20:00",
     "uto": "07:00-20:00",
     "sri": "07:00-20:00",
     "cet": "07:00-20:00",
-    "pet": "07:00-20:00",
+    "pet": null,
     "sub": "07:00-20:00"
    }
   },
@@ -4000,14 +4011,14 @@
     "2026-12-13": "07:00-13:00",
     "2026-12-20": "07:00-13:00",
     "2026-12-27": "07:00-13:00",
-    "2027-01-03": null
+    "2027-01-03": "07:00-13:00"
    },
    "tjedan": {
     "pon": "07:00-21:00",
     "uto": "07:00-21:00",
     "sri": "07:00-21:00",
     "cet": "07:00-21:00",
-    "pet": "07:00-21:00",
+    "pet": null,
     "sub": "07:00-21:00"
    }
   },
@@ -4399,118 +4410,6 @@
    "link": "https://eventinfo.com.hr/dogadaj/srecko-pospisil-bozicne-i-novogodisnje-cakovecke-stare-razglednice-cestitke"
   },
   {
-   "id": "ei-4992",
-   "naslov": "Nedelišće - doček u podne",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "10:00",
-   "mjesto": "MESAP Nedelišće",
-   "grad": "Nedelišće",
-   "lat": 46.38171,
-   "lng": 16.3879,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Doček u podne u Nedelišću uz Gloria bend! Zašto čekati ponoć kada Novu godinu možemo dočekati već u podne? I ove godine Nedelišće priprema veselo druženje povodom ispraćaja stare i dočeka nove godine! U četvrtak, 31. prosinca 2026. godine, u dvorani MESAP u Nedelišću održat će se…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/nedeli__e___do_ek_u_podne_1798468161.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/nedelisce-docek-u-podne"
-  },
-  {
-   "id": "ei-5003",
-   "naslov": "Mali doček - Bojan Jambrošić i New York Band",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "11:00",
-   "mjesto": "Trg republike, Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.390154,
-   "lng": 16.43475,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Mali doček - Bojan Jambrošić i New York Band",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/_akovec___u_srcu_adventa_1764607242.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/mali-docek-bojan-jambrosic-i-new-york-band"
-  },
-  {
-   "id": "ei-4980",
-   "naslov": "Podnevni doček Nove godine",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "12:00",
-   "mjesto": "Vidikovac Mađerkin breg",
-   "grad": "Robadje",
-   "lat": 46.492424,
-   "lng": 16.261568,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Točno u podne ispratite staru i dočekajte novu godinu na jednom od najljepših vidikovaca u Hrvatskoj – Vidikovcu Mađerkin breg. Očekuju vas glazba, pjenušac i odlična atmosfera uz prekrasnu prirodu i nezaboravan pogled na međimurske vinograde.",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/podnevni_do_ek_nove_godine_na_vidikovcu_ma_erkin_breg_1797585757.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/podnevni-docek-nove-godine"
-  },
-  {
-   "id": "ei-5026",
-   "naslov": "Doček Nove u Kavani",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "20:00",
-   "mjesto": "Gradska kavana",
-   "grad": "Čakovec",
-   "lat": 46.389651,
-   "lng": 16.435556,
-   "kategorija": "zabava",
-   "cijena": "8,00 - 10,00 EUR",
-   "opis": "31/12 Četvrtak Doček Nove u Kavani Za kraj godine, najluđa noć je pred nama. Vrata otvaramo od 20:00h. Rezervacije stolova čuvamo do 21:15h. Ulaznice: Early bird 8€ // Regular 10€ Prodajna mjesta: Gradska Kavana i Entrio.hr ENTRIO -…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/do_ek_nove_u_kavani_1798454445.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/docek-nove-u-kavani2027"
-  },
-  {
-   "id": "ei-5002",
-   "naslov": "Veliki Doček Nove 2027. uz MODUS BAND",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "20:00",
-   "mjesto": "Caffe &amp; Noćni bar Meta",
-   "grad": "Čakovec",
-   "lat": 46.386387,
-   "lng": 16.423788,
-   "kategorija": "zabava",
-   "cijena": "10€ (Early bird)",
-   "opis": "VELIKI DOČEK NOVE 2027. GODINE META bar Dragi naši, Pozivamo Vas na spektakularan doček Nove 2027. godine u Meta baru! Za najluđi provod i najbolju novogodišnju atmosferu pobrinut će se MODUS BAND. Sa svojim nastupima punim pozitivne energije sigurni smo kako će Vam baš ovaj…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/veliki_do_ek_nove_2027__uz_modus_band_1798555714.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/veliki-docek-nove-2027-uz-modus-band"
-  },
-  {
-   "id": "ei-4994",
-   "naslov": "Doček Nove 2027. godine u Prelogu uz Grupu Vulkan",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "22:00",
-   "mjesto": "Trg Slobode, Prelog",
-   "grad": "Prelog",
-   "lat": 46.337429,
-   "lng": 16.616084,
-   "kategorija": "zabava",
-   "cijena": null,
-   "opis": "Već tradicionalno, građani Grada Preloga i njihovi gosti u Novu će 2027. godinu ući zajedničkim dočekom na Trgu slobode, ispred Doma kulture u Prelogu. Grad Prelog poziva sve željne dobre zabave, glazbe i druženja da posljednje sate stare godine provedu u veselom društvu te uz…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/do_ek_nove_2027__godine_u_prelogu_uz_grupu_vulkan_1798452207.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/docek-nove-2027-godine-u-prelogu-uz-grupu-vulkan-"
-  },
-  {
-   "id": "ei-4990",
-   "naslov": "Doček Nove 2027. uz Zodiac band",
-   "od": "2026-12-31",
-   "do": "2026-12-31",
-   "vrijeme": "22:00",
-   "mjesto": "Trg republike, Čakovec",
-   "grad": "Čakovec",
-   "lat": 46.390154,
-   "lng": 16.43475,
-   "kategorija": "koncert",
-   "cijena": null,
-   "opis": "Drago nam je najaviti da ćemo u 2027. ući na domaćem terenu, u provjereno dobrom društvu! Čakovec, obećajemo vam fantastičnu atmosferu, najbolju glazbu i doček kakav publika poput vas zaslužuje! Toplo se obucite i svoje najbliže pod ruku. Sve ostalo vas čeka na Trgu Republike, a…",
-   "slika": "https://eventinfo.com.hr/admin/slike_dogadaji/mala/do_ek_nove_2027__uz_zodiac_band_1797850159.jpg",
-   "link": "https://eventinfo.com.hr/dogadaj/docek-nove-2027-uz-zodiac-band"
-  },
-  {
    "id": "ei-5015",
    "naslov": "ANGRY BIRDS 3",
    "od": "2027-01-02",
@@ -4881,6 +4780,42 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNzI3",
+   "naslov": "Na tradicionalnom prijemu za predstavnike medija u Prelogu o uspjesima 2026. i planovima za 2027. godinu",
+   "opcina": "Prelog",
+   "objavljeno": "2027-01-01",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10727",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10727_81853_vipro028.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNzI0",
+   "naslov": "Božićna pjesma povezala generacije u Prelogu na koncertu \"Kao novi Betlehem\"",
+   "opcina": "Prelog",
+   "objavljeno": "2027-01-01",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10724",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10724_81833_vipro287.jpg"
+  },
+  {
+   "id": "na-PTImYWlkPTEwNzIz",
+   "naslov": "U ozračju molitve, zajedništva i radosti proslavljen Božić u Prelogu",
+   "opcina": "Prelog",
+   "objavljeno": "2027-01-01",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10723",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10723_81773_vipro034.jpg"
+  },
+  {
+   "id": "na-MDI3LWdvZGludS8=",
+   "naslov": "Čakovčani na Trgu Republike dočekali novu 2027. godinu",
+   "opcina": "Čakovec",
+   "objavljeno": "2027-01-01",
+   "opis": "Kiša koja je neumorno padala cijelu večer, nije spriječila Čakovčane da na otvorenom isprate staru i dočekaju novu godinu. Za razliku od lani, ovogodišnji je doček organiziran na obnovljenom središnjem gradskom trgu i to…",
+   "link": "https://www.cakovec.hr/cakovcani-na-trgu-republike-docekali-novu-2027-godinu/",
+   "slika": null
+  },
+  {
    "id": "na-cGFya2lyYW5qZS8=",
    "naslov": "Doček u podne u Murskom Središću – donosimo popis lokacija za parkiranje",
    "opcina": "Mursko Središće",
@@ -4890,33 +4825,6 @@
    "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/docek-U-podne2026.webp"
   },
   {
-   "id": "na-PTImYWlkPTEwNzI3",
-   "naslov": "Na tradicionalnom prijemu za predstavnike medija u Prelogu o uspjesima 2026. i planovima za 2027. godinu",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-31",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10727",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10727_81853_vipro028.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNzI0",
-   "naslov": "Božićna pjesma povezala generacije u Prelogu na koncertu \"Kao novi Betlehem\"",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-31",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10724",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10724_81833_vipro287.jpg"
-  },
-  {
-   "id": "na-PTImYWlkPTEwNzIz",
-   "naslov": "U ozračju molitve, zajedništva i radosti proslavljen Božić u Prelogu",
-   "opcina": "Prelog",
-   "objavljeno": "2026-12-31",
-   "opis": "",
-   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10723",
-   "slika": "http://www.prelog.hr/articlefiles/thumb_10723_81773_vipro034.jpg"
-  },
-  {
    "id": "na-YnJlZy03Ny0yLw==",
    "naslov": "TURNIR U BELI – NK ZASADBREG 77",
    "opcina": "Sveti Juraj na Bregu",
@@ -4924,15 +4832,6 @@
    "opis": "Pozivamo sve ljubitelje bele da nam se pridruže na turniru i pokažu svoje kartaško umijeće! Utorak, 05.01.2027. Društveni dom Zasadbreg Prijave od 16:30 do 17:00 sati Početak turnira u 17:00 sati Kotizacija: 30 € po paru…",
    "link": "https://www.svetijurajnabregu.hr/2026/12/29/turnir-u-beli-nk-zasadbreg-77-2/",
    "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/t2b/1/16/1f0cf.png"
-  },
-  {
-   "id": "na-LXNyZWRpc2NlLw==",
-   "naslov": "Posjetite božićno novogodišnji koncert i proslavimo zajedno 30 godina rada Gradskog puhačkog orkestra Mursko Središće",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-27",
-   "opis": "Tradicionalni božićno-novogodišnji koncert Gradskog puhačkog orkestra Mursko Središće ove će godine biti posebno svečan. Naši će glazbenici obilježiti 30. obljetnicu osnutka orkestra, odnosno tri desetljeća predanog…",
-   "link": "https://mursko-sredisce.hr/posjetite-bozicno-novogodisnji-koncert-i-proslavimo-zajedno-30-godina-rada-gradskog-puhackog-orkestra-mursko-sredisce/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/Bozicni-koncert.webp"
   },
   {
    "id": "na-bGUtcmVnaWplLw==",
@@ -5011,7 +4910,7 @@
     "ned": "11:30-21:30"
    },
    "foto": null,
-   "opis": null
+   "opis": "Restoran Barok u Čakovcu od 2006.: pizza iz krušne peći, talijanska i međimurska kuhinja, vina i BAROK RUČAK radnim danom. Milke Trnine 19, tel. 040 363 726."
   },
   {
    "id": "osm-n1748069161",
@@ -6288,8 +6187,8 @@
     "sub": "10:00-22:00",
     "ned": "10:00-22:00"
    },
-   "foto": "https://kavanacobra.hr/wp-content/uploads/2026/11/kavana-cobra-restoran-i-catering.jpg",
-   "opis": "Kavana Cobra: Catering | Organizirane proslave | Krizma | Vjenčanje | Godišnjica | Rođendan | Pizzeria | Plate | Međimurje | Čakovec | Proslava |"
+   "foto": null,
+   "opis": null
   },
   {
    "id": "osm-w625719529",
@@ -6402,7 +6301,7 @@
    "web": "https://www.mamica.com.hr/en",
    "tjedan": null,
    "foto": null,
-   "opis": null
+   "opis": "U idiličnom zelenom okruženju na pola puta između Čakovca i Varaždina, Mamica Pansion & Restoran nudi iznimno udobne sobe, doručak za pamćenje, a restoran odlikuje domaća međimurska kuhinja s modernim…"
   },
   {
    "id": "osm-w317781063",
