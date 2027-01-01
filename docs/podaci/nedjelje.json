@@ -1,5 +1,5 @@
 {
- "azurirano": "2027-01-01T09:55:03.497Z",
+ "azurirano": "2027-01-01T21:22:31.023Z",
  "nadolazeca": "2027-01-03",
  "nedjelje": [
   "2026-10-25",
@@ -67,49 +67,51 @@
  ],
  "lanci": {
   "Trgovina Krk": {
-   "ok": true,
+   "ok": false,
    "poslovnica": 88,
+   "greska": "nema stupaca s datumima",
    "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "NTL": {
-   "ok": true,
+   "ok": false,
    "poslovnica": 34,
+   "greska": "nema \"var locations\"",
    "provjereno": "2027-01-01T09:55:03.497Z"
   },
   "Konzum": {
    "ok": true,
    "poslovnica": 11,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "Lidl": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "Kaufland": {
    "ok": true,
    "poslovnica": 1,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "Spar": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "Plodine": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "Studenac": {
    "ok": true,
    "poslovnica": 8,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "KTC": {
    "ok": true,
    "poslovnica": 3,
-   "provjereno": "2027-01-01T09:55:03.497Z"
+   "provjereno": "2027-01-01T21:22:31.023Z"
   },
   "Eurospin": {
    "ok": false,
@@ -119,6 +121,8 @@
   }
  },
  "greske": [
+  "Trgovina Krk: nema stupaca s datumima",
+  "NTL: nema \"var locations\"",
   "Eurospin: nijedna poslovnica u Međimurju (promijenila se stranica?)"
  ],
  "upozorenja": [
@@ -126,8 +130,7 @@
   "Studenac: preskočena \"Seget 83, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Hrvatskih branitelja 1, Otok\" (ime mjesta postoji i izvan Međimurja)",
   "Studenac: preskočena \"Alojzija Stepinca 8A, Otok\" (ime mjesta postoji i izvan Međimurja)",
-  "Stop Shop Čakovec: ručni raspored je istekao — treba upisati novi",
-  "Najave Štrigova: HTTP 403 za https://opcinastrigova.hr/feed/"
+  "Stop Shop Čakovec: ručni raspored je istekao — treba upisati novi"
  ],
  "trgovine": [
   {
@@ -4780,6 +4783,15 @@
  ],
  "najave": [
   {
+   "id": "na-PTImYWlkPTEwNzM4",
+   "naslov": "Unatoč kiši, u Prelogu veselo dočekana Nova 2027. godina",
+   "opcina": "Prelog",
+   "objavljeno": "2027-01-01",
+   "opis": "",
+   "link": "http://www.prelog.hr/?task=group&gid=2&aid=10738",
+   "slika": "http://www.prelog.hr/articlefiles/thumb_10738_81946_vipro022.jpg"
+  },
+  {
    "id": "na-PTImYWlkPTEwNzI3",
    "naslov": "Na tradicionalnom prijemu za predstavnike medija u Prelogu o uspjesima 2026. i planovima za 2027. godinu",
    "opcina": "Prelog",
@@ -4807,69 +4819,6 @@
    "slika": "http://www.prelog.hr/articlefiles/thumb_10723_81773_vipro034.jpg"
   },
   {
-   "id": "na-MDI3LWdvZGludS8=",
-   "naslov": "Čakovčani na Trgu Republike dočekali novu 2027. godinu",
-   "opcina": "Čakovec",
-   "objavljeno": "2027-01-01",
-   "opis": "Kiša koja je neumorno padala cijelu večer, nije spriječila Čakovčane da na otvorenom isprate staru i dočekaju novu godinu. Za razliku od lani, ovogodišnji je doček organiziran na obnovljenom središnjem gradskom trgu i to…",
-   "link": "https://www.cakovec.hr/cakovcani-na-trgu-republike-docekali-novu-2027-godinu/",
-   "slika": null
-  },
-  {
-   "id": "na-cGFya2lyYW5qZS8=",
-   "naslov": "Doček u podne u Murskom Središću – donosimo popis lokacija za parkiranje",
-   "opcina": "Mursko Središće",
-   "objavljeno": "2026-12-31",
-   "opis": "U Murskom Središću danas se na Šetnici svete Barbare održava tradicionalni Doček u podne, koji iz godine u godinu privlači sve veći broj posjetitelja iz Međimurja, ali i šire. Kako bi se svima olakšao dolazak te izbjegle…",
-   "link": "https://mursko-sredisce.hr/docek-u-podne-u-murskom-srediscu-donosimo-popis-lokacija-za-parkiranje/",
-   "slika": "https://mursko-sredisce.hr/cms/wp-content/uploads/2026/12/docek-U-podne2026.webp"
-  },
-  {
-   "id": "na-YnJlZy03Ny0yLw==",
-   "naslov": "TURNIR U BELI – NK ZASADBREG 77",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-29",
-   "opis": "Pozivamo sve ljubitelje bele da nam se pridruže na turniru i pokažu svoje kartaško umijeće! Utorak, 05.01.2027. Društveni dom Zasadbreg Prijave od 16:30 do 17:00 sati Početak turnira u 17:00 sati Kotizacija: 30 € po paru…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/29/turnir-u-beli-nk-zasadbreg-77-2/",
-   "slika": "https://static.xx.fbcdn.net/images/emoji.php/v9/t2b/1/16/1f0cf.png"
-  },
-  {
-   "id": "na-bGUtcmVnaWplLw==",
-   "naslov": "Trail utrka u Vučetincu okupila ljubitelje trčanja iz cijele regije",
-   "opcina": "Sveti Juraj na Bregu",
-   "objavljeno": "2026-12-27",
-   "opis": "U Vučetincu je danas, u nedjelju 27. prosinca, održana trail utrka u sklopu 5. kola Zimske lige sjeverozapadne Hrvatske. Utrku je organizirao Atletski klub Međimurje, a start i cilj bili su na nogometnom igralištu SRC…",
-   "link": "https://www.svetijurajnabregu.hr/2026/12/27/trail-utrka-u-vucetincu-okupila-ljubitelje-trcanja-iz-cijele-regije/",
-   "slika": "https://www.svetijurajnabregu.hr/wordpress/wp-content/uploads/2026/12/IMG-20261227-WA0000-768x1024-1.jpg"
-  },
-  {
-   "id": "na-ZXQtYm96aWN1Lw==",
-   "naslov": "Paljenjem četvrte adventske svijeće ususret Božiću",
-   "opcina": "Šenkovec",
-   "objavljeno": "2026-12-23",
-   "opis": "U nedjelju, 20. prosinca, na Trgu svete Jelene u Šenkovcu paljenjem četvrte adventske svijeće obilježena je posljednja adventska nedjelja. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu župnog…",
-   "link": "https://senkovec.hr/2026/12/23/paljenjem-cetvrte-adventske-svijece-ususret-bozicu/",
-   "slika": null
-  },
-  {
-   "id": "na-LW9wY2luZS0yLw==",
-   "naslov": "Općina Donji Kraljevec organizira druženje uz večeru studenata s predstavnicima Općine",
-   "opcina": "Donji Kraljevec",
-   "objavljeno": "2026-12-17",
-   "opis": "",
-   "link": "https://www.donjikraljevec.hr/2026/12/17/opcina-donji-kraljevec-organizira-druzenje-uz-veceru-studenata-s-predstavnicima-opcine-2/",
-   "slika": null
-  },
-  {
-   "id": "na-bmktc2Vua292ZWMv",
-   "naslov": "Zasjala treća adventska svijeća u Općini Šenkovec",
-   "opcina": "Šenkovec",
-   "objavljeno": "2026-12-13",
-   "opis": "U nedjelju, 13. prosinca, na Trgu svete Jelene u Šenkovcu nastavljeno je tradicionalno obilježavanje Adventa paljenjem treće adventske svijeće. Nakon nedjeljne svete mise, uz blagoslov župnika Antuna Štefana i pjesmu…",
-   "link": "https://senkovec.hr/2026/12/13/zasjala-treca-adventska-svijeca-u-opcini-senkovec/",
-   "slika": null
-  },
-  {
    "id": "na-c2FqYW0tMjAyNi8=",
    "naslov": "Božićni sajam 2026",
    "opcina": "Pribislavec",
@@ -4877,15 +4826,6 @@
    "opis": "",
    "link": "https://pribislavec.hr/2026/12/08/bozicni-sajam-2026/",
    "slika": "https://pribislavec.hr/wp-content/uploads/2026/12/Snimka-zaslona-2026-12-08-134926-716x1024.jpg"
-  },
-  {
-   "id": "na-LWdhcmRpbm92Y3Uv",
-   "naslov": "Advent u Belici i Gardinovcu",
-   "opcina": "Belica",
-   "objavljeno": "2026-12-03",
-   "opis": "",
-   "link": "https://www.belica.hr/wp/advent-u-belici-i-gardinovcu/",
-   "slika": null
   }
  ],
  "restorani": [
